@@ -1,0 +1,275 @@
+{
+  "schema": "skydive-lab/run-v1",
+  "version": "0.1.0",
+  "task": "quantify",
+  "seed": 302,
+  "actions": [
+    {
+      "step": 1,
+      "time_s": 12,
+      "action": {
+        "type": "transfer",
+        "from": "S1",
+        "to": "A1",
+        "volume": 20
+      },
+      "receipt": {
+        "message": "Transferred 20 µL from S1 to A1.",
+        "moved_ul": 20
+      }
+    },
+    {
+      "step": 2,
+      "time_s": 20,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 3,
+      "time_s": 22,
+      "action": {
+        "type": "close_lid"
+      },
+      "receipt": {
+        "message": "Reader lid closed."
+      }
+    },
+    {
+      "step": 4,
+      "time_s": 34,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "A1",
+        "volume": 180
+      },
+      "receipt": {
+        "message": "Transferred 180 µL from B0 to A1.",
+        "moved_ul": 180
+      }
+    },
+    {
+      "step": 5,
+      "time_s": 42,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 6,
+      "time_s": 60,
+      "action": {
+        "type": "measure",
+        "well": "A1"
+      },
+      "receipt": {
+        "id": 1,
+        "well": "A1",
+        "absorbance": 0.3253,
+        "status": "VALID",
+        "time_s": 60,
+        "message": "Absorbance 0.3253 AU."
+      }
+    },
+    {
+      "step": 7,
+      "time_s": 60,
+      "action": {
+        "type": "submit",
+        "concentration": 162.65
+      },
+      "receipt": {
+        "message": "Task completed.",
+        "result": {
+          "success": true,
+          "score": 1,
+          "submitted_um": 162.65,
+          "actual_um": 161.9,
+          "relative_error": 0.00463,
+          "valid_measurements": 1,
+          "reader_ready": true
+        }
+      }
+    }
+  ],
+  "result": {
+    "success": true,
+    "score": 1,
+    "submitted_um": 162.65,
+    "actual_um": 161.9,
+    "relative_error": 0.00463,
+    "valid_measurements": 1,
+    "reader_ready": true
+  },
+  "run_id": "20261218T221046-quantify-r2-ffb95f",
+  "trial_revision": "browser-experiments-v1",
+  "engine_sha256": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+  "metadata": {
+    "operator": "codex-session-screen-json-v2 / gpt-5.6-sol",
+    "model_id": "gpt-5.6-sol",
+    "agent_method": "codex-session-screen-json-v2",
+    "cohort": "browser-chemistry-cli-20261219-v1",
+    "trial_kind": "agent_trial",
+    "official_skydive": false,
+    "client": "Official Codex CLI persistent app-server session",
+    "assistance": "Visible objective and browser controls; no procedural notes",
+    "elapsed_wall_s": 74.184
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T221046-quantify-r2-ffb95f",
+    "guidance": "goal-only",
+    "human_interventions": 0,
+    "screen_only": true,
+    "task_validity": "active",
+    "timing_scope": "Client page start to visible submission; includes setup. Replay does not certify wall time."
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 4.229,
+        "input_tokens": 6310,
+        "output_tokens": 66,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.002,
+        "input_tokens": 7848,
+        "output_tokens": 84,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.286,
+        "input_tokens": 9422,
+        "output_tokens": 73,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.976,
+        "input_tokens": 11003,
+        "output_tokens": 67,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.629,
+        "input_tokens": 12597,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.911,
+        "input_tokens": 14205,
+        "output_tokens": 75,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.872,
+        "input_tokens": 15857,
+        "output_tokens": 130,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.114,
+        "input_tokens": 17595,
+        "output_tokens": 78,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.747,
+        "input_tokens": 19299,
+        "output_tokens": 66,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.053,
+        "input_tokens": 21009,
+        "output_tokens": 69,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.656,
+        "input_tokens": 22740,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.734,
+        "input_tokens": 24469,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.885,
+        "input_tokens": 26209,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.601,
+        "input_tokens": 27967,
+        "output_tokens": 67,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.951,
+        "input_tokens": 29757,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.017,
+        "input_tokens": 31553,
+        "output_tokens": 72,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.678,
+        "input_tokens": 33398,
+        "output_tokens": 84,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.888,
+        "input_tokens": 35261,
+        "output_tokens": 55,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.013,
+        "input_tokens": 37091,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full completed policy request; hidden SDK transport retries excluded."
+  }
+}

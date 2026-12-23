@@ -1,0 +1,226 @@
+{
+  "schema": "skydive-lab.task-port.v1",
+  "project": "LabUtopia",
+  "task": "labutopia-pick",
+  "task_name": "Reagent bottle pickup",
+  "implementation": "mujoco-task-port",
+  "upstream_native": false,
+  "implementation_sha256": "f69730402cb704590cc62808af7786ebf8ace2d7d41bf5822fc1232a7d3758cc",
+  "task_source_revision": "8df72784265c375a327ffa3f0a0cf8c676f229a7",
+  "official_skydive": false,
+  "run_id": "7d99cee4-7079-4757-b5ef-99bf9abcd0cb",
+  "seed": 17,
+  "sim_s": 4.35,
+  "wall_s": 45.28,
+  "actions": 5,
+  "budget": 24,
+  "sealed": true,
+  "success": true,
+  "checks": [
+    {
+      "id": "lift",
+      "label": "Bottle lifted >100 mm",
+      "passed": true,
+      "value": 168.61,
+      "unit": "mm",
+      "threshold": ">100"
+    }
+  ],
+  "sample_position_m": [
+    0.2373,
+    0.13309,
+    0.95774
+  ],
+  "grasped": true,
+  "stage": 0,
+  "history": [
+    {
+      "action": "approach_object",
+      "label": "Approach object",
+      "before_sim_s": 0.4,
+      "after_sim_s": 1.55,
+      "wall_s": 1.1501,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "descend",
+      "label": "Lower gripper",
+      "before_sim_s": 1.55,
+      "after_sim_s": 2.7,
+      "wall_s": 1.1484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "grasp",
+      "label": "Grasp object",
+      "before_sim_s": 2.7,
+      "after_sim_s": 3.2,
+      "wall_s": 0.5024,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.04,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "lift",
+      "label": "Lift object",
+      "before_sim_s": 3.2,
+      "after_sim_s": 4.35,
+      "wall_s": 1.1483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": true,
+          "value": 168.61,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "submit",
+      "label": "Submit run",
+      "before_sim_s": 4.35,
+      "after_sim_s": 4.35,
+      "wall_s": 0.0,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": true,
+          "value": 168.61,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "operator": "Skydive-Freefall-v0.4.2",
+    "trial_kind": "agent_trial",
+    "assistance": "high-level skills; proximity-gated grasp weld",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "colonelpanic8/freefall",
+    "client_version": "v0.4.2",
+    "official_client": false,
+    "model": "not exposed by service"
+  },
+  "scene_sha256": "904939a38c2a243582e881c409518d3d8846be6ef574c509091f7bebd50501db",
+  "mujoco_version": "3.3.0",
+  "interface_level": "high-level robot skills + 20 mm Cartesian jogs",
+  "grasp_model": "proximity-gated weld; not contact-only grasping",
+  "goal": "Lift the reagent bottle more than 100 mm above its starting position.",
+  "evaluation": {
+    "input_route": "screen video and mouse clicks only",
+    "goal_prompt_file": "./prompts/skydive-bottle-pick.txt",
+    "human_interventions_during_run": 0,
+    "service_events": [
+      {
+        "type": "session.created",
+        "since_client_start_s": 3.1375
+      },
+      {
+        "type": "computer.commands",
+        "since_client_start_s": 3.4433
+      },
+      {
+        "type": "computer.commands",
+        "since_client_start_s": 5.7212
+      },
+      {
+        "type": "computer.commands",
+        "since_client_start_s": 7.8337
+      },
+      {
+        "type": "computer.commands",
+        "since_client_start_s": 9.2237
+      },
+      {
+        "type": "computer.commands",
+        "since_client_start_s": 11.2204
+      }
+    ],
+    "wall_time_scope": "environment reset through submit; includes browser/client startup",
+    "client_timeout_s": 70,
+    "client_timeout_is_task_duration": false,
+    "record_sha256": "87cc9d276b49443f9a286ba0ad6b5ccde51eac612ffb25de53498fe03f552e8b",
+    "raw_trace_sha256": "ce9c8009a6bf1d481c67f01e3b1ea7d945dfc77c8d09a741e391b053fbf9fd12",
+    "limitations": [
+      "High-level skill interface; not a Cartesian spatial-control result",
+      "Proximity-gated grasp weld",
+      "One trial at one seed; no success-rate estimate"
+    ],
+    "service_input_summary": {
+      "source": "Freefall service trace; ready command updates",
+      "clicks": 5,
+      "batches": [
+        {
+          "since_client_start_s": 3.4433,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 5.7212,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 7.8337,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 9.2237,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 11.2204,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "skydivetolab.record-replay-demo.v1",
+  "source_comparison_sha256": "d7edc4825edb41eeb9b976d09003153c94d612d992fda3bbe2e6b845ffb149bc",
+  "source_record": "records/browser-20261219T034156-serial-r1-34a9e5.json",
+  "source_record_sha256": "0313237fc8beaba0f1f54993041c51affc0b0cc501943319f7270f1895c266ba",
+  "selected_attempt_id": "20261219T034156-serial-r1-34a9e5",
+  "selection": "Post-hoc availability selection: earliest submitted planning trial, not the prespecified first planning cell. Earlier Sol/601 timed out before any completed response and remains unknown in the full ledger.",
+  "method": "Reconstruct laboratory states from reviewed public JSON using the versioned engine. Operational plans and original screen video remain private.",
+  "policy_waiting": "omitted",
+  "original_screen_recording": false,
+  "simulation_s": 150,
+  "laboratory_actions": 13,
+  "poster_sha256": "74bbb3d569b104aa37a5de74af32f30f15a7b71ea5c0427a9e53dbec8ebeebe9"
+}

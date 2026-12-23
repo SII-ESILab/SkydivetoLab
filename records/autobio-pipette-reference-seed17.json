@@ -1,0 +1,89 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "35c64f2b2c2965169fe9d2072576523cbeae69aad0c8fae5509aee7b42ebfa3e",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "reference-controller",
+    "trial_kind": "development",
+    "assistance": "fixed sequence of original controller skills",
+    "interface_level": "high-level controller skills",
+    "official_skydive": false
+  },
+  "project": "AutoBio",
+  "task": "pipette",
+  "seed": 17,
+  "interface": "screen UI / original high-level controller skills",
+  "sim_s": 14.23,
+  "native_success": true,
+  "sealed": true,
+  "actions": 9,
+  "budget": 20,
+  "history": [
+    {
+      "action": "approach_tube",
+      "before_sim_s": 0.002,
+      "after_sim_s": 3.234,
+      "wall_s": 3.7929,
+      "native_success": false
+    },
+    {
+      "action": "grip_tube",
+      "before_sim_s": 3.234,
+      "after_sim_s": 3.834,
+      "wall_s": 0.1627,
+      "native_success": false
+    },
+    {
+      "action": "present_tube",
+      "before_sim_s": 3.834,
+      "after_sim_s": 5.48,
+      "wall_s": 0.5355,
+      "native_success": false
+    },
+    {
+      "action": "align_pipette",
+      "before_sim_s": 5.48,
+      "after_sim_s": 8.47,
+      "wall_s": 4.3514,
+      "native_success": false
+    },
+    {
+      "action": "press_plunger",
+      "before_sim_s": 8.47,
+      "after_sim_s": 8.77,
+      "wall_s": 0.1017,
+      "native_success": false
+    },
+    {
+      "action": "lower_tip",
+      "before_sim_s": 8.77,
+      "after_sim_s": 9.97,
+      "wall_s": 0.4392,
+      "native_success": false
+    },
+    {
+      "action": "aspirate",
+      "before_sim_s": 9.97,
+      "after_sim_s": 13.17,
+      "wall_s": 1.0629,
+      "native_success": false
+    },
+    {
+      "action": "withdraw_tip",
+      "before_sim_s": 13.17,
+      "after_sim_s": 14.23,
+      "wall_s": 0.412,
+      "native_success": true
+    },
+    {
+      "action": "submit",
+      "before_sim_s": 14.23,
+      "after_sim_s": 14.23,
+      "wall_s": 0.0,
+      "native_success": true
+    }
+  ],
+  "below_liquid": true,
+  "liquid_drawn": true
+}

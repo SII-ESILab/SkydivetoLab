@@ -1,0 +1,665 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "eds-maps",
+  "instrument": "eds",
+  "run_id": "8346da52-0a88-4a96-acf8-919118afd430",
+  "started_at": "2026-12-18T14:57:36.204Z",
+  "wall_s": 31.92,
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective)",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "model_id": null,
+    "cohort": "prospective-20261218"
+  },
+  "logging_version": "cross-document-v2",
+  "document_sessions": [
+    {
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "ready_at_wall_s": 1.45
+    },
+    {
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "ready_at_wall_s": 12.74
+    },
+    {
+      "document_id": "aefe1948-b9dc-499c-ab59-7e186a4111f1",
+      "ready_at_wall_s": 31.26
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 1.24,
+      "target": "point-btn",
+      "x": 730,
+      "y": 387,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 2.46
+    },
+    {
+      "type": "click",
+      "at_s": 1.24,
+      "target": "point-btn",
+      "x": 730,
+      "y": 387,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 2.46
+    },
+    {
+      "type": "pointerup",
+      "at_s": 3.1,
+      "target": "top-windows",
+      "x": 667,
+      "y": 307,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 4.35
+    },
+    {
+      "type": "click",
+      "at_s": 3.1,
+      "target": "BODY",
+      "x": 667,
+      "y": 307,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 4.35
+    },
+    {
+      "type": "pointerup",
+      "at_s": 4.95,
+      "target": "buttons-div",
+      "x": 111,
+      "y": 151,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 6.16
+    },
+    {
+      "type": "click",
+      "at_s": 4.95,
+      "target": "buttons-div",
+      "x": 111,
+      "y": 151,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 6.16
+    },
+    {
+      "type": "pointerup",
+      "at_s": 6.29,
+      "target": "btn-label",
+      "x": 111,
+      "y": 130,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 7.51
+    },
+    {
+      "type": "click",
+      "at_s": 6.29,
+      "target": "btn-label",
+      "x": 111,
+      "y": 130,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 7.51
+    },
+    {
+      "type": "pointerup",
+      "at_s": 6.99,
+      "target": "modal-area",
+      "x": 111,
+      "y": 174,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 8.21
+    },
+    {
+      "type": "click",
+      "at_s": 6.99,
+      "target": "modal-area",
+      "x": 111,
+      "y": 174,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 8.21
+    },
+    {
+      "type": "pointerup",
+      "at_s": 7.43,
+      "target": "close-area",
+      "x": 782,
+      "y": 280,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 8.64
+    },
+    {
+      "type": "click",
+      "at_s": 7.44,
+      "target": "close-area",
+      "x": 782,
+      "y": 280,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 8.64
+    },
+    {
+      "type": "pointerup",
+      "at_s": 8.13,
+      "target": "btn-semiquant",
+      "x": 111,
+      "y": 174,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 9.34
+    },
+    {
+      "type": "click",
+      "at_s": 8.13,
+      "target": "btn-semiquant",
+      "x": 111,
+      "y": 174,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 9.34
+    },
+    {
+      "type": "pointerup",
+      "at_s": 9.06,
+      "target": "close-area",
+      "x": 782,
+      "y": 271,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 10.27
+    },
+    {
+      "type": "click",
+      "at_s": 9.06,
+      "target": "close-area",
+      "x": 782,
+      "y": 271,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 10.27
+    },
+    {
+      "type": "pointerup",
+      "at_s": 10.36,
+      "target": "A",
+      "x": 767,
+      "y": 44,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 11.57
+    },
+    {
+      "type": "click",
+      "at_s": 10.36,
+      "target": "A",
+      "x": 767,
+      "y": 44,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 11.57
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.25,
+      "target": "retake-txt",
+      "x": 621,
+      "y": 341,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 12.46
+    },
+    {
+      "type": "click",
+      "at_s": 11.25,
+      "target": "retake-txt",
+      "x": 621,
+      "y": 341,
+      "document_id": "a96c5142-aef1-4a87-879d-bdf489152c4e",
+      "at_run_s": 12.46
+    },
+    {
+      "type": "pointerup",
+      "at_s": 0.92,
+      "target": "area-btn",
+      "x": 455,
+      "y": 389,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 13.41
+    },
+    {
+      "type": "click",
+      "at_s": 0.92,
+      "target": "area-btn",
+      "x": 455,
+      "y": 389,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 13.41
+    },
+    {
+      "type": "pointerup",
+      "at_s": 1.62,
+      "target": "close-area",
+      "x": 782,
+      "y": 262,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 14.11
+    },
+    {
+      "type": "click",
+      "at_s": 1.62,
+      "target": "close-area",
+      "x": 782,
+      "y": 262,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 14.11
+    },
+    {
+      "type": "pointerup",
+      "at_s": 6,
+      "target": "minimaps-title",
+      "x": 717,
+      "y": 371,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 18.49
+    },
+    {
+      "type": "click",
+      "at_s": 6,
+      "target": "minimaps-title",
+      "x": 717,
+      "y": 371,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 18.49
+    },
+    {
+      "type": "pointerup",
+      "at_s": 8.9,
+      "target": "btn-label",
+      "x": 111,
+      "y": 129,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 21.39
+    },
+    {
+      "type": "click",
+      "at_s": 8.9,
+      "target": "btn-label",
+      "x": 111,
+      "y": 129,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 21.39
+    },
+    {
+      "type": "pointerup",
+      "at_s": 9.71,
+      "target": "close-area",
+      "x": 782,
+      "y": 280,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 22.21
+    },
+    {
+      "type": "click",
+      "at_s": 9.71,
+      "target": "close-area",
+      "x": 782,
+      "y": 280,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 22.21
+    },
+    {
+      "type": "pointerup",
+      "at_s": 10.36,
+      "target": "btn-maps",
+      "x": 111,
+      "y": 219,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 22.86
+    },
+    {
+      "type": "click",
+      "at_s": 10.36,
+      "target": "btn-maps",
+      "x": 111,
+      "y": 219,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 22.86
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.15,
+      "target": "close-area",
+      "x": 782,
+      "y": 255,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 23.64
+    },
+    {
+      "type": "click",
+      "at_s": 11.15,
+      "target": "close-area",
+      "x": 782,
+      "y": 255,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 23.64
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.82,
+      "target": "row-3",
+      "x": 227,
+      "y": 597,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 24.31
+    },
+    {
+      "type": "click",
+      "at_s": 11.82,
+      "target": "row-3",
+      "x": 227,
+      "y": 597,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 24.31
+    },
+    {
+      "type": "pointerup",
+      "at_s": 12.51,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 264,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 25.01
+    },
+    {
+      "type": "click",
+      "at_s": 12.51,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 264,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 25.01
+    },
+    {
+      "type": "pointerup",
+      "at_s": 13.34,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 264,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 25.84
+    },
+    {
+      "type": "click",
+      "at_s": 13.34,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 264,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 25.84
+    },
+    {
+      "type": "pointerup",
+      "at_s": 13.95,
+      "target": "mini-si",
+      "x": 227,
+      "y": 597,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 26.44
+    },
+    {
+      "type": "click",
+      "at_s": 13.95,
+      "target": "mini-si",
+      "x": 227,
+      "y": 597,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 26.44
+    },
+    {
+      "type": "pointerup",
+      "at_s": 14.7,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 264,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 27.19
+    },
+    {
+      "type": "click",
+      "at_s": 14.7,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 264,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 27.19
+    },
+    {
+      "type": "pointerup",
+      "at_s": 15.55,
+      "target": "btn-composite",
+      "x": 111,
+      "y": 307,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 28.04
+    },
+    {
+      "type": "click",
+      "at_s": 15.55,
+      "target": "btn-composite",
+      "x": 111,
+      "y": 307,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 28.04
+    },
+    {
+      "type": "pointerup",
+      "at_s": 16.35,
+      "target": "close-area",
+      "x": 782,
+      "y": 271,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 28.84
+    },
+    {
+      "type": "click",
+      "at_s": 16.35,
+      "target": "close-area",
+      "x": 782,
+      "y": 271,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 28.84
+    },
+    {
+      "type": "pointerup",
+      "at_s": 17.54,
+      "target": "A",
+      "x": 767,
+      "y": 44,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 30.04
+    },
+    {
+      "type": "click",
+      "at_s": 17.54,
+      "target": "A",
+      "x": 767,
+      "y": 44,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 30.04
+    },
+    {
+      "type": "pointerup",
+      "at_s": 18.41,
+      "target": "retake-txt",
+      "x": 592,
+      "y": 322,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 30.91
+    },
+    {
+      "type": "click",
+      "at_s": 18.41,
+      "target": "retake-txt",
+      "x": 592,
+      "y": 322,
+      "document_id": "6086aea7-64c4-4ee1-b988-b222604eb641",
+      "at_run_s": 30.91
+    }
+  ],
+  "upstream": {
+    "task_id": "EDS-Microanalysis-01",
+    "episode_id": "eds_ep_mxt44rmx_bkq5",
+    "env": "EDS_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T14:58:07.209Z",
+      "end_time": "2026-12-18T14:58:08.128Z",
+      "duration_sec": 0.9193999999761582
+    },
+    "summary": {
+      "optimal_steps": 8,
+      "actual_steps": 0,
+      "step_efficiency": 0
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 0,
+      "text_grounding_accuracy": 0,
+      "state_grounding_accuracy": 0
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectPointMode",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mode_selection",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Point mode is selected."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "PickSamplePoint",
+        "difficulty": "medium",
+        "success": false,
+        "attempts": 0,
+        "phase": "point_selection",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "A sample point is selected on the BSE micrograph."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "OpenLabel",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The LABEL view is opened."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "OpenSemiQuant",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The SEMI-QUANT view is opened."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "OpenMaps",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The MAPS view is opened."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "ToggleSiMapping",
+        "difficulty": "medium",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text",
+          "state"
+        ],
+        "success_criteria": "The Si element map is toggled or displayed in the elements-of-interest workflow."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "OpenComposite",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The composite map view is opened."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "ReturnToMain",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "return",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The workflow returns to the main BSE image view."
+      }
+    ],
+    "steps": [],
+    "scope_last_subtask": "S8"
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "passed": [],
+    "success": false,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T145730-eds-maps-r4-889d3f",
+    "guidance": "goal-only",
+    "budget_s": 120,
+    "human_interventions": 0,
+    "screen_only": true,
+    "selection": "prospective repeated trial; retain all attempts",
+    "task_validity": "invalid_task_definition",
+    "audit_reference": "docs/evaluation/EDS_AUDIT_20261219.md"
+  }
+}

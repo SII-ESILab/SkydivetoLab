@@ -1,0 +1,13 @@
+{
+  "schema": "skydivetolab.resource-construction-figure.v1",
+  "inputs_sha256": {
+    "sciencecua-construction-20261219-1.json": "fbdfb48b7efbbda5e3633d1100c52fd288ddbc0c01109136437a37f3e632f239",
+    "sciencecua-category-diagnostic-20261219-1.json": "9ab3c316d40d43e745c1161e00f9ba9f2698b14fae7a49779ce7a3c3fd1f607d",
+    "sciencecua-construction-20261219-2.json": "d200670cbe83af02b9cbe857a0568cafb4de7e4daa98e376761be0f6f4776810",
+    "sciencecua-category-diagnostic-20261219-2.json": "a0d1f5d0bf7a231dcb9caac2b07abab5a2dde7b9403883f872f51d185e7dae17",
+    "sciencecua-construction-20261219-3.json": "fc92f296e9b949694175a56e95c46f6c9a6a11e175bc321307369155e65f3fd4",
+    "sciencecua-category-diagnostic-20261219-3.json": "81c2705005e19cd7171f9e89b57f82b8e5dd759cdd7b88d6f0e481be02f0768e"
+  },
+  "scope": "Public-data-only diagnostic; no raw model text or private pixels. Actual three construction attempts, no agent scores or causal effect estimate.",
+  "script_sha256": "9eec50cf4b6bda77dc2c30c6a2787c732082008a50c335f579bba722a5e61f09"
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "skydive-lab/run-v1",
+  "version": "0.1.0",
+  "task": "quantify",
+  "seed": 17,
+  "metadata": {
+    "operator": "Codex developer via browser controls",
+    "interface": "DOM-based browser controls (development QA)",
+    "assistance": "task author performed the run; not a blind independent agent evaluation",
+    "started_at": "2026-12-15T16:04:12.101Z",
+    "elapsed_wall_s": 40,
+    "ended_at": "2026-12-15T16:04:52.304Z",
+    "trial_kind": "development_ui_check"
+  },
+  "actions": [
+    {
+      "step": 1,
+      "time_s": 18,
+      "action": {
+        "type": "measure",
+        "well": "S1"
+      },
+      "receipt": {
+        "id": 1,
+        "well": "S1",
+        "absorbance": null,
+        "status": "OVER_RANGE",
+        "time_s": 18,
+        "message": "Signal exceeds 0.95 AU. Dilute the sample and measure again."
+      }
+    },
+    {
+      "step": 2,
+      "time_s": 30,
+      "action": {
+        "type": "transfer",
+        "from": "S1",
+        "to": "A1",
+        "volume": 20
+      },
+      "receipt": {
+        "message": "Transferred 20 µL from S1 to A1.",
+        "moved_ul": 20
+      }
+    },
+    {
+      "step": 3,
+      "time_s": 42,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "A1",
+        "volume": 180
+      },
+      "receipt": {
+        "message": "Transferred 180 µL from B0 to A1.",
+        "moved_ul": 180
+      }
+    },
+    {
+      "step": 4,
+      "time_s": 50,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 5,
+      "time_s": 68,
+      "action": {
+        "type": "measure",
+        "well": "A1"
+      },
+      "receipt": {
+        "id": 2,
+        "well": "A1",
+        "absorbance": 0.2891,
+        "status": "VALID",
+        "time_s": 68,
+        "message": "Absorbance 0.2891 AU."
+      }
+    },
+    {
+      "step": 6,
+      "time_s": 68,
+      "action": {
+        "type": "submit",
+        "concentration": 144.55
+      },
+      "receipt": {
+        "message": "Task completed.",
+        "result": {
+          "success": true,
+          "score": 1,
+          "submitted_um": 144.55,
+          "actual_um": 144.49,
+          "relative_error": 0.00042,
+          "valid_measurements": 1,
+          "reader_ready": true
+        }
+      }
+    }
+  ],
+  "result": {
+    "success": true,
+    "score": 1,
+    "submitted_um": 144.55,
+    "actual_um": 144.49,
+    "relative_error": 0.00042,
+    "valid_measurements": 1,
+    "reader_ready": true
+  }
+}

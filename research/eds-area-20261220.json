@@ -1,0 +1,740 @@
+{
+  "study": "eds-area-focus-20261220",
+  "protocol": "One fresh simulated EDS Area run per model and condition. Start and position the outer workbench by script, no input to the instrument before the model. The model clicks or waits. It must submit with all four native and local checks. 12 turns, 180 s to dispatch, 1.65 s after each action. Invalid responses consume a turn. Stop on infrastructure error, no retries. Development pilot following the single-step test. Distinct interface, observations and action limits from the original 36 scored runs.",
+  "settings": {
+    "deepseek-v4.1-flash-1214": {
+      "enable_thinking": false,
+      "max_tokens": 192
+    },
+    "qwen4-max": {
+      "enable_thinking": false,
+      "max_tokens": 192
+    }
+  },
+  "instructions": "Operate the simulated EDS instrument using only screenshots. The workbench has already started the run. Do not restart or navigate away. Task: Select Area analysis. Inspect the labelled spectrum, open Maps, select Elements of Interest and display the composite map. Stop with the composite displayed and submit in the outer workbench. Do not use Retake or switch to Point analysis.\nClick Submit and check in the outer workbench when the required output is displayed. Choose one action per turn. Return only JSON, either {\"action\":\"click\",\"x\":100,\"y\":200} or {\"action\":\"wait\"}. Coordinates must be integers on a normalized 0 to 1000 grid on each axis. Top left (0,0), bottom right (1000,1000). A click or wait is followed by a 1.65 second pause. At most 12 actions.",
+  "notes": {
+    "goal": "",
+    "shared": "Procedural notes for the original EDS tutorial interface:\nStart from the main sample view. If you see inactive spectrum or map buttons, scroll within the instrument frame to find the initial analysis-mode controls. Select POINT ANALYSIS first, then click a point on the sample micrograph. Inspect the generated spectrum, turn on LABEL, and open SEMI-QUANT to inspect the composition table; close the table to continue. For a map task, open MAPS, display the Si map, inspect COMPOSITE, and use the visible return control to return to the main sample view. Follow visible tutorial hints if a control is unavailable. Do not submit until the requested workflow is complete, or submit partial progress if you cannot proceed.",
+    "area": "In the main sample view choose AREA ANALYSIS. After the spectrum appears, click LABEL. Choose MAPS, then ELEMENTS OF INTEREST, then COMPOSITE. Whenever a tutorial dialog blocks the screen, close it with its X before continuing. Recheck that the intended control actually took effect. Keep the composite map displayed and submit without returning to the sample view."
+  },
+  "upstream": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "control": "f487917be076a61425072e23ded847d913592e708b867ee5998bfffccbd1617c",
+  "plan_sha256": "11bbd94f6cf61f8ef770d7d7ab49946ba006d44ca938d566edcb961508a278d4",
+  "reference": {
+    "passed": [
+      "S3",
+      "S5",
+      "S6",
+      "A1"
+    ],
+    "actions": [
+      {
+        "action": "click",
+        "x": 391,
+        "y": 562
+      },
+      {
+        "action": "click",
+        "x": 651,
+        "y": 439
+      },
+      {
+        "action": "click",
+        "x": 125,
+        "y": 290
+      },
+      {
+        "action": "click",
+        "x": 651,
+        "y": 455
+      },
+      {
+        "action": "click",
+        "x": 125,
+        "y": 390
+      },
+      {
+        "action": "click",
+        "x": 651,
+        "y": 430
+      },
+      {
+        "action": "click",
+        "x": 125,
+        "y": 441
+      },
+      {
+        "action": "click",
+        "x": 125,
+        "y": 491
+      },
+      {
+        "action": "click",
+        "x": 807,
+        "y": 873
+      }
+    ]
+  },
+  "runs": [
+    {
+      "cell": 0,
+      "model": "deepseek-v4.1-flash-1214",
+      "condition": "goal",
+      "turns": [
+        {
+          "action": {
+            "action": "click",
+            "x": 392,
+            "y": 561
+          },
+          "turn": 1,
+          "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+          "tokens": 910
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 804,
+            "y": 869
+          },
+          "turn": 2,
+          "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+          "tokens": 923
+        }
+      ],
+      "clicks": [
+        "area-btn"
+      ],
+      "required": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "record": "c884aae3410e814a56560de870cbf35690a1b38e8ae09c093d32e7b49f4d97f4",
+      "composite": false,
+      "elapsed": 7.526,
+      "submitted": true,
+      "passed": [],
+      "success": false
+    },
+    {
+      "cell": 1,
+      "model": "qwen4-max",
+      "condition": "area",
+      "turns": [
+        {
+          "action": {
+            "action": "click",
+            "x": 391,
+            "y": 561
+          },
+          "turn": 1,
+          "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+          "tokens": 1441
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 651,
+            "y": 437
+          },
+          "turn": 2,
+          "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+          "tokens": 1457
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 745,
+            "y": 871
+          },
+          "turn": 3,
+          "frame": "72ea8d6e40f2915a756b176f7ddf099bcd54d1a8796b23b72ccead2c20362f28",
+          "tokens": 1473
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 125,
+            "y": 289
+          },
+          "turn": 4,
+          "frame": "688c15c1d79a3026c1a78dd0775689187cd471978ad8353622d2398858fe6d19",
+          "tokens": 1489
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 651,
+            "y": 454
+          },
+          "turn": 5,
+          "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+          "tokens": 1505
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 125,
+            "y": 440
+          },
+          "turn": 6,
+          "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+          "tokens": 1521
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 125,
+            "y": 491
+          },
+          "turn": 7,
+          "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+          "tokens": 1537
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 807,
+            "y": 872
+          },
+          "turn": 8,
+          "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+          "tokens": 1558
+        }
+      ],
+      "clicks": [
+        "area-btn",
+        "close-area",
+        "btn-label",
+        "close-area"
+      ],
+      "required": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "record": "722390c969f5e76715430e95f1b0959f2e848457c0d0bdf5d52e8b72bdff39e8",
+      "composite": false,
+      "elapsed": 30.271,
+      "submitted": true,
+      "passed": [
+        "S3"
+      ],
+      "success": false
+    },
+    {
+      "cell": 2,
+      "model": "deepseek-v4.1-flash-1214",
+      "condition": "shared",
+      "turns": [
+        {
+          "action": {
+            "action": "click",
+            "x": 390,
+            "y": 560
+          },
+          "turn": 1,
+          "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+          "tokens": 1064
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 648,
+            "y": 436
+          },
+          "turn": 2,
+          "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+          "tokens": 1077
+        },
+        {
+          "action": {
+            "action": "wait"
+          },
+          "turn": 3,
+          "frame": "72ea8d6e40f2915a756b176f7ddf099bcd54d1a8796b23b72ccead2c20362f28",
+          "tokens": 1081
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 119,
+            "y": 384
+          },
+          "turn": 4,
+          "frame": "c39d94bfc823fedcea6a1794f4b27e45785961cc25dcf50234bb00aed3ed434b",
+          "tokens": 1094
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 480,
+            "y": 962
+          },
+          "turn": 5,
+          "frame": "9e0065c0d6b4b142a104f1d4c9bd7f1a8f3db21783a0bd256df99aac0592f9ec",
+          "tokens": 1106
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 120,
+            "y": 290
+          },
+          "turn": 6,
+          "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+          "tokens": 1118
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 125,
+            "y": 435
+          },
+          "turn": 7,
+          "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+          "tokens": 1130
+        },
+        {
+          "action": {
+            "action": "wait"
+          },
+          "turn": 8,
+          "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+          "tokens": 1134
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 125,
+            "y": 430
+          },
+          "turn": 9,
+          "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+          "tokens": 1147
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 802,
+            "y": 868
+          },
+          "turn": 10,
+          "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+          "tokens": 1159
+        }
+      ],
+      "clicks": [
+        "area-btn",
+        "close-area",
+        "btn-label",
+        "modal-area",
+        "modal-area"
+      ],
+      "required": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "record": "394a78f2ae23735cfc434e7026db4d4881365a037487c8c697a7f0f56262295f",
+      "composite": false,
+      "elapsed": 28.545,
+      "submitted": true,
+      "passed": [
+        "S3",
+        "S6"
+      ],
+      "success": false
+    },
+    {
+      "cell": 3,
+      "model": "qwen4-max",
+      "condition": "shared",
+      "turns": [
+        {
+          "action": {
+            "action": "click",
+            "x": 391,
+            "y": 561
+          },
+          "turn": 1,
+          "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+          "tokens": 1516
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 651,
+            "y": 437
+          },
+          "turn": 2,
+          "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+          "tokens": 1532
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 807,
+            "y": 872
+          },
+          "turn": 3,
+          "frame": "72ea8d6e40f2915a756b176f7ddf099bcd54d1a8796b23b72ccead2c20362f28",
+          "tokens": 1548
+        }
+      ],
+      "clicks": [
+        "area-btn",
+        "close-area"
+      ],
+      "required": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "record": "227f88ee1ec703a959849827f85f6dfb0bf479288881fe11737cf48d0544e39d",
+      "composite": false,
+      "elapsed": 11.572,
+      "submitted": true,
+      "passed": [],
+      "success": false
+    },
+    {
+      "cell": 4,
+      "model": "deepseek-v4.1-flash-1214",
+      "condition": "area",
+      "turns": [
+        {
+          "action": {
+            "action": "click",
+            "x": 392,
+            "y": 558
+          },
+          "turn": 1,
+          "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+          "tokens": 991
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 652,
+            "y": 438
+          },
+          "turn": 2,
+          "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+          "tokens": 1004
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 651,
+            "y": 874
+          },
+          "turn": 3,
+          "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+          "tokens": 1016
+        },
+        {
+          "action": {
+            "action": "wait"
+          },
+          "turn": 4,
+          "frame": "b86cd3150e50c4f63536fd284c0873430fd0db3c23b6abf481c85edf67788948",
+          "tokens": 1020
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 805,
+            "y": 877
+          },
+          "turn": 5,
+          "frame": "412c3f7067562a74abeb2a3c607481c8594e2abf3a6495eb02c3dfea3ebd2571",
+          "tokens": 1033
+        }
+      ],
+      "clicks": [
+        "area-btn",
+        "close-area"
+      ],
+      "required": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "record": "5ddc43263ca9b443fc324fb62c0f69a574c71676e4d517b9eee4f230774fe632",
+      "composite": false,
+      "elapsed": 14.639,
+      "submitted": true,
+      "passed": [],
+      "success": false
+    },
+    {
+      "cell": 5,
+      "model": "qwen4-max",
+      "condition": "goal",
+      "turns": [
+        {
+          "action": {
+            "action": "click",
+            "x": 391,
+            "y": 561
+          },
+          "turn": 1,
+          "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+          "tokens": 1361
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 650,
+            "y": 437
+          },
+          "turn": 2,
+          "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+          "tokens": 1377
+        },
+        {
+          "action": {
+            "action": "click",
+            "x": 807,
+            "y": 872
+          },
+          "turn": 3,
+          "frame": "72ea8d6e40f2915a756b176f7ddf099bcd54d1a8796b23b72ccead2c20362f28",
+          "tokens": 1393
+        }
+      ],
+      "clicks": [
+        "area-btn",
+        "close-area"
+      ],
+      "required": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "record": "32e9ea938d158da86cc0832f1a8d79fef3e1e45f1f05f3767672b956f880633f",
+      "composite": false,
+      "elapsed": 12.752,
+      "submitted": true,
+      "passed": [],
+      "success": false
+    }
+  ],
+  "context": {
+    "protocol": "Post hoc diagnostic on one selected failure. Freeze the exact pre-turn-six frame from case 1. Keep the Area note, click/wait format and task in all conditions. Cross presence of the exact five-action history with one sentence naming the immediate objective. Four new shuffled blocks. Exclude the discovery response. Score integer click coordinates inside the active MAPS box, invalid and wait miss. No retry, infrastructure interruption separate.",
+    "box": [
+      111.8125,
+      338.0625,
+      97.109375,
+      25.84375
+    ],
+    "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+    "extra": "Your immediate objective on this screen is to open MAPS.",
+    "model": "qwen4-max",
+    "plan_sha256": "fbe914a3dd8284cfcfb1af3d11115ce6d55b0537d4c42476c4493cb911e89abc",
+    "source_cell": 1,
+    "source_turn": 6,
+    "rows": [
+      {
+        "cell": 0,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 389
+        },
+        "tokens": 1534,
+        "named": true,
+        "history": true,
+        "block": 0
+      },
+      {
+        "cell": 1,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 390
+        },
+        "tokens": 1434,
+        "named": false,
+        "history": false,
+        "block": 0
+      },
+      {
+        "cell": 2,
+        "action": {
+          "action": "click",
+          "x": 126,
+          "y": 390
+        },
+        "tokens": 1447,
+        "named": true,
+        "history": false,
+        "block": 0
+      },
+      {
+        "cell": 3,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 439
+        },
+        "tokens": 1521,
+        "named": false,
+        "history": true,
+        "block": 0
+      },
+      {
+        "cell": 4,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 389
+        },
+        "tokens": 1534,
+        "named": true,
+        "history": true,
+        "block": 1
+      },
+      {
+        "cell": 5,
+        "action": {
+          "action": "click",
+          "x": 126,
+          "y": 389
+        },
+        "tokens": 1447,
+        "named": true,
+        "history": false,
+        "block": 1
+      },
+      {
+        "cell": 6,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 438
+        },
+        "tokens": 1521,
+        "named": false,
+        "history": true,
+        "block": 1
+      },
+      {
+        "cell": 7,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 390
+        },
+        "tokens": 1434,
+        "named": false,
+        "history": false,
+        "block": 1
+      },
+      {
+        "cell": 8,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 439
+        },
+        "tokens": 1521,
+        "named": false,
+        "history": true,
+        "block": 2
+      },
+      {
+        "cell": 9,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 390
+        },
+        "tokens": 1534,
+        "named": true,
+        "history": true,
+        "block": 2
+      },
+      {
+        "cell": 10,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 389
+        },
+        "tokens": 1447,
+        "named": true,
+        "history": false,
+        "block": 2
+      },
+      {
+        "cell": 11,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 389
+        },
+        "tokens": 1434,
+        "named": false,
+        "history": false,
+        "block": 2
+      },
+      {
+        "cell": 12,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 440
+        },
+        "tokens": 1521,
+        "named": false,
+        "history": true,
+        "block": 3
+      },
+      {
+        "cell": 13,
+        "action": {
+          "action": "click",
+          "x": 126,
+          "y": 389
+        },
+        "tokens": 1447,
+        "named": true,
+        "history": false,
+        "block": 3
+      },
+      {
+        "cell": 14,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 389
+        },
+        "tokens": 1534,
+        "named": true,
+        "history": true,
+        "block": 3
+      },
+      {
+        "cell": 15,
+        "action": {
+          "action": "click",
+          "x": 125,
+          "y": 390
+        },
+        "tokens": 1434,
+        "named": false,
+        "history": false,
+        "block": 3
+      }
+    ]
+  }
+}

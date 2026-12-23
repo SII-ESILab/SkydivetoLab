@@ -1,0 +1,107 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective robot)",
+    "trial_kind": "agent_trial",
+    "assistance": "Original AutoBio expert-derived stepwise object-aware skills; simulator state used by controller",
+    "interface_level": "high-level controller skills",
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "official_skydive": false,
+    "cohort": "autobio-cap-removal-20261219-v1"
+  },
+  "project": "AutoBio",
+  "task": "screw_loosen",
+  "seed": 101,
+  "run_id": "fd109b6f-18e0-407e-882c-ff334088f735",
+  "interface": "screen UI / high-level controller skills",
+  "sim_s": 27.262,
+  "native_success": true,
+  "sealed": true,
+  "actions": 8,
+  "budget": 24,
+  "history": [
+    {
+      "action": "open_grippers",
+      "before_sim_s": 0.0,
+      "after_sim_s": 0.8,
+      "at_wall_s": 5.9228,
+      "wall_s": 1.027,
+      "native_success": false
+    },
+    {
+      "action": "approach_cap",
+      "before_sim_s": 0.8,
+      "after_sim_s": 4.492,
+      "at_wall_s": 7.5461,
+      "wall_s": 4.276,
+      "native_success": false
+    },
+    {
+      "action": "grip_cap",
+      "before_sim_s": 4.492,
+      "after_sim_s": 4.892,
+      "at_wall_s": 12.5705,
+      "wall_s": 0.5433,
+      "native_success": false
+    },
+    {
+      "action": "lift_to_workspace",
+      "before_sim_s": 4.892,
+      "after_sim_s": 6.2,
+      "at_wall_s": 13.8319,
+      "wall_s": 2.0072,
+      "native_success": false
+    },
+    {
+      "action": "support_tube",
+      "before_sim_s": 6.2,
+      "after_sim_s": 7.208,
+      "at_wall_s": 16.9247,
+      "wall_s": 1.2703,
+      "native_success": false
+    },
+    {
+      "action": "grip_tube",
+      "before_sim_s": 7.208,
+      "after_sim_s": 7.608,
+      "at_wall_s": 18.8554,
+      "wall_s": 0.5522,
+      "native_success": false
+    },
+    {
+      "action": "unscrew_cap",
+      "before_sim_s": 7.608,
+      "after_sim_s": 27.262,
+      "at_wall_s": 20.0341,
+      "wall_s": 27.3558,
+      "native_success": true
+    },
+    {
+      "action": "submit",
+      "before_sim_s": 27.262,
+      "after_sim_s": 27.262,
+      "at_wall_s": 48.12,
+      "wall_s": 0.0,
+      "native_success": true
+    }
+  ],
+  "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+  "cap_body_height_m": 0.15234,
+  "wall_s": 48.12,
+  "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+  "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+  "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller.",
+  "evaluation_notes": {
+    "attempt_id": "cap-removal-seed101",
+    "budget_s": 180,
+    "screen_only": true,
+    "human_interventions": 0,
+    "selection": "Five prespecified evaluation seeds 101\u2013105; all attempts retained; frozen plan docs/evaluation/autobio-cap-removal-20261219-v1.json"
+  },
+  "attempt_status": "submitted"
+}

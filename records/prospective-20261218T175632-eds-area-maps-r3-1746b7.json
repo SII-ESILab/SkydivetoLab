@@ -1,0 +1,365 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "eds-area-maps",
+  "instrument": "eds",
+  "run_id": "8f6c5b9d-86a7-4bac-91b1-e4268f9871b3",
+  "started_at": "2026-12-18T17:56:37.480Z",
+  "wall_s": 15.25,
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective)",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "model_id": null,
+    "cohort": "comparison-20261219-screen-v1"
+  },
+  "task_revision": "eds-area-v1",
+  "adapter_version": "eds-area-v1",
+  "adapter_checks": [
+    {
+      "subtask_id": "A1",
+      "name": "Composite output displayed",
+      "success": true,
+      "source": "SkydivetoLab eds-area-v1 local output check",
+      "evidence": {
+        "composite_control_clicked": true,
+        "map_title": "Composite",
+        "background": "url(\"/static/simulator/eds_simulator/images/simulator/microanalysis/composite.jpg\")"
+      }
+    }
+  ],
+  "logging_version": "cross-document-v2",
+  "document_sessions": [
+    {
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "ready_at_wall_s": 0.68
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 0.88,
+      "target": "modal-init",
+      "x": 453,
+      "y": 602,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 1.32
+    },
+    {
+      "type": "click",
+      "at_s": 0.88,
+      "target": "modal-init",
+      "x": 453,
+      "y": 602,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 1.32
+    },
+    {
+      "type": "pointerup",
+      "at_s": 1.77,
+      "target": "area-btn",
+      "x": 455,
+      "y": 389,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 2.21
+    },
+    {
+      "type": "click",
+      "at_s": 1.77,
+      "target": "area-btn",
+      "x": 455,
+      "y": 389,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 2.21
+    },
+    {
+      "type": "pointerup",
+      "at_s": 2.78,
+      "target": "close-area",
+      "x": 782,
+      "y": 261,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 3.23
+    },
+    {
+      "type": "click",
+      "at_s": 2.78,
+      "target": "close-area",
+      "x": 782,
+      "y": 261,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 3.23
+    },
+    {
+      "type": "pointerup",
+      "at_s": 10.22,
+      "target": "btn-label",
+      "x": 111,
+      "y": 65,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 10.65
+    },
+    {
+      "type": "click",
+      "at_s": 10.22,
+      "target": "btn-label",
+      "x": 111,
+      "y": 65,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 10.65
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.09,
+      "target": "close-area",
+      "x": 782,
+      "y": 279,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 11.52
+    },
+    {
+      "type": "click",
+      "at_s": 11.09,
+      "target": "close-area",
+      "x": 782,
+      "y": 279,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 11.52
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.7,
+      "target": "btn-maps",
+      "x": 111,
+      "y": 154,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 12.14
+    },
+    {
+      "type": "click",
+      "at_s": 11.7,
+      "target": "btn-maps",
+      "x": 111,
+      "y": 154,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 12.14
+    },
+    {
+      "type": "pointerup",
+      "at_s": 12.61,
+      "target": "close-area",
+      "x": 782,
+      "y": 252,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 13.05
+    },
+    {
+      "type": "click",
+      "at_s": 12.61,
+      "target": "close-area",
+      "x": 782,
+      "y": 252,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 13.05
+    },
+    {
+      "type": "pointerup",
+      "at_s": 13.38,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 199,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 13.82
+    },
+    {
+      "type": "click",
+      "at_s": 13.38,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 199,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 13.82
+    },
+    {
+      "type": "pointerup",
+      "at_s": 14.1,
+      "target": "btn-composite",
+      "x": 111,
+      "y": 244,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 14.54
+    },
+    {
+      "type": "click",
+      "at_s": 14.1,
+      "target": "btn-composite",
+      "x": 111,
+      "y": 244,
+      "document_id": "3b2f9f7c-b22f-42dd-a07e-f12b84c5c32b",
+      "at_run_s": 14.54
+    }
+  ],
+  "upstream": {
+    "task_id": "EDS-Microanalysis-01",
+    "episode_id": "eds_ep_mxtaibz9_5dma",
+    "env": "EDS_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T17:56:37.797Z",
+      "end_time": "2026-12-18T17:56:52.732Z",
+      "duration_sec": 14.93480000001192
+    },
+    "summary": {
+      "optimal_steps": 8,
+      "actual_steps": 0,
+      "step_efficiency": 0
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 0,
+      "text_grounding_accuracy": 0,
+      "state_grounding_accuracy": 0
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectPointMode",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mode_selection",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Point mode is selected."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "PickSamplePoint",
+        "difficulty": "medium",
+        "success": false,
+        "attempts": 0,
+        "phase": "point_selection",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "A sample point is selected on the BSE micrograph."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "OpenLabel",
+        "difficulty": "easy",
+        "success": true,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The LABEL view is opened."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "OpenSemiQuant",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The SEMI-QUANT view is opened."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "OpenMaps",
+        "difficulty": "easy",
+        "success": true,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The MAPS view is opened."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "ToggleSiMapping",
+        "difficulty": "medium",
+        "success": true,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text",
+          "state"
+        ],
+        "success_criteria": "The Si element map is toggled or displayed in the elements-of-interest workflow."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "OpenComposite",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The composite map view is opened."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "ReturnToMain",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "return",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The workflow returns to the main BSE image view."
+      }
+    ],
+    "steps": [],
+    "scope_last_subtask": "S8"
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend checks + declared local output check",
+    "required": [
+      "S3",
+      "S5",
+      "S6",
+      "A1"
+    ],
+    "passed": [
+      "S3",
+      "S5",
+      "S6",
+      "A1"
+    ],
+    "success": true,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T175632-eds-area-maps-r3-1746b7",
+    "guidance": "goal-only",
+    "budget_s": 180,
+    "human_interventions": 0,
+    "screen_only": true,
+    "selection": "prospective repeated trial; retain all attempts"
+  }
+}

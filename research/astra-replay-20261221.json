@@ -1,0 +1,1642 @@
+[
+  {
+    "source": "gpt-astra-20261220",
+    "index": 0,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_gripper",
+            "error": null,
+            "sim_s": 0.4,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.578,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.978,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.378,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.522,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 8.916,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.316,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_gripper",
+            "error": null,
+            "sim_s": 0.4,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.578,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.978,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.378,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.522,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 8.916,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.316,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 1,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_gripper",
+            "error": null,
+            "sim_s": 0.4,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.578,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.978,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.378,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.522,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 8.916,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.316,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_gripper",
+            "error": null,
+            "sim_s": 0.4,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.578,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.978,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.378,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.522,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 8.916,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.316,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.718,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 2,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.264,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.664,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.064,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.762,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 9.142,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.542,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.264,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.664,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.064,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.762,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 9.142,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.542,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 3,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.264,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.664,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.064,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.762,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 9.142,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.542,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "approach_tube",
+            "error": null,
+            "sim_s": 3.264,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 3.664,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "lift_tube",
+            "error": null,
+            "sim_s": 5.064,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "transfer_tube",
+            "error": null,
+            "sim_s": 7.762,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "lower_tube",
+            "error": null,
+            "sim_s": 9.142,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "release_tube",
+            "error": null,
+            "sim_s": 9.542,
+            "passed": true
+          },
+          {
+            "turn": 7,
+            "skill": "withdraw",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 10.93,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 4,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.526,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.462,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.396,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.526,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.462,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.396,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 5,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 0.4,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 1.2,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 5.326,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.862,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 8.196,
+            "passed": false
+          },
+          {
+            "turn": 8,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.762,
+            "passed": true
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.762,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 0.4,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 1.2,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 5.326,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.862,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 8.196,
+            "passed": false
+          },
+          {
+            "turn": 8,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.762,
+            "passed": true
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.762,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 6,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.52,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.92,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.17,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.136,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.536,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.52,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.92,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.17,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.136,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.536,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 7,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 7.75,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 8.15,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 9.668,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 10.468,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "approach_cap",
+            "error": "AttributeError",
+            "sim_s": 10.468,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 11.434,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 11.834,
+            "passed": false
+          },
+          {
+            "turn": 8,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 31.406,
+            "passed": false
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 31.406,
+            "passed": false
+          }
+        ],
+        "submitted": true,
+        "success": false
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 7.75,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 8.15,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 9.668,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 10.468,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "approach_cap",
+            "error": "AttributeError",
+            "sim_s": 10.468,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 11.434,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 11.834,
+            "passed": false
+          },
+          {
+            "turn": 8,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 31.406,
+            "passed": false
+          },
+          {
+            "turn": 9,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 31.406,
+            "passed": false
+          }
+        ],
+        "submitted": true,
+        "success": false
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 8,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.526,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.462,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.396,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.526,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.462,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.396,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 9,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.526,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.462,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.396,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.526,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.926,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.462,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.396,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.796,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.36,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 10,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.52,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.92,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.17,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.136,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.536,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.52,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.92,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.17,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.136,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.536,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  },
+  {
+    "source": "gpt-astra-20261220",
+    "index": 11,
+    "sha256": "8a2f25df1e31c4920fb0dbef112ef2b911c9605fdb6000b27de25dd434ec9ef7",
+    "results": {
+      "point": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.52,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.92,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.17,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.136,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.536,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      },
+      "label": {
+        "events": [
+          {
+            "turn": 1,
+            "skill": "open_grippers",
+            "error": null,
+            "sim_s": 0.8,
+            "passed": false
+          },
+          {
+            "turn": 2,
+            "skill": "approach_cap",
+            "error": null,
+            "sim_s": 4.52,
+            "passed": false
+          },
+          {
+            "turn": 3,
+            "skill": "grip_cap",
+            "error": null,
+            "sim_s": 4.92,
+            "passed": false
+          },
+          {
+            "turn": 4,
+            "skill": "lift_to_workspace",
+            "error": null,
+            "sim_s": 6.17,
+            "passed": false
+          },
+          {
+            "turn": 5,
+            "skill": "support_tube",
+            "error": null,
+            "sim_s": 7.136,
+            "passed": false
+          },
+          {
+            "turn": 6,
+            "skill": "grip_tube",
+            "error": null,
+            "sim_s": 7.536,
+            "passed": false
+          },
+          {
+            "turn": 7,
+            "skill": "unscrew_cap",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          },
+          {
+            "turn": 8,
+            "skill": "submit",
+            "error": null,
+            "sim_s": 27.146,
+            "passed": true
+          }
+        ],
+        "submitted": true,
+        "success": true
+      }
+    },
+    "simulations": 1
+  }
+]

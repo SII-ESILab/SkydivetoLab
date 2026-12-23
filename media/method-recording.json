@@ -1,0 +1,13 @@
+{
+  "schema": "skydivetolab.original-recording.v1",
+  "source_attempt": "20261218T205126-xrd-scan-r1-f3a730",
+  "source_record": "./records/model-20261218T205126-xrd-scan-r1-f3a730.json",
+  "record_sha256": "bb8381c8061f3dc55979d0f1b1355eb369dfd4ce8dc438b1359f6244984ef61f",
+  "recording": "./media/codex-sol-xrd-notes-r1-1x.mp4",
+  "recording_sha256": "c120e203a2649d666540452804b3276a75e23b585a41e94b5ee497e947973742",
+  "recording_duration_s": 96.1,
+  "playback_speed": 1,
+  "editing": "None; full original recording with policy waiting retained.",
+  "selection": "First prespecified note-conditioned XRD trial, not fastest selected run.",
+  "condition": "Requested Sol, static procedural notes v2; task-aware exploratory supplement."
+}

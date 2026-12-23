@@ -1,0 +1,10 @@
+Agent,Transfer click,Transfer letter,Cap click,Cap letter,Cap steps click,Cap steps letter
+Qwen3-VL-Plus,1/2,1/2,0/2,0/2,1/2,1/2
+DeepSeek-V4.1-Flash,1/2,2/2,0/2,0/2,0/2,1/2
+Gemini 3.1 Flash-Lite,2/2,2/2,0/2,0/2,2/2,2/2
+Qwen4-Max,2/2,2/2,0/2,0/2,2/2,2/2
+GLM-5.4,0/2,2/2,0/2,0/2,0/2,2/2
+Kimi K3.1 Pro,0/2,2/2,0/2,0/2,1/2,2/2
+GPT-5.6 Sol,2/2,2/2,0/2,0/2,2/2,2/2
+GPT-5.6 Terra,0/2,2/2,0/2,0/2,0/2,2/2
+GPT-6.3 Astra,2/2,2/2,0/2,0/2,2/2,2/2

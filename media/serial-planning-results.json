@@ -1,0 +1,32 @@
+{
+  "schema": "skydivetolab.figure-provenance.v1",
+  "study": "serial-planning-cli-20261219-v1",
+  "master_plan_sha256": "324d9ba5ae8aed1d31d222a4b1a56e904237d47550c7088040dfddf7e1b4b754",
+  "sources": [
+    {
+      "cohort": "browser-serial-direct-cli-20261219-v3",
+      "sha256": "a71e4b19323e4f07a2fae5c59c7f1f43a6d6832712ae148712fd5a3307e78771",
+      "plan_sha256": "0e46b726804d3ab9dcd4f420f843eeb7c052ea3e038a538173bce0e12d300e4f",
+      "review_sha256": "b1799767456b63834eee18b5b5623774400bbf7f40d3c4470a0c447b5fa194da",
+      "evaluated_implementation_commit": "64e5c8d78d51b2942137c0a41ef4074c4d56af7c"
+    },
+    {
+      "cohort": "browser-serial-plan-act-cli-20261219-v1",
+      "sha256": "fb876040db91b334e4c8b4ea073cfb7657de3615e0fa5000863dbd57a0ad2494",
+      "plan_sha256": "3bfa36211d834f970a776a43803b2aaa834b6c53396a6c6a7195155ed15d65d8",
+      "review_sha256": "30cd624b6a41f7ecfdf29c2b81cf41eca849de469b3fee877ca27e3252ba39cb",
+      "evaluated_implementation_commit": "64e5c8d78d51b2942137c0a41ef4074c4d56af7c"
+    }
+  ],
+  "continuation_audits": [
+    {
+      "path": "docs/evaluation/serial-planning-continuation-20261219-1.json",
+      "sha256": "3be2b6f22b19cdf56452040e2eda9fa48954d4943320c0101c7934122bb62ded",
+      "decision": "Continue only the remaining ten unattempted cells, in their original order and unchanged settings/hashes; preserve Sol planner seed601 as unknown. Stop again on any new infrastructure error, with no automatic retry or timeout increase.",
+      "continuation_script_sha256": "ce1a3138e49c6dc93400195dd91f506052fbdde76dd54ef3f9f834120b3e93eb"
+    }
+  ],
+  "generator_sha256": "b9f49369c3cbfc2b92513bdf698fa190bc6ce2d35b867cc3fd7540e468e2a723",
+  "image_sha256": "d2ffd340666bd4abdb8013ca97ed97ecf95b2a14fc33ade158dfdc7bd643283d",
+  "scope": "Exploratory known-task serial-v2 comparison; shared planner/worker budget, persistent worker in both conditions. Not ScienceCUA, randomized/held-out evidence or a model ranking."
+}

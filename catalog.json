@@ -1,0 +1,101 @@
+{
+  "schema": "skydive-lab.catalog.v1",
+  "updated": "2026-12-16",
+  "projects": [
+    {
+      "id": "autobio",
+      "name": "AutoBio",
+      "category": "Biology & instruments",
+      "status": "native",
+      "status_label": "Native task connected",
+      "description": "Original MuJoCo robot tasks: pipetting, thermal cycler manipulation, tube rack transfer and dual-arm cap removal through browser interfaces.",
+      "tasks": "Dual-arm pipetting, thermal cycler lid closure, tube rack transfer and cap removal.",
+      "scope": "Original physics + controller + grader. Local live interface; hosted reference video.",
+      "source": "https://github.com/autobio-bench/AutoBio",
+      "website": "https://github.com/autobio-bench/AutoBio",
+      "demo": "./pipette.html",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "labosbench",
+      "name": "LabOSBench",
+      "category": "Scientific instrument control",
+      "status": "native",
+      "status_label": "Local instrument adapter",
+      "description": "Original browser simulators for scientific instrument operation, connected through a shared task workbench.",
+      "tasks": "Seven workflows across SEM, XRD, EDS and scanning probe microscopy.",
+      "scope": "Original instrument UI and frontend subtask checks. Live operation uses the local adapter; independent replay verification is not provided.",
+      "source": "https://github.com/Su-ISE-2001/LABOSBENCH",
+      "website": "https://su-ise-2001.github.io/LABOSBENCH/",
+      "demo": "./instruments.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "labutopia",
+      "name": "LabUtopia",
+      "category": "Chemistry & manipulation",
+      "status": "ported",
+      "status_label": "Two MuJoCo task ports",
+      "description": "Scientific robot tasks for bottle pickup and beaker transport.",
+      "tasks": "Two task ports with positional criteria from the public LabUtopia controllers.",
+      "scope": "Local MuJoCo scene and Panda controller; original Isaac Sim environment installation is being tested separately.",
+      "source": "https://github.com/Rui-li023/LabUtopia",
+      "website": "https://rui-li023.github.io/labutopia-site/",
+      "checked": "2026-12-16",
+      "demo": "./robots.html?task=labutopia-pick"
+    },
+    {
+      "id": "embodiedlab",
+      "name": "EmbodiedLab",
+      "category": "Scientific discovery",
+      "status": "planned",
+      "status_label": "Adapter planned",
+      "description": "Physics-based experiments in which an embodied agent acts to discover an unknown result.",
+      "tasks": "Mechanics, circuits, optics, thermal physics and chemistry.",
+      "scope": "Public upstream source. Requires an Isaac Sim environment; not connected to this platform yet.",
+      "source": "https://github.com/HexaFuture/EmbodiedLab",
+      "website": "https://github.com/HexaFuture/EmbodiedLab",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "labimus",
+      "name": "Labimus",
+      "category": "Dexterous chemistry",
+      "status": "ported",
+      "status_label": "Balance preparation task port",
+      "description": "Humanoid dexterous manipulation in a chemical laboratory, including a solid weighing workflow.",
+      "tasks": "Balance door, weighing boat placement and tare; preparation subset of the published workflow.",
+      "scope": "Local MuJoCo scene and Panda controller. Reference run currently incomplete. Original Labimus simulator source is not available from the checked project page.",
+      "source": null,
+      "website": "https://labimus.github.io/",
+      "checked": "2026-12-16",
+      "demo": "./robots.html?task=labimus-balance"
+    },
+    {
+      "id": "labdojo",
+      "name": "LabDojo",
+      "category": "Wet-lab workflows",
+      "status": "watch",
+      "status_label": "Watching simulator release",
+      "description": "Foundry-scale wet-lab simulation with public workflow descriptions and demonstrations.",
+      "tasks": "Dilution, unknown sample measurement, instrument recovery and scheduling.",
+      "scope": "Public project materials; full simulator not integrated. Our browser tasks are independent adaptations.",
+      "source": "https://github.com/LabDojo/LabDojo",
+      "website": "https://labdojo.github.io/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "safelab",
+      "name": "SafeLab",
+      "category": "Scientific robot manipulation",
+      "status": "watch",
+      "status_label": "Watching source release",
+      "description": "ICML 2026 benchmark for scientific robot manipulation with trajectory-level safety evaluation.",
+      "tasks": "Laboratory manipulation with instrument, contact and liquid-handling constraints.",
+      "scope": "Paper and project page are public. Project page marks GitHub and dataset release as forthcoming.",
+      "source": null,
+      "website": "https://changwinde.github.io/SafeLab/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

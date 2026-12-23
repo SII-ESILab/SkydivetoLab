@@ -1,0 +1,2122 @@
+{
+  "model": "gpt-6.3-astra",
+  "client": "Codex CLI 0.179.0",
+  "notes": "Matched starts and prompts. One letter run was interrupted before submission and repeated once. 104 requests including the interruption. The failed click run included a controller error on step five.",
+  "attempts": [
+    {
+      "model": "gpt-6.3-astra",
+      "task": "transfer",
+      "seed": 211,
+      "method": "point",
+      "guided": false,
+      "status": "submitted",
+      "success": true,
+      "requests": 9,
+      "layout": {
+        "A": [
+          "approach_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "release_tube",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "withdraw",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "submit",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "transfer_tube",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "grip_tube",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "open_gripper",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "lift_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ],
+        "I": [
+          "lower_tube",
+          [
+            711,
+            568,
+            1007,
+            625
+          ]
+        ]
+      },
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "turns": [
+        {
+          "label": "G",
+          "x": 717,
+          "y": 727,
+          "hit": "G",
+          "action": "open_gripper",
+          "feedback": "open_gripper",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 717,
+          "y": 107,
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 717,
+          "y": 623,
+          "hit": "F",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 717,
+          "y": 830,
+          "hit": "H",
+          "action": "lift_tube",
+          "feedback": "lift_tube",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 717,
+          "y": 520,
+          "hit": "E",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "controller_error": null
+        },
+        {
+          "label": "I",
+          "x": 717,
+          "y": 933,
+          "hit": "I",
+          "action": "lower_tube",
+          "feedback": "lower_tube",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 717,
+          "y": 211,
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 717,
+          "y": 314,
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 717,
+          "y": 417,
+          "hit": "D",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_gripper",
+        "approach_tube",
+        "grip_tube",
+        "lift_tube",
+        "transfer_tube",
+        "lower_tube",
+        "release_tube",
+        "withdraw",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "transfer",
+      "seed": 211,
+      "method": "label",
+      "guided": false,
+      "status": "submitted",
+      "success": true,
+      "requests": 9,
+      "layout": {
+        "A": [
+          "approach_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "release_tube",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "withdraw",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "submit",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "transfer_tube",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "grip_tube",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "open_gripper",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "lift_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ],
+        "I": [
+          "lower_tube",
+          [
+            711,
+            568,
+            1007,
+            625
+          ]
+        ]
+      },
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "turns": [
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "open_gripper",
+          "feedback": "open_gripper",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "lift_tube",
+          "feedback": "lift_tube",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "controller_error": null
+        },
+        {
+          "label": "I",
+          "x": 839,
+          "y": 933,
+          "hit": "I",
+          "action": "lower_tube",
+          "feedback": "lower_tube",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_gripper",
+        "approach_tube",
+        "grip_tube",
+        "lift_tube",
+        "transfer_tube",
+        "lower_tube",
+        "release_tube",
+        "withdraw",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "transfer",
+      "seed": 212,
+      "method": "label",
+      "guided": false,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "approach_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "submit",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_tube",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "withdraw",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "transfer_tube",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "lower_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "open_gripper",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ],
+        "I": [
+          "release_tube",
+          [
+            711,
+            568,
+            1007,
+            625
+          ]
+        ]
+      },
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "turns": [
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "lift_tube",
+          "feedback": "lift_tube",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "lower_tube",
+          "feedback": "lower_tube",
+          "controller_error": null
+        },
+        {
+          "label": "I",
+          "x": 839,
+          "y": 933,
+          "hit": "I",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "approach_tube",
+        "grip_tube",
+        "lift_tube",
+        "transfer_tube",
+        "lower_tube",
+        "release_tube",
+        "withdraw",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "transfer",
+      "seed": 212,
+      "method": "point",
+      "guided": false,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "approach_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "submit",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_tube",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "withdraw",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "transfer_tube",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "lower_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "open_gripper",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ],
+        "I": [
+          "release_tube",
+          [
+            711,
+            568,
+            1007,
+            625
+          ]
+        ]
+      },
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "turns": [
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "lift_tube",
+          "feedback": "lift_tube",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "lower_tube",
+          "feedback": "lower_tube",
+          "controller_error": null
+        },
+        {
+          "label": "I",
+          "x": 839,
+          "y": 933,
+          "hit": "I",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "approach_tube",
+        "grip_tube",
+        "lift_tube",
+        "transfer_tube",
+        "lower_tube",
+        "release_tube",
+        "withdraw",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 211,
+      "method": "point",
+      "guided": false,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 211,
+      "method": "label",
+      "guided": false,
+      "status": "submitted",
+      "success": true,
+      "requests": 9,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "grip_tube",
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 212,
+      "method": "label",
+      "guided": false,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "F",
+          "x": 839,
+          "y": 624,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 212,
+      "method": "point",
+      "guided": false,
+      "status": "submitted",
+      "success": false,
+      "requests": 9,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "rejected approach_cap",
+          "controller_error": "AttributeError"
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": false,
+      "executed": [
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "open_grippers",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 211,
+      "method": "point",
+      "guided": true,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 211,
+      "method": "label",
+      "guided": true,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 212,
+      "method": "label",
+      "guided": true,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "task": "unscrew",
+      "seed": 212,
+      "method": "point",
+      "guided": true,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 314,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 727,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 417,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 830,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 520,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "controller_error": null
+        }
+      ],
+      "native_success": true,
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ]
+    }
+  ]
+}

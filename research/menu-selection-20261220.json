@@ -1,0 +1,110 @@
+[
+  {
+    "task": "transfer",
+    "train": 212,
+    "test": 211,
+    "fit": [
+      6,
+      6
+    ],
+    "tests": {
+      "normalized": [
+        3,
+        6
+      ],
+      "pixels": [
+        7,
+        8
+      ],
+      "keep": [
+        4,
+        5
+      ],
+      "rotate": [
+        3,
+        5
+      ]
+    }
+  },
+  {
+    "task": "transfer",
+    "train": 211,
+    "test": 212,
+    "fit": [
+      3,
+      6
+    ],
+    "tests": {
+      "normalized": [
+        6,
+        6
+      ],
+      "pixels": [
+        7,
+        6
+      ],
+      "keep": [
+        1,
+        6
+      ],
+      "rotate": [
+        5,
+        5
+      ]
+    }
+  },
+  {
+    "task": "unscrew",
+    "train": 212,
+    "test": 211,
+    "fit": [
+      8,
+      3
+    ],
+    "tests": {
+      "normalized": [
+        7,
+        1
+      ],
+      "pixels": [
+        4,
+        3
+      ],
+      "keep": [
+        6,
+        3
+      ],
+      "rotate": [
+        6,
+        2
+      ]
+    }
+  },
+  {
+    "task": "unscrew",
+    "train": 211,
+    "test": 212,
+    "fit": [
+      7,
+      1
+    ],
+    "tests": {
+      "normalized": [
+        8,
+        3
+      ],
+      "pixels": [
+        4,
+        3
+      ],
+      "keep": [
+        6,
+        5
+      ],
+      "rotate": [
+        6,
+        3
+      ]
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "sem-preparation": {
+    "task_id": "sem-prepare",
+    "record": "./records/prospective-20261218T143835-sem-prepare-r1-43479b.json",
+    "original": "./media/skydive-sem-preparation-1x.mp4",
+    "preview": "./media/sem-preparation-preview.mp4",
+    "duration_s": 16.07,
+    "screen_playback_speed": 2,
+    "method": "Actual screen recording, accelerated; no frame synthesis"
+  },
+  "xrd-preparation": {
+    "task_id": "xrd-prepare",
+    "record": "./records/prospective-20261218T143949-xrd-prepare-r1-5f24ce.json",
+    "original": "./media/skydive-xrd-preparation-1x.mp4",
+    "preview": "./media/xrd-preparation-preview.mp4",
+    "duration_s": 10.3,
+    "screen_playback_speed": 2,
+    "method": "Actual screen recording, accelerated; no frame synthesis"
+  },
+  "eds-area-maps": {
+    "task_id": "eds-area-maps",
+    "revision": "eds-area-v1",
+    "record": "./records/prospective-20261218T175549-eds-area-maps-r1-274592.json",
+    "original": "./media/skydive-eds-area-maps-1x.mp4",
+    "preview": "./media/skydive-eds-area-maps-1x.mp4",
+    "duration_s": 19.1,
+    "screen_playback_speed": 1,
+    "method": "Actual original screen recording; no frame synthesis; audited local composite-output check"
+  }
+}

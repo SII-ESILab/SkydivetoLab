@@ -1,0 +1,19 @@
+{
+  "source_attempt": "20261218T215042-quantify-r1-e174d9",
+  "selection": "First prespecified Sol quantification cell; not fastest or best selected run",
+  "source_video_sha256": "d4fc914fc0d0a8b2539a1964e06e384bd4b4bfa69ec1509e2f99a2c60f09e8cc",
+  "source_duration_s": 61.1,
+  "preview_duration_s": 15.3,
+  "speed": 4,
+  "editing": "Uniform 4x speed, no interval cuts, no synthesized frames; policy waiting retained at 4x",
+  "encoder": "n9.0.2-17-g2a571b6068-20260930 built with gcc 16.2.0 (crosstool-NG 1.29.0.7_b1a94f6)",
+  "duration_validation": "Source 61.1 s / 4 = 15.275 s; encoded 15.3 s at 20 fps.",
+  "schema": "skydivetolab.recording-preview.v1",
+  "source_record": "./records/browser-20261218T215042-quantify-r1-e174d9.json",
+  "source_record_sha256": "19b7d4b0b180fce1c6bb046dbef404884610e29b12d288febebcad5e00d106b7",
+  "recording": "./media/codex-sol-quantify-seed301-1x.mp4",
+  "preview": "./media/codex-sol-quantify-seed301-4x-preview.mp4",
+  "poster": "./media/codex-sol-quantify-seed301-final.jpg",
+  "preview_sha256": "d2a4c9392180d166add5b2cc5f2767c2af7fbe7f599ee0899fbcb9d59efd577b",
+  "condition": "Requested Sol CLI; goal-only; independent browser simulation; seed 301"
+}

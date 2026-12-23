@@ -1,0 +1,11 @@
+{
+  "schema": "skydive-lab.instrument-runtime.v1",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "instruments": [
+    "sem",
+    "xrd",
+    "eds",
+    "spm"
+  ],
+  "base_path": "/SkydivetoLab"
+}

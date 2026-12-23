@@ -1,0 +1,1432 @@
+{
+  "baseline_sha256": "545168729fb8acd6204deffc6eca98287484607b48ac5ab414266bb2ac0994f3",
+  "plan_sha256": "3c3938a388f5b64af07385348ed7f09eeda5a4d2d9480dde7284a939edf430b5",
+  "prompt": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nOperating procedure for this task. Open grippers. Approach the cap and grip the cap. Lift to the workspace. Support the tube, then grip the tube. Unscrew the cap and submit. Follow these steps in order, using the feedback to continue where you left off.",
+  "history": "One ephemeral conversation per trial. Same action feedback and screenshot prompts as six other models, with Codex session history and structured output.",
+  "scoring": "Submission plus native success, unsubmitted failure, interrupted unknown. No repeat of started calls.",
+  "attempts": [
+    {
+      "model": "gpt-5.6-sol",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "status": "submitted",
+      "success": true,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "E",
+          "x": 859,
+          "y": 332,
+          "hit": "C",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0"
+        },
+        {
+          "label": "F",
+          "x": 859,
+          "y": 398,
+          "hit": "D",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b"
+        },
+        {
+          "label": "D",
+          "x": 859,
+          "y": 266,
+          "hit": null,
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59"
+        },
+        {
+          "label": "C",
+          "x": 859,
+          "y": 200,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203"
+        },
+        {
+          "label": "A",
+          "x": 859,
+          "y": 68,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd"
+        },
+        {
+          "label": "H",
+          "x": 859,
+          "y": 530,
+          "hit": "E",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1"
+        },
+        {
+          "label": "B",
+          "x": 859,
+          "y": 134,
+          "hit": "A",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca"
+        },
+        {
+          "label": "G",
+          "x": 859,
+          "y": 464,
+          "hit": null,
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046"
+        }
+      ],
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": true,
+      "hashes": {
+        "record.json": "2fdc7dbc6324adb6bd9dde1a75f55a214fb3e3ae261b5ba05b50926a8a71726a",
+        "trace.jsonl": "2cc49cfb89d4ade6bff31ddd56e66394be4c86e69a0e531b91e123aabfdad73d",
+        "attempt.json": "a96e6424446b17f9a5693a458ada05a70cdec6efcdb55fede2b9ca260765e4d0"
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "status": "submitted",
+      "success": false,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "E",
+          "x": 860,
+          "y": 332,
+          "hit": "C",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0"
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 518,
+          "hit": "E",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "b1de8c720d582cb6e957957ae6876f153dab727b0500afec07cd26f500aff7ee"
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 620,
+          "hit": "F",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "823eaabf7b0e3392d73952a697ce48e6df16315d505db1e2ef116cc4ee60b581"
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 414,
+          "hit": "D",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "d5946ccbbcef9cbef482f47b41693ffcad85d845dc7b3de2c5bdf9336aed8636"
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 311,
+          "hit": "C",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "faa02faa2753d48c8ab70998fe1db1582a174c7c0d821e8b2eb9c0e70ed215c1"
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 107,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "a473867620d3e4a9b19e6dda1946bb1bdc91d507691356bbe3cdec873a72b26a"
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 827,
+          "hit": "H",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "e9a82f5ea345354410edd4621da8c7ead24983dc08ad189a2bc0e126f0e8e755"
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 209,
+          "hit": "B",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "c2b67cc4f4a1d1c0c31e687b95f5d9de8b111850ab674f2cf4a6c37cd7f158ca"
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 723,
+          "hit": "G",
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "719f6ea69cd4e0b68b411ff6ede1e4ef1f464a1807679a96f8d2d912c6882ff9"
+        }
+      ],
+      "executed": [
+        "lift_to_workspace",
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": false,
+      "hashes": {
+        "record.json": "7ef00ae7ef4c70f662f2e808f7bd6794252f30aa7819cc8e01c679f4b243ed2c",
+        "trace.jsonl": "37b94ca2764a68bd55f9576604dffea3441c3a0c3e3d4af1b37c7f7c33669b8b",
+        "attempt.json": "dbffd99c38c37d0a3b14472b5fc228af26382ef76b05fc55238eb94765e524a3"
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "status": "submitted",
+      "success": true,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "E",
+          "x": 717,
+          "y": 521,
+          "hit": "E",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0"
+        },
+        {
+          "label": "F",
+          "x": 717,
+          "y": 622,
+          "hit": "F",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "69d9c963e51b94492d800a1147fbeb2319bc5e061f974498298978a9446ad6cf"
+        },
+        {
+          "label": "D",
+          "x": 717,
+          "y": 416,
+          "hit": "D",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "a79d3cea592874f903b12ef7a65fe4826d9805f8f3c20bc658030a7bde6e9872"
+        },
+        {
+          "label": "C",
+          "x": 717,
+          "y": 312,
+          "hit": "C",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203"
+        },
+        {
+          "label": "A",
+          "x": 717,
+          "y": 106,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd"
+        },
+        {
+          "label": "H",
+          "x": 717,
+          "y": 828,
+          "hit": "H",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1"
+        },
+        {
+          "label": "B",
+          "x": 717,
+          "y": 209,
+          "hit": "B",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca"
+        },
+        {
+          "label": "G",
+          "x": 717,
+          "y": 725,
+          "hit": "G",
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046"
+        }
+      ],
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": true,
+      "hashes": {
+        "record.json": "8204fddd1b75cd8a19c44e0a5f25b88592528e4fa5fad9cf0499d7c14f004be5",
+        "trace.jsonl": "6f31028eca50441f6c5c9865baf85c0dfb4350b6d9f0bdc2dd1ad51aee2b4e40",
+        "attempt.json": "6afa460be6e736e4cdc2bfc18be0e369903912f822810787e28b003919667786"
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "status": "submitted",
+      "success": true,
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "E",
+          "x": 734,
+          "y": 331,
+          "hit": "C",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0"
+        },
+        {
+          "label": "F",
+          "x": 734,
+          "y": 398,
+          "hit": "D",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b"
+        },
+        {
+          "label": "D",
+          "x": 734,
+          "y": 266,
+          "hit": null,
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59"
+        },
+        {
+          "label": "C",
+          "x": 734,
+          "y": 199,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203"
+        },
+        {
+          "label": "A",
+          "x": 734,
+          "y": 68,
+          "hit": "A",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd"
+        },
+        {
+          "label": "H",
+          "x": 734,
+          "y": 530,
+          "hit": "E",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "ae8de807421c1aa9d41f684e171639fc23beb363db076beea6d51f0b13374770"
+        },
+        {
+          "label": "B",
+          "x": 734,
+          "y": 134,
+          "hit": "A",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca"
+        },
+        {
+          "label": "G",
+          "x": 734,
+          "y": 464,
+          "hit": null,
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046"
+        }
+      ],
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": true,
+      "hashes": {
+        "record.json": "156ae32e3b4bc46e7dead3525436e90cb85c0c10704e348808b09f4920b8e425",
+        "trace.jsonl": "519103f185aa8717bbefac05590fd84aadde9ae2d11fad19096caee9a8074cd8",
+        "attempt.json": "be7cb1db58e52d4cd9d7d8188a856cc129616c326984686dd7621ce7f8859ed3"
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "status": "submitted",
+      "success": true,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "F",
+          "x": 859,
+          "y": 398,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7"
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 473,
+          "hit": null,
+          "action": null,
+          "feedback": "missed all buttons",
+          "screen_sha256": "89a97cb584a41cc9040e7b2a4ec00e238ab47d66d1bf8196888923965f89d2d1"
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 620,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "89a97cb584a41cc9040e7b2a4ec00e238ab47d66d1bf8196888923965f89d2d1"
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 312,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "faa4940f15c63deae29f21267364707bc2ac56b09c819337029e5a770068c691"
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 106,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "99676ae3988758b475df65c3c705ab5a64dba28c26db8e9ccd6a2000dfda4f52"
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 209,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "e3af5ab4a53ad6cf3d849de7ab1498468b8f579bd41175365c4b66e152336aca"
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 725,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "539519f1d66c215959b14475edb3e8330c9063d4c95a49a0d16f3fd04a8f7601"
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 414,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "c031070d363abcaf477f371e69d189a4558c89bea4e401b216f9ab9360f9e65b"
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 828,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "60cf6bc7061c0e5aef3e2fcdd60194c027ae056b2552cd9e2bd83aef5b89c835"
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 517,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "077e547c7b46b527f14446a2d41388ea006eb003c8ce1f768a37152863d67826"
+        }
+      ],
+      "executed": [
+        "grip_tube",
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": true,
+      "hashes": {
+        "record.json": "01dd1b6d3126b60c7a1da2f74a0e916cc53590f4c00231a250750a613b949aea",
+        "trace.jsonl": "c9cc012cfb65d1eab4a5cf974f2aea74256777ea243586ad968a8e1aad9ad211",
+        "attempt.json": "08109a11dcb657885acef25c88d5c0cbd67083e1a9b7246bd4c88acdfccf93ae"
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "status": "submitted",
+      "success": true,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "F",
+          "x": 839,
+          "y": 623,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7"
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 313,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a"
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 108,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890"
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559"
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 725,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8"
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 416,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3"
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 828,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d"
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 518,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86"
+        }
+      ],
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": true,
+      "hashes": {
+        "record.json": "24436ac0797c30ae83fd8e071b7404f4618fcc159007cc13d41de2d6ac044f79",
+        "trace.jsonl": "fd6e77d2a8c4ee5c508f3b07d81f2ba246d3fef9832bdfe948ad3b7abcf2b24a",
+        "attempt.json": "fbd5ea7fe346fdb8b62f976dbfa528b66cb2c35666e3a607f232017235cb657a"
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "status": "submitted",
+      "success": true,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "F",
+          "x": 839,
+          "y": 622,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7"
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 312,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a"
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 106,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890"
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 209,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559"
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 725,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8"
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 416,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3"
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 828,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d"
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 519,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86"
+        }
+      ],
+      "executed": [
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": true,
+      "hashes": {
+        "record.json": "2865bc4d2ef09bdd37032f14a50d12b7b2b8f5d243440a3d9cfb1548aa9a59ea",
+        "trace.jsonl": "6d37ad3caaf1edd2e370605919856a7f382280f6363b431832240f6fef019978",
+        "attempt.json": "9c7e25de70cec1ab8be181910b7a1954d9e18a78cf70919232e0e3109758e5f0"
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "status": "submitted",
+      "success": true,
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "turns": [
+        {
+          "label": "F",
+          "x": 859,
+          "y": 398,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7"
+        },
+        {
+          "label": "F",
+          "x": 839,
+          "y": 622,
+          "hit": "F",
+          "action": "open_grippers",
+          "feedback": "open_grippers",
+          "screen_sha256": "89a97cb584a41cc9040e7b2a4ec00e238ab47d66d1bf8196888923965f89d2d1"
+        },
+        {
+          "label": "C",
+          "x": 839,
+          "y": 315,
+          "hit": "C",
+          "action": "approach_cap",
+          "feedback": "approach_cap",
+          "screen_sha256": "faa4940f15c63deae29f21267364707bc2ac56b09c819337029e5a770068c691"
+        },
+        {
+          "label": "A",
+          "x": 839,
+          "y": 107,
+          "hit": "A",
+          "action": "grip_cap",
+          "feedback": "grip_cap",
+          "screen_sha256": "99676ae3988758b475df65c3c705ab5a64dba28c26db8e9ccd6a2000dfda4f52"
+        },
+        {
+          "label": "B",
+          "x": 839,
+          "y": 211,
+          "hit": "B",
+          "action": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "screen_sha256": "e3af5ab4a53ad6cf3d849de7ab1498468b8f579bd41175365c4b66e152336aca"
+        },
+        {
+          "label": "G",
+          "x": 839,
+          "y": 724,
+          "hit": "G",
+          "action": "support_tube",
+          "feedback": "support_tube",
+          "screen_sha256": "539519f1d66c215959b14475edb3e8330c9063d4c95a49a0d16f3fd04a8f7601"
+        },
+        {
+          "label": "D",
+          "x": 839,
+          "y": 419,
+          "hit": "D",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "screen_sha256": "c031070d363abcaf477f371e69d189a4558c89bea4e401b216f9ab9360f9e65b"
+        },
+        {
+          "label": "H",
+          "x": 839,
+          "y": 828,
+          "hit": "H",
+          "action": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "screen_sha256": "60cf6bc7061c0e5aef3e2fcdd60194c027ae056b2552cd9e2bd83aef5b89c835"
+        },
+        {
+          "label": "E",
+          "x": 839,
+          "y": 523,
+          "hit": "E",
+          "action": "submit",
+          "feedback": "submit",
+          "screen_sha256": "e067a2ba534eade0436cafd96f9d08b28a24fadaf3236fbfb40d0001e803f2cd"
+        }
+      ],
+      "executed": [
+        "grip_tube",
+        "open_grippers",
+        "approach_cap",
+        "grip_cap",
+        "lift_to_workspace",
+        "support_tube",
+        "grip_tube",
+        "unscrew_cap",
+        "submit"
+      ],
+      "native_success": true,
+      "hashes": {
+        "record.json": "ba77fd33b23e4aa0f57544f558f6513dd929e94a82abe27d4657aa5edafac279",
+        "trace.jsonl": "6761ce1780eee42d15f57f12e57c53c22f92895432553215e8c7ec23d1123dc5",
+        "attempt.json": "5d2ee0877ef02d43b3dc4851c7519e13170f8151adaaba568e8a53c5fc0c4627"
+      }
+    }
+  ]
+}

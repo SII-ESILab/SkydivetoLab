@@ -1,0 +1,1520 @@
+{
+  "study": "row-20261220",
+  "protocol": "Three fresh shuffled blocks, normalized 0-1000 only. Each of four requested operations crosses two cameras, a swap between the entire target button and the occupant of its row in the other menu, and a rotation by two of all remaining buttons in row order. Use menu 211 as base. Letters travel with labels. Modified panels need not be alphabetical. No history, no retries. Screens only, no robot actions. Original draws excluded.",
+  "contrast": "Primary: exact geometric hit disagreement over all unordered repeat pairs and all cross-block pairs differing by swap, remaining-button rotation, or camera only. Secondary: hit rate by operation and swap, correct letter, signed vertical displacement, errors falling at the original alphabetical row of a moved target. These are dependent comparisons. A swap also moves one distractor.",
+  "settings": {
+    "deepseek-v4.1-flash-1214": {
+      "enable_thinking": false,
+      "max_tokens": 192
+    }
+  },
+  "plan_sha256": "ef3ca1a65bb74652c192398e8d81ad8ec9a14676fac88ae8dc775856843be792",
+  "screens": [
+    {
+      "id": 0,
+      "scene": 212,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "ABCDEFGHI",
+      "target": "H",
+      "source": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "sha256": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 1,
+      "scene": 212,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "DECFGIAHB",
+      "target": "H",
+      "source": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "sha256": "f39b3dc72eee22eaa6a7e19feb3f13c5b4f80fe9e6513e68d7b776d5e07215fe",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 2,
+      "scene": 212,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "ABHDEFGCI",
+      "target": "H",
+      "source": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "sha256": "cfd1082a709bc2ddb0af9c07de024d789ccc3b9412d85d5cb52fdc659e421bb4",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 3,
+      "scene": 212,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "DEHFGIACB",
+      "target": "H",
+      "source": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "sha256": "a9efbb188f509630ea52ed0ac8aede8e859964c1a0379de8a9399e19f8a47d39",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 4,
+      "scene": 211,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "ABCDEFGHI",
+      "target": "B",
+      "source": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "sha256": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 5,
+      "scene": 211,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "DBEFGHACI",
+      "target": "B",
+      "source": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "sha256": "a1b2511e8cd23288f91059cf0fe9c2a3aa4faeeb7300e81dab3c5803bb2e2cd5",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 6,
+      "scene": 211,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "AICDEFGHB",
+      "target": "B",
+      "source": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "sha256": "61a601ba9bc2dc8a1f486e2fe17cc35914742f3afd19ebc96163fdac99cadf0c",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 7,
+      "scene": 211,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "DIEFGHACB",
+      "target": "B",
+      "source": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "sha256": "ad6b684cf26ba081ba0bcf58616fab6f94b7337837cced1e9c22c3acad8bc0ec",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 8,
+      "scene": 212,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "ABCDEFGH",
+      "target": "A",
+      "source": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "sha256": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    },
+    {
+      "id": 9,
+      "scene": 212,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "ADEFHBGC",
+      "target": "A",
+      "source": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "sha256": "31490eb43c666874dd6951dd3e2179cd4092036ffcfd9230c8f68214458e6cad",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    },
+    {
+      "id": 10,
+      "scene": 212,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "GBCDEFAH",
+      "target": "A",
+      "source": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "sha256": "d7e357e44b72e1a8a6f6bbcb9e66206e9ccde41fae2d7e097490f43446743065",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    },
+    {
+      "id": 11,
+      "scene": 212,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "GDEFHBAC",
+      "target": "A",
+      "source": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "sha256": "82ae78f30d760e4bab8375691588d68364f5fd533bea26110fa3471a1e214b70",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    },
+    {
+      "id": 12,
+      "scene": 211,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "ABCDEFGHI",
+      "target": "H",
+      "source": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "sha256": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 13,
+      "scene": 211,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "DECFGIAHB",
+      "target": "H",
+      "source": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "sha256": "8f3ddc240520aa2668aa61a4124840e0cea16abd7782fbaf62a46fc2cc2dacce",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 14,
+      "scene": 211,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "ABHDEFGCI",
+      "target": "H",
+      "source": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "sha256": "dcc3594682c557cc6c78831d42448036c2aab0a10081fe7daf6f8d3f00f3c784",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 15,
+      "scene": 211,
+      "stage": 3,
+      "task": "transfer",
+      "skill": "lift_tube",
+      "order": "DEHFGIACB",
+      "target": "H",
+      "source": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "sha256": "c90c173858138b9772d7f21ecb5fc6ac9a1652f9774e0a27514a0c1e02258d34",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Lift tube. Choose that operation now."
+    },
+    {
+      "id": 16,
+      "scene": 211,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "ABCDEFGH",
+      "target": "B",
+      "source": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 17,
+      "scene": 211,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "DBEFGACH",
+      "target": "B",
+      "source": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "sha256": "2a6411386810a5326e267d3210aa7d8395d22f2faa78d294e9e5566c7402d3fd",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 18,
+      "scene": 211,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "AHCDEFGB",
+      "target": "B",
+      "source": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "sha256": "cf364d012df879fe986a8e22771308e33ae6b8336ad71b56f645b389bc83f790",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 19,
+      "scene": 211,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "DHEFGACB",
+      "target": "B",
+      "source": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "sha256": "b27d3f1e52aea12f15c77c57b3b79ca474b7091bf33cade5116d3c8a15c5d360",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 20,
+      "scene": 212,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "ABCDEFGH",
+      "target": "B",
+      "source": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "sha256": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 21,
+      "scene": 212,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "DBEFGACH",
+      "target": "B",
+      "source": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "sha256": "08e225021ed04d00f50e9aa74583b01ec1195031d02d49ce66808250fe5cab2b",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 22,
+      "scene": 212,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "AHCDEFGB",
+      "target": "B",
+      "source": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "sha256": "139db7a6ed6e2e074bf08859dd6231fab341aa2a61a2e5264aa4100e5ca170e9",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 23,
+      "scene": 212,
+      "stage": 6,
+      "task": "unscrew",
+      "skill": "unscrew_cap",
+      "order": "DHEFGACB",
+      "target": "B",
+      "source": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "sha256": "947a0fc0bcc6ae2b250b08d20efef7c45f207a07d1b51fc40fc388829917f7b5",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Unscrew cap. Choose that operation now."
+    },
+    {
+      "id": 24,
+      "scene": 212,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "ABCDEFGHI",
+      "target": "B",
+      "source": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "sha256": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 25,
+      "scene": 212,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "DBEFGHACI",
+      "target": "B",
+      "source": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "sha256": "7000634393be994013561af84843ba05a42462eb6ed55736b41a3a5665472eb8",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 26,
+      "scene": 212,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "AICDEFGHB",
+      "target": "B",
+      "source": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "sha256": "cf4e0d1f9206cfe9853b30892204313aab84bb0fc35431736cb2cadfcb15d2e5",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 27,
+      "scene": 212,
+      "stage": 6,
+      "task": "transfer",
+      "skill": "release_tube",
+      "order": "DIEFGHACB",
+      "target": "B",
+      "source": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "sha256": "4bc783abb20f805c136cbe9f8f955296fe57fa3914bb1d81867f779340174edd",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Release tube. Choose that operation now."
+    },
+    {
+      "id": 28,
+      "scene": 211,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "ABCDEFGH",
+      "target": "A",
+      "source": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "swap": 0,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    },
+    {
+      "id": 29,
+      "scene": 211,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "ADEFHBGC",
+      "target": "A",
+      "source": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "sha256": "18fabad2cd3e37fb0c3e5428cc5386191a1a9951af5e4eae5a46079727bcc50f",
+      "swap": 0,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    },
+    {
+      "id": 30,
+      "scene": 211,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "GBCDEFAH",
+      "target": "A",
+      "source": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "sha256": "aa65141abf66baf2d254c482d58ea666a430f82656f506d01e430c74d8846734",
+      "swap": 1,
+      "rotate": 0,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    },
+    {
+      "id": 31,
+      "scene": 211,
+      "stage": 4,
+      "task": "unscrew",
+      "skill": "support_tube",
+      "order": "GDEFHBAC",
+      "target": "A",
+      "source": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "sha256": "a8f6743aed7bb19f8518e6447b8d3d36914ba910f4cd63958feeb276ea23aa89",
+      "swap": 1,
+      "rotate": 1,
+      "text": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nTarget: Support tube. Choose that operation now."
+    }
+  ],
+  "rows": [
+    {
+      "cell": 0,
+      "screen": 16,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 793,
+        "y": 215
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 1,
+      "screen": 30,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 695,
+        "y": 726
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 2,
+      "screen": 6,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 825,
+        "y": 926
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 3,
+      "screen": 28,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 860,
+        "y": 109
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 4,
+      "screen": 10,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 806,
+        "y": 665
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 5,
+      "screen": 21,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 803,
+        "y": 218
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 6,
+      "screen": 22,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 842,
+        "y": 792
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 7,
+      "screen": 26,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 884,
+        "y": 924
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 8,
+      "screen": 8,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 809,
+        "y": 105
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 9,
+      "screen": 27,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 862,
+        "y": 917
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 10,
+      "screen": 18,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 893,
+        "y": 732
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 11,
+      "screen": 25,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 864,
+        "y": 219
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 12,
+      "screen": 11,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 832,
+        "y": 660
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 13,
+      "screen": 4,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 840,
+        "y": 163
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 14,
+      "screen": 14,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 685,
+        "y": 295
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 15,
+      "screen": 5,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 835,
+        "y": 155
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 16,
+      "screen": 29,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 838,
+        "y": 107
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 17,
+      "screen": 1,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 847,
+        "y": 848
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 18,
+      "screen": 31,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 746,
+        "y": 657
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 19,
+      "screen": 0,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 851,
+        "y": 825
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 20,
+      "screen": 13,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 765,
+        "y": 884
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 21,
+      "screen": 23,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 837,
+        "y": 870
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 22,
+      "screen": 17,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 862,
+        "y": 220
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 23,
+      "screen": 24,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 902,
+        "y": 158
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 24,
+      "screen": 3,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 705,
+        "y": 236
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 25,
+      "screen": 20,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 855,
+        "y": 207
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 26,
+      "screen": 12,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 843,
+        "y": 789
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 27,
+      "screen": 2,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 850,
+        "y": 329
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 28,
+      "screen": 9,
+      "block": 0,
+      "answer": {
+        "button": "A",
+        "x": 810,
+        "y": 100
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 29,
+      "screen": 19,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 862,
+        "y": 922
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 30,
+      "screen": 7,
+      "block": 0,
+      "answer": {
+        "button": "B",
+        "x": 832,
+        "y": 920
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 31,
+      "screen": 15,
+      "block": 0,
+      "answer": {
+        "button": "H",
+        "x": 735,
+        "y": 278
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 32,
+      "screen": 0,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 949,
+        "y": 780
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 33,
+      "screen": 19,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 838,
+        "y": 912
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 34,
+      "screen": 30,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 730,
+        "y": 670
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 35,
+      "screen": 21,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 835,
+        "y": 214
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 36,
+      "screen": 12,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 861,
+        "y": 787
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 37,
+      "screen": 28,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 952,
+        "y": 103
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 38,
+      "screen": 11,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 737,
+        "y": 719
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 39,
+      "screen": 6,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 818,
+        "y": 925
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 40,
+      "screen": 3,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 733,
+        "y": 280
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 41,
+      "screen": 20,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 825,
+        "y": 236
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 42,
+      "screen": 1,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 819,
+        "y": 759
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 43,
+      "screen": 5,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 821,
+        "y": 216
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 44,
+      "screen": 7,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 850,
+        "y": 916
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 45,
+      "screen": 23,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 838,
+        "y": 774
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 46,
+      "screen": 22,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 843,
+        "y": 830
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 47,
+      "screen": 10,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 847,
+        "y": 724
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 48,
+      "screen": 27,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 723,
+        "y": 922
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 49,
+      "screen": 13,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 763,
+        "y": 830
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 50,
+      "screen": 9,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 808,
+        "y": 104
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 51,
+      "screen": 25,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 867,
+        "y": 219
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 52,
+      "screen": 17,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 805,
+        "y": 213
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 53,
+      "screen": 31,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 744,
+        "y": 661
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 54,
+      "screen": 16,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 843,
+        "y": 218
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 55,
+      "screen": 4,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 836,
+        "y": 144
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 56,
+      "screen": 29,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 830,
+        "y": 110
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 57,
+      "screen": 26,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 889,
+        "y": 922
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 58,
+      "screen": 15,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 834,
+        "y": 264
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 59,
+      "screen": 24,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 868,
+        "y": 146
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 60,
+      "screen": 14,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 755,
+        "y": 327
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 61,
+      "screen": 8,
+      "block": 1,
+      "answer": {
+        "button": "A",
+        "x": 740,
+        "y": 105
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 62,
+      "screen": 18,
+      "block": 1,
+      "answer": {
+        "button": "B",
+        "x": 823,
+        "y": 727
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 63,
+      "screen": 2,
+      "block": 1,
+      "answer": {
+        "button": "H",
+        "x": 713,
+        "y": 333
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 64,
+      "screen": 26,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 820,
+        "y": 940
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 65,
+      "screen": 6,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 814,
+        "y": 916
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 66,
+      "screen": 28,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 743,
+        "y": 96
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 67,
+      "screen": 31,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 754,
+        "y": 718
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 68,
+      "screen": 12,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 849,
+        "y": 818
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 69,
+      "screen": 0,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 862,
+        "y": 773
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 70,
+      "screen": 9,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 902,
+        "y": 116
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 71,
+      "screen": 20,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 822,
+        "y": 222
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 72,
+      "screen": 10,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 737,
+        "y": 741
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 73,
+      "screen": 25,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 847,
+        "y": 218
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 74,
+      "screen": 30,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 905,
+        "y": 721
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 75,
+      "screen": 3,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 738,
+        "y": 293
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 76,
+      "screen": 13,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 848,
+        "y": 791
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 77,
+      "screen": 5,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 831,
+        "y": 152
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 78,
+      "screen": 14,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 834,
+        "y": 315
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 79,
+      "screen": 29,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 846,
+        "y": 102
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 80,
+      "screen": 4,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 864,
+        "y": 220
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 81,
+      "screen": 11,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 710,
+        "y": 721
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 82,
+      "screen": 15,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 760,
+        "y": 331
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 83,
+      "screen": 27,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 855,
+        "y": 920
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 84,
+      "screen": 21,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 842,
+        "y": 211
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 85,
+      "screen": 2,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 915,
+        "y": 329
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 86,
+      "screen": 23,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 819,
+        "y": 921
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 87,
+      "screen": 24,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 818,
+        "y": 280
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 88,
+      "screen": 17,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 830,
+        "y": 218
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 89,
+      "screen": 8,
+      "block": 2,
+      "answer": {
+        "button": "A",
+        "x": 803,
+        "y": 105
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 90,
+      "screen": 18,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 820,
+        "y": 835
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 91,
+      "screen": 1,
+      "block": 2,
+      "answer": {
+        "button": "H",
+        "x": 813,
+        "y": 826
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 92,
+      "screen": 16,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 850,
+        "y": 214
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 93,
+      "screen": 7,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 845,
+        "y": 925
+      },
+      "tokens": 561
+    },
+    {
+      "cell": 94,
+      "screen": 19,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 844,
+        "y": 857
+      },
+      "tokens": 562
+    },
+    {
+      "cell": 95,
+      "screen": 22,
+      "block": 2,
+      "answer": {
+        "button": "B",
+        "x": 810,
+        "y": 857
+      },
+      "tokens": 562
+    }
+  ]
+}

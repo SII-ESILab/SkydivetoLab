@@ -1,0 +1,2355 @@
+{
+  "study": "coordinates-20261220",
+  "protocol": "One request per cell. No retries. Exact skill text supplied, no history. Geometric hit on instructed button is primary, correct letter secondary. Invalid replies miss. Infrastructure failures unknown. Independent camera and menu seeds. Same images in both conditions. No robot is driven by these diagnostic responses.",
+  "script": "0f82ae569cc3dc524afde0d94172306ca539dcac36ea1c3ffa2020dc0772a92f",
+  "settings": {
+    "glm-5.4": {
+      "reasoning_effort": "low",
+      "max_tokens": 768
+    },
+    "qwen4-max": {
+      "enable_thinking": false,
+      "max_tokens": 192
+    },
+    "deepseek-v4.1-flash-1214": {
+      "enable_thinking": false,
+      "max_tokens": 192
+    }
+  },
+  "plan_sha256": "f4607149371350ab627596b400f3d69917a24292081bafd77b202c4cd509f01d",
+  "layouts": {
+    "transfer211": {
+      "A": [
+        "approach_tube",
+        [
+          711,
+          40,
+          1007,
+          97
+        ]
+      ],
+      "B": [
+        "release_tube",
+        [
+          711,
+          106,
+          1007,
+          163
+        ]
+      ],
+      "C": [
+        "withdraw",
+        [
+          711,
+          172,
+          1007,
+          229
+        ]
+      ],
+      "D": [
+        "submit",
+        [
+          711,
+          238,
+          1007,
+          295
+        ]
+      ],
+      "E": [
+        "transfer_tube",
+        [
+          711,
+          304,
+          1007,
+          361
+        ]
+      ],
+      "F": [
+        "grip_tube",
+        [
+          711,
+          370,
+          1007,
+          427
+        ]
+      ],
+      "G": [
+        "open_gripper",
+        [
+          711,
+          436,
+          1007,
+          493
+        ]
+      ],
+      "H": [
+        "lift_tube",
+        [
+          711,
+          502,
+          1007,
+          559
+        ]
+      ],
+      "I": [
+        "lower_tube",
+        [
+          711,
+          568,
+          1007,
+          625
+        ]
+      ]
+    },
+    "unscrew211": {
+      "A": [
+        "support_tube",
+        [
+          711,
+          40,
+          1007,
+          97
+        ]
+      ],
+      "B": [
+        "unscrew_cap",
+        [
+          711,
+          106,
+          1007,
+          163
+        ]
+      ],
+      "C": [
+        "lift_to_workspace",
+        [
+          711,
+          172,
+          1007,
+          229
+        ]
+      ],
+      "D": [
+        "grip_cap",
+        [
+          711,
+          238,
+          1007,
+          295
+        ]
+      ],
+      "E": [
+        "open_grippers",
+        [
+          711,
+          304,
+          1007,
+          361
+        ]
+      ],
+      "F": [
+        "approach_cap",
+        [
+          711,
+          370,
+          1007,
+          427
+        ]
+      ],
+      "G": [
+        "submit",
+        [
+          711,
+          436,
+          1007,
+          493
+        ]
+      ],
+      "H": [
+        "grip_tube",
+        [
+          711,
+          502,
+          1007,
+          559
+        ]
+      ]
+    },
+    "transfer212": {
+      "A": [
+        "approach_tube",
+        [
+          711,
+          40,
+          1007,
+          97
+        ]
+      ],
+      "B": [
+        "submit",
+        [
+          711,
+          106,
+          1007,
+          163
+        ]
+      ],
+      "C": [
+        "lift_tube",
+        [
+          711,
+          172,
+          1007,
+          229
+        ]
+      ],
+      "D": [
+        "grip_tube",
+        [
+          711,
+          238,
+          1007,
+          295
+        ]
+      ],
+      "E": [
+        "withdraw",
+        [
+          711,
+          304,
+          1007,
+          361
+        ]
+      ],
+      "F": [
+        "transfer_tube",
+        [
+          711,
+          370,
+          1007,
+          427
+        ]
+      ],
+      "G": [
+        "lower_tube",
+        [
+          711,
+          436,
+          1007,
+          493
+        ]
+      ],
+      "H": [
+        "open_gripper",
+        [
+          711,
+          502,
+          1007,
+          559
+        ]
+      ],
+      "I": [
+        "release_tube",
+        [
+          711,
+          568,
+          1007,
+          625
+        ]
+      ]
+    },
+    "unscrew212": {
+      "A": [
+        "grip_cap",
+        [
+          711,
+          40,
+          1007,
+          97
+        ]
+      ],
+      "B": [
+        "lift_to_workspace",
+        [
+          711,
+          106,
+          1007,
+          163
+        ]
+      ],
+      "C": [
+        "approach_cap",
+        [
+          711,
+          172,
+          1007,
+          229
+        ]
+      ],
+      "D": [
+        "grip_tube",
+        [
+          711,
+          238,
+          1007,
+          295
+        ]
+      ],
+      "E": [
+        "submit",
+        [
+          711,
+          304,
+          1007,
+          361
+        ]
+      ],
+      "F": [
+        "open_grippers",
+        [
+          711,
+          370,
+          1007,
+          427
+        ]
+      ],
+      "G": [
+        "support_tube",
+        [
+          711,
+          436,
+          1007,
+          493
+        ]
+      ],
+      "H": [
+        "unscrew_cap",
+        [
+          711,
+          502,
+          1007,
+          559
+        ]
+      ]
+    }
+  },
+  "prompts": {
+    "normalized": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.",
+    "pixels": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates in original image pixels, top left (0,0), bottom right (1023,639). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck."
+  },
+  "suffix": "\nTarget: {skill}. Choose that operation now.",
+  "rows": [
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-03.png",
+      "sha256": "e40bf858efb1f5447d760bcdffa8def4254132c6098cf1af263c60fb5e866b6a",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 0,
+      "answer": {
+        "button": "C",
+        "x": 855,
+        "y": 198
+      },
+      "status": "response",
+      "latency": 1.108,
+      "tokens": 1005
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-03.png",
+      "sha256": "e40bf858efb1f5447d760bcdffa8def4254132c6098cf1af263c60fb5e866b6a",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 1,
+      "answer": {
+        "button": "C",
+        "x": 867,
+        "y": 198
+      },
+      "status": "response",
+      "latency": 1.232,
+      "tokens": 1008
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-03.png",
+      "sha256": "e40bf858efb1f5447d760bcdffa8def4254132c6098cf1af263c60fb5e866b6a",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 2,
+      "answer": {
+        "button": "C",
+        "x": 838,
+        "y": 204
+      },
+      "status": "response",
+      "latency": 1.669,
+      "tokens": 805
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-03.png",
+      "sha256": "e40bf858efb1f5447d760bcdffa8def4254132c6098cf1af263c60fb5e866b6a",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 3,
+      "answer": {
+        "button": "C",
+        "x": 839,
+        "y": 310
+      },
+      "status": "response",
+      "latency": 1.725,
+      "tokens": 814
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-03.png",
+      "sha256": "e40bf858efb1f5447d760bcdffa8def4254132c6098cf1af263c60fb5e866b6a",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 4,
+      "answer": {
+        "button": "C",
+        "x": 711,
+        "y": 286
+      },
+      "status": "response",
+      "latency": 1.077,
+      "tokens": 561
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-03.png",
+      "sha256": "e40bf858efb1f5447d760bcdffa8def4254132c6098cf1af263c60fb5e866b6a",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 5,
+      "answer": {
+        "button": "C",
+        "x": 856,
+        "y": 207
+      },
+      "status": "response",
+      "latency": 0.748,
+      "tokens": 554
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-06.png",
+      "sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 6,
+      "answer": {
+        "button": "H",
+        "x": 884,
+        "y": 531
+      },
+      "status": "response",
+      "latency": 1.222,
+      "tokens": 1011
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-06.png",
+      "sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 7,
+      "answer": {
+        "button": "H",
+        "x": 858,
+        "y": 531
+      },
+      "status": "response",
+      "latency": 0.975,
+      "tokens": 1007
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-06.png",
+      "sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 8,
+      "answer": {
+        "button": "H",
+        "x": 839,
+        "y": 826
+      },
+      "status": "response",
+      "latency": 2.038,
+      "tokens": 815
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-06.png",
+      "sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 9,
+      "answer": {
+        "button": "H",
+        "x": 857,
+        "y": 529
+      },
+      "status": "response",
+      "latency": 1.846,
+      "tokens": 806
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-06.png",
+      "sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 10,
+      "answer": {
+        "button": "H",
+        "x": 854,
+        "y": 563
+      },
+      "status": "response",
+      "latency": 0.933,
+      "tokens": 555
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-06.png",
+      "sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 11,
+      "answer": {
+        "button": "H",
+        "x": 851,
+        "y": 750
+      },
+      "status": "response",
+      "latency": 0.921,
+      "tokens": 562
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-06.png",
+      "sha256": "c43b00ed19a57124c81e6039b56cb7973cdb0f3a4747074fa57b73a818e122ce",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 12,
+      "answer": {
+        "button": "H",
+        "x": 859,
+        "y": 538
+      },
+      "status": "response",
+      "latency": 1.213,
+      "tokens": 1017
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-06.png",
+      "sha256": "c43b00ed19a57124c81e6039b56cb7973cdb0f3a4747074fa57b73a818e122ce",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 13,
+      "answer": {
+        "button": "C",
+        "x": 859,
+        "y": 199
+      },
+      "status": "response",
+      "latency": 2.872,
+      "tokens": 1114
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-06.png",
+      "sha256": "c43b00ed19a57124c81e6039b56cb7973cdb0f3a4747074fa57b73a818e122ce",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 14,
+      "answer": {
+        "button": "H",
+        "x": 858,
+        "y": 529
+      },
+      "status": "response",
+      "latency": 1.863,
+      "tokens": 806
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-06.png",
+      "sha256": "c43b00ed19a57124c81e6039b56cb7973cdb0f3a4747074fa57b73a818e122ce",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 15,
+      "answer": {
+        "button": "H",
+        "x": 839,
+        "y": 826
+      },
+      "status": "response",
+      "latency": 1.832,
+      "tokens": 815
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-06.png",
+      "sha256": "c43b00ed19a57124c81e6039b56cb7973cdb0f3a4747074fa57b73a818e122ce",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 16,
+      "answer": {
+        "button": "H",
+        "x": 929,
+        "y": 800
+      },
+      "status": "response",
+      "latency": 1.066,
+      "tokens": 562
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-06.png",
+      "sha256": "c43b00ed19a57124c81e6039b56cb7973cdb0f3a4747074fa57b73a818e122ce",
+      "target": "H",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 17,
+      "answer": {
+        "button": "H",
+        "x": 848,
+        "y": 574
+      },
+      "status": "response",
+      "latency": 0.998,
+      "tokens": 555
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-06.png",
+      "sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 18,
+      "answer": {
+        "button": "B",
+        "x": 859,
+        "y": 135
+      },
+      "status": "response",
+      "latency": 1.502,
+      "tokens": 1019
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-06.png",
+      "sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 19,
+      "answer": {
+        "button": "B",
+        "x": 845,
+        "y": 135
+      },
+      "status": "response",
+      "latency": 1.315,
+      "tokens": 1011
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-06.png",
+      "sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 20,
+      "answer": {
+        "button": "B",
+        "x": 839,
+        "y": 208
+      },
+      "status": "response",
+      "latency": 1.775,
+      "tokens": 815
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-06.png",
+      "sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 21,
+      "answer": {
+        "button": "B",
+        "x": 858,
+        "y": 133
+      },
+      "status": "response",
+      "latency": 1.728,
+      "tokens": 806
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-06.png",
+      "sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 22,
+      "answer": {
+        "button": "B",
+        "x": 847,
+        "y": 155
+      },
+      "status": "response",
+      "latency": 1.033,
+      "tokens": 555
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-06.png",
+      "sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 23,
+      "answer": {
+        "button": "B",
+        "x": 844,
+        "y": 212
+      },
+      "status": "response",
+      "latency": 0.703,
+      "tokens": 562
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-06.png",
+      "sha256": "656369a25b462d0944318f67f98e3e5c044e33af9ec0386531a73f1c5976b310",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 24,
+      "answer": {
+        "button": "I",
+        "x": 850,
+        "y": 595
+      },
+      "status": "response",
+      "latency": 1.157,
+      "tokens": 1005
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-06.png",
+      "sha256": "656369a25b462d0944318f67f98e3e5c044e33af9ec0386531a73f1c5976b310",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 25,
+      "answer": {
+        "button": "I",
+        "x": 859,
+        "y": 594
+      },
+      "status": "response",
+      "latency": 1.148,
+      "tokens": 1000
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-06.png",
+      "sha256": "656369a25b462d0944318f67f98e3e5c044e33af9ec0386531a73f1c5976b310",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 26,
+      "answer": {
+        "button": "I",
+        "x": 858,
+        "y": 596
+      },
+      "status": "response",
+      "latency": 1.906,
+      "tokens": 805
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-06.png",
+      "sha256": "656369a25b462d0944318f67f98e3e5c044e33af9ec0386531a73f1c5976b310",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 27,
+      "answer": {
+        "button": "I",
+        "x": 839,
+        "y": 928
+      },
+      "status": "response",
+      "latency": 1.58,
+      "tokens": 814
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-06.png",
+      "sha256": "656369a25b462d0944318f67f98e3e5c044e33af9ec0386531a73f1c5976b310",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 28,
+      "answer": {
+        "button": "I",
+        "x": 843,
+        "y": 928
+      },
+      "status": "response",
+      "latency": 1.492,
+      "tokens": 561
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-06.png",
+      "sha256": "656369a25b462d0944318f67f98e3e5c044e33af9ec0386531a73f1c5976b310",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 29,
+      "answer": {
+        "button": "I",
+        "x": 815,
+        "y": 569
+      },
+      "status": "response",
+      "latency": 0.92,
+      "tokens": 554
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-03.png",
+      "sha256": "9b673f18c3ef16b93afc7c9163ee7982453d2e155a01641420068a5899607537",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 30,
+      "answer": {
+        "button": "C",
+        "x": 856,
+        "y": 199
+      },
+      "status": "response",
+      "latency": 1.536,
+      "tokens": 999
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-03.png",
+      "sha256": "9b673f18c3ef16b93afc7c9163ee7982453d2e155a01641420068a5899607537",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 31,
+      "answer": {
+        "button": "C",
+        "x": 868,
+        "y": 200
+      },
+      "status": "response",
+      "latency": 1.243,
+      "tokens": 1014
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-03.png",
+      "sha256": "9b673f18c3ef16b93afc7c9163ee7982453d2e155a01641420068a5899607537",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 32,
+      "answer": {
+        "button": "C",
+        "x": 839,
+        "y": 311
+      },
+      "status": "response",
+      "latency": 1.724,
+      "tokens": 814
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-03.png",
+      "sha256": "9b673f18c3ef16b93afc7c9163ee7982453d2e155a01641420068a5899607537",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 33,
+      "answer": {
+        "button": "C",
+        "x": 858,
+        "y": 198
+      },
+      "status": "response",
+      "latency": 1.706,
+      "tokens": 805
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-03.png",
+      "sha256": "9b673f18c3ef16b93afc7c9163ee7982453d2e155a01641420068a5899607537",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 34,
+      "answer": {
+        "button": "C",
+        "x": 848,
+        "y": 215
+      },
+      "status": "response",
+      "latency": 0.956,
+      "tokens": 554
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 212,
+      "file": "transfer-212-212-03.png",
+      "sha256": "9b673f18c3ef16b93afc7c9163ee7982453d2e155a01641420068a5899607537",
+      "target": "C",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 35,
+      "answer": {
+        "button": "C",
+        "x": 730,
+        "y": 247
+      },
+      "status": "response",
+      "latency": 0.784,
+      "tokens": 561
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-04.png",
+      "sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 36,
+      "answer": {
+        "button": "A",
+        "x": 840,
+        "y": 104
+      },
+      "status": "response",
+      "latency": 1.082,
+      "tokens": 1005
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-04.png",
+      "sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 37,
+      "answer": {
+        "button": "A",
+        "x": 859,
+        "y": 67
+      },
+      "status": "response",
+      "latency": 1.204,
+      "tokens": 994
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-04.png",
+      "sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 38,
+      "answer": {
+        "button": "A",
+        "x": 857,
+        "y": 68
+      },
+      "status": "response",
+      "latency": 1.796,
+      "tokens": 804
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-04.png",
+      "sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 39,
+      "answer": {
+        "button": "A",
+        "x": 716,
+        "y": 105
+      },
+      "status": "response",
+      "latency": 1.732,
+      "tokens": 814
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-04.png",
+      "sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 40,
+      "answer": {
+        "button": "A",
+        "x": 939,
+        "y": 100
+      },
+      "status": "response",
+      "latency": 1.513,
+      "tokens": 561
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 211,
+      "file": "unscrew-211-211-04.png",
+      "sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 41,
+      "answer": {
+        "button": "A",
+        "x": 837,
+        "y": 105
+      },
+      "status": "response",
+      "latency": 1.204,
+      "tokens": 554
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-04.png",
+      "sha256": "dcf3af154fbf859d1cd2ba11f673c7e768fa3fa18b4917453bed564b651ce51b",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 42,
+      "answer": {
+        "button": "G",
+        "x": 872,
+        "y": 465
+      },
+      "status": "response",
+      "latency": 1.05,
+      "tokens": 1000
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-04.png",
+      "sha256": "dcf3af154fbf859d1cd2ba11f673c7e768fa3fa18b4917453bed564b651ce51b",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 43,
+      "answer": {
+        "button": "G",
+        "x": 855,
+        "y": 464
+      },
+      "status": "response",
+      "latency": 1.118,
+      "tokens": 1006
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-04.png",
+      "sha256": "dcf3af154fbf859d1cd2ba11f673c7e768fa3fa18b4917453bed564b651ce51b",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 44,
+      "answer": {
+        "button": "G",
+        "x": 839,
+        "y": 724
+      },
+      "status": "response",
+      "latency": 1.95,
+      "tokens": 814
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-04.png",
+      "sha256": "dcf3af154fbf859d1cd2ba11f673c7e768fa3fa18b4917453bed564b651ce51b",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 45,
+      "answer": {
+        "button": "G",
+        "x": 858,
+        "y": 463
+      },
+      "status": "response",
+      "latency": 1.711,
+      "tokens": 805
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-04.png",
+      "sha256": "dcf3af154fbf859d1cd2ba11f673c7e768fa3fa18b4917453bed564b651ce51b",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 46,
+      "answer": {
+        "button": "G",
+        "x": 851,
+        "y": 474
+      },
+      "status": "response",
+      "latency": 1.0,
+      "tokens": 554
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 211,
+      "menu": 212,
+      "file": "unscrew-211-212-04.png",
+      "sha256": "dcf3af154fbf859d1cd2ba11f673c7e768fa3fa18b4917453bed564b651ce51b",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 47,
+      "answer": {
+        "button": "G",
+        "x": 825,
+        "y": 663
+      },
+      "status": "response",
+      "latency": 0.846,
+      "tokens": 561
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-06.png",
+      "sha256": "f04f603148bc7a4f86741ab0141e728ef28a2df06b7ad08acf96e57702afa933",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 48,
+      "answer": {
+        "button": "I",
+        "x": 863,
+        "y": 594
+      },
+      "status": "response",
+      "latency": 1.092,
+      "tokens": 1006
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-06.png",
+      "sha256": "f04f603148bc7a4f86741ab0141e728ef28a2df06b7ad08acf96e57702afa933",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 49,
+      "answer": {
+        "button": "I",
+        "x": 860,
+        "y": 596
+      },
+      "status": "response",
+      "latency": 4.028,
+      "tokens": 1145
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-06.png",
+      "sha256": "f04f603148bc7a4f86741ab0141e728ef28a2df06b7ad08acf96e57702afa933",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 50,
+      "answer": {
+        "button": "I",
+        "x": 862,
+        "y": 595
+      },
+      "status": "response",
+      "latency": 2.253,
+      "tokens": 805
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-06.png",
+      "sha256": "f04f603148bc7a4f86741ab0141e728ef28a2df06b7ad08acf96e57702afa933",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 51,
+      "answer": null,
+      "status": "response",
+      "latency": 1.872,
+      "tokens": 813
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-06.png",
+      "sha256": "f04f603148bc7a4f86741ab0141e728ef28a2df06b7ad08acf96e57702afa933",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 52,
+      "answer": {
+        "button": "I",
+        "x": 818,
+        "y": 923
+      },
+      "status": "response",
+      "latency": 0.911,
+      "tokens": 561
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 212,
+      "file": "transfer-211-212-06.png",
+      "sha256": "f04f603148bc7a4f86741ab0141e728ef28a2df06b7ad08acf96e57702afa933",
+      "target": "I",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 53,
+      "answer": {
+        "button": "I",
+        "x": 860,
+        "y": 606
+      },
+      "status": "response",
+      "latency": 0.922,
+      "tokens": 554
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-06.png",
+      "sha256": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 54,
+      "answer": {
+        "button": "B",
+        "x": 874,
+        "y": 137
+      },
+      "status": "response",
+      "latency": 1.156,
+      "tokens": 1000
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-06.png",
+      "sha256": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 55,
+      "answer": {
+        "button": "B",
+        "x": 861,
+        "y": 134
+      },
+      "status": "response",
+      "latency": 1.175,
+      "tokens": 1015
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-06.png",
+      "sha256": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 56,
+      "answer": {
+        "button": "B",
+        "x": 840,
+        "y": 207
+      },
+      "status": "response",
+      "latency": 1.811,
+      "tokens": 815
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-06.png",
+      "sha256": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 57,
+      "answer": {
+        "button": "B",
+        "x": 858,
+        "y": 133
+      },
+      "status": "response",
+      "latency": 1.436,
+      "tokens": 806
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-06.png",
+      "sha256": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "pixels",
+      "cell": 58,
+      "answer": {
+        "button": "B",
+        "x": 857,
+        "y": 150
+      },
+      "status": "response",
+      "latency": 0.789,
+      "tokens": 555
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-06.png",
+      "sha256": "e65b0e156b925f89dfe25c6f75dd825ffff17a5c319997163c7f3a6cb4b50a2e",
+      "target": "B",
+      "skill": "unscrew_cap",
+      "units": "normalized",
+      "cell": 59,
+      "answer": {
+        "button": "B",
+        "x": 809,
+        "y": 214
+      },
+      "status": "response",
+      "latency": 1.082,
+      "tokens": 562
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-04.png",
+      "sha256": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 60,
+      "answer": {
+        "button": "A",
+        "x": 860,
+        "y": 66
+      },
+      "status": "response",
+      "latency": 1.107,
+      "tokens": 1005
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-04.png",
+      "sha256": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 61,
+      "answer": {
+        "button": "A",
+        "x": 860,
+        "y": 68
+      },
+      "status": "response",
+      "latency": 1.144,
+      "tokens": 999
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-04.png",
+      "sha256": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 62,
+      "answer": {
+        "button": "A",
+        "x": 858,
+        "y": 68
+      },
+      "status": "response",
+      "latency": 1.74,
+      "tokens": 804
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-04.png",
+      "sha256": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 63,
+      "answer": {
+        "button": "A",
+        "x": 840,
+        "y": 106
+      },
+      "status": "response",
+      "latency": 1.531,
+      "tokens": 814
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-04.png",
+      "sha256": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 64,
+      "answer": {
+        "button": "A",
+        "x": 726,
+        "y": 105
+      },
+      "status": "response",
+      "latency": 0.824,
+      "tokens": 561
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 211,
+      "file": "unscrew-212-211-04.png",
+      "sha256": "8b7b915780902eb39cd97ecb75a04b6c3e34a92b553d253e3b248878efe2b599",
+      "target": "A",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 65,
+      "answer": {
+        "button": "A",
+        "x": 834,
+        "y": 100
+      },
+      "status": "response",
+      "latency": 1.232,
+      "tokens": 554
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-06.png",
+      "sha256": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 66,
+      "answer": {
+        "button": "B",
+        "x": 867,
+        "y": 133
+      },
+      "status": "response",
+      "latency": 2.601,
+      "tokens": 1098
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-06.png",
+      "sha256": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 67,
+      "answer": {
+        "button": "B",
+        "x": 864,
+        "y": 133
+      },
+      "status": "response",
+      "latency": 1.056,
+      "tokens": 1000
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-06.png",
+      "sha256": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 68,
+      "answer": {
+        "button": "B",
+        "x": 838,
+        "y": 207
+      },
+      "status": "response",
+      "latency": 1.948,
+      "tokens": 814
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-06.png",
+      "sha256": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 69,
+      "answer": {
+        "button": "B",
+        "x": 858,
+        "y": 133
+      },
+      "status": "response",
+      "latency": 1.643,
+      "tokens": 805
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-06.png",
+      "sha256": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 70,
+      "answer": {
+        "button": "B",
+        "x": 835,
+        "y": 111
+      },
+      "status": "response",
+      "latency": 0.926,
+      "tokens": 554
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-06.png",
+      "sha256": "f238ce89fa39f9f0452549ec30a303e90ef475426c331f181e6c7d897a2af638",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 71,
+      "answer": {
+        "button": "B",
+        "x": 811,
+        "y": 152
+      },
+      "status": "response",
+      "latency": 0.826,
+      "tokens": 561
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-06.png",
+      "sha256": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 72,
+      "answer": {
+        "button": "B",
+        "x": 856,
+        "y": 135
+      },
+      "status": "response",
+      "latency": 1.043,
+      "tokens": 1000
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-06.png",
+      "sha256": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 73,
+      "answer": {
+        "button": "B",
+        "x": 851,
+        "y": 134
+      },
+      "status": "response",
+      "latency": 1.09,
+      "tokens": 994
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-06.png",
+      "sha256": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 74,
+      "answer": {
+        "button": "B",
+        "x": 859,
+        "y": 133
+      },
+      "status": "response",
+      "latency": 1.513,
+      "tokens": 805
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-06.png",
+      "sha256": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 75,
+      "answer": {
+        "button": "B",
+        "x": 839,
+        "y": 207
+      },
+      "status": "response",
+      "latency": 2.296,
+      "tokens": 814
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-06.png",
+      "sha256": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "normalized",
+      "cell": 76,
+      "answer": {
+        "button": "B",
+        "x": 837,
+        "y": 219
+      },
+      "status": "response",
+      "latency": 1.004,
+      "tokens": 561
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 6,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-06.png",
+      "sha256": "403c8c394a8fc90c237c78fa51f7fb6c36fc2125b0761123c42d131be9d818ec",
+      "target": "B",
+      "skill": "release_tube",
+      "units": "pixels",
+      "cell": 77,
+      "answer": {
+        "button": "B",
+        "x": 874,
+        "y": 148
+      },
+      "status": "response",
+      "latency": 0.939,
+      "tokens": 554
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-04.png",
+      "sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 78,
+      "answer": {
+        "button": "G",
+        "x": 872,
+        "y": 464
+      },
+      "status": "response",
+      "latency": 1.297,
+      "tokens": 1015
+    },
+    {
+      "model": "glm-5.4",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-04.png",
+      "sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 79,
+      "answer": {
+        "button": "G",
+        "x": 858,
+        "y": 465
+      },
+      "status": "response",
+      "latency": 1.262,
+      "tokens": 1001
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-04.png",
+      "sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 80,
+      "answer": {
+        "button": "G",
+        "x": 839,
+        "y": 724
+      },
+      "status": "response",
+      "latency": 1.671,
+      "tokens": 814
+    },
+    {
+      "model": "qwen4-max",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-04.png",
+      "sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 81,
+      "answer": {
+        "button": "G",
+        "x": 858,
+        "y": 463
+      },
+      "status": "response",
+      "latency": 1.644,
+      "tokens": 805
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-04.png",
+      "sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "pixels",
+      "cell": 82,
+      "answer": {
+        "button": "G",
+        "x": 872,
+        "y": 572
+      },
+      "status": "response",
+      "latency": 0.925,
+      "tokens": 554
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "unscrew",
+      "stage": 4,
+      "scene": 212,
+      "menu": 212,
+      "file": "unscrew-212-212-04.png",
+      "sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+      "target": "G",
+      "skill": "support_tube",
+      "units": "normalized",
+      "cell": 83,
+      "answer": {
+        "button": "G",
+        "x": 828,
+        "y": 670
+      },
+      "status": "response",
+      "latency": 0.776,
+      "tokens": 561
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-03.png",
+      "sha256": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 84,
+      "answer": {
+        "button": "H",
+        "x": 861,
+        "y": 528
+      },
+      "status": "response",
+      "latency": 1.097,
+      "tokens": 1006
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-03.png",
+      "sha256": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 85,
+      "answer": {
+        "button": "H",
+        "x": 858,
+        "y": 528
+      },
+      "status": "response",
+      "latency": 1.167,
+      "tokens": 1000
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-03.png",
+      "sha256": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 86,
+      "answer": {
+        "button": "H",
+        "x": 857,
+        "y": 529
+      },
+      "status": "response",
+      "latency": 1.625,
+      "tokens": 805
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-03.png",
+      "sha256": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 87,
+      "answer": {
+        "button": "H",
+        "x": 839,
+        "y": 826
+      },
+      "status": "response",
+      "latency": 1.849,
+      "tokens": 814
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-03.png",
+      "sha256": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 88,
+      "answer": {
+        "button": "H",
+        "x": 887,
+        "y": 821
+      },
+      "status": "response",
+      "latency": 0.849,
+      "tokens": 561
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 211,
+      "menu": 211,
+      "file": "transfer-211-211-03.png",
+      "sha256": "020d2db0be1426538360fad860d10c81519dc53208c0eeed179d12f8ef50a798",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 89,
+      "answer": {
+        "button": "H",
+        "x": 833,
+        "y": 569
+      },
+      "status": "response",
+      "latency": 0.868,
+      "tokens": 554
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-03.png",
+      "sha256": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 90,
+      "answer": {
+        "button": "H",
+        "x": 862,
+        "y": 527
+      },
+      "status": "response",
+      "latency": 1.173,
+      "tokens": 1000
+    },
+    {
+      "model": "glm-5.4",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-03.png",
+      "sha256": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 91,
+      "answer": {
+        "button": "H",
+        "x": 860,
+        "y": 528
+      },
+      "status": "response",
+      "latency": 1.253,
+      "tokens": 1016
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-03.png",
+      "sha256": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 92,
+      "answer": {
+        "button": "H",
+        "x": 839,
+        "y": 826
+      },
+      "status": "response",
+      "latency": 1.968,
+      "tokens": 814
+    },
+    {
+      "model": "qwen4-max",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-03.png",
+      "sha256": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 93,
+      "answer": {
+        "button": "H",
+        "x": 857,
+        "y": 529
+      },
+      "status": "response",
+      "latency": 1.965,
+      "tokens": 805
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-03.png",
+      "sha256": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "pixels",
+      "cell": 94,
+      "answer": {
+        "button": "H",
+        "x": 766,
+        "y": 535
+      },
+      "status": "response",
+      "latency": 1.344,
+      "tokens": 554
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "task": "transfer",
+      "stage": 3,
+      "scene": 212,
+      "menu": 211,
+      "file": "transfer-212-211-03.png",
+      "sha256": "ce06d368978c88f3537e9a1b7080df264b499e2e5c2a41c975a665accb69d8e5",
+      "target": "H",
+      "skill": "lift_tube",
+      "units": "normalized",
+      "cell": 95,
+      "answer": {
+        "button": "H",
+        "x": 852,
+        "y": 878
+      },
+      "status": "response",
+      "latency": 1.077,
+      "tokens": 561
+    }
+  ]
+}

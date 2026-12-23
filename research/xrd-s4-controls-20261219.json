@@ -1,0 +1,148 @@
+{
+  "schema": "skydivetolab.xrd-grader-controls.v1",
+  "controls": [
+    {
+      "control_id": "20261218T204612-xrd-control-change-angle-d1cb27",
+      "condition": "change-angle",
+      "trial_kind": "development",
+      "model_invocations": 0,
+      "record_url": "./records/development-20261218T204612-xrd-control-change-angle-d1cb27.json",
+      "record_sha256": "65527953f13960c893e555405c8e01cc653b687c33b199ae95ac7dce7fb4e67b",
+      "success": true,
+      "required": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "passed": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "S4_clicked": true,
+      "S4_selector": "#btn-start-up",
+      "start_angle_before_click": 5,
+      "start_angle_before_scan": 10,
+      "end_angle_before_scan": 80,
+      "source_actions": {
+        "source_attempt": "20261218T195918-xrd-scan-r1-5f1537",
+        "description": "Deterministic replay of recorded agent pixel actions and timing, with one declared angle-button insertion; controller development reference, not an agent policy or human trial",
+        "source_trace_sha256": "c56248edca92cfa55f102de93b860f12ff38ec81dc910a88934fd77c7f9217cb"
+      },
+      "prespecified_expected": {
+        "declared_completion": true,
+        "S4": true,
+        "angle_changed": true
+      }
+    },
+    {
+      "control_id": "20261218T204804-xrd-control-omit-angle-5d708d",
+      "condition": "omit-angle",
+      "trial_kind": "development",
+      "model_invocations": 0,
+      "record_url": "./records/development-20261218T204804-xrd-control-omit-angle-5d708d.json",
+      "record_sha256": "081f5673f5863ca16541357cc2e7eeb218d9dc3de2c74d81e2a5ca78876062e3",
+      "success": false,
+      "required": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "passed": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "S4_clicked": false,
+      "S4_selector": null,
+      "start_angle_before_click": null,
+      "start_angle_before_scan": 5,
+      "end_angle_before_scan": 80,
+      "source_actions": {
+        "source_attempt": "20261218T195918-xrd-scan-r1-5f1537",
+        "description": "Deterministic replay of recorded agent pixel actions and timing, with one declared angle-button insertion; controller development reference, not an agent policy or human trial",
+        "source_trace_sha256": "c56248edca92cfa55f102de93b860f12ff38ec81dc910a88934fd77c7f9217cb"
+      },
+      "prespecified_expected": {
+        "declared_completion": false,
+        "S4": false,
+        "missing": [
+          "S4"
+        ]
+      }
+    },
+    {
+      "control_id": "20261218T204956-xrd-control-lower-bound-noop-26bffe",
+      "condition": "lower-bound-noop",
+      "trial_kind": "development",
+      "model_invocations": 0,
+      "record_url": "./records/development-20261218T204956-xrd-control-lower-bound-noop-26bffe.json",
+      "record_sha256": "37df54aa0ea5b9c130b6cbfa9e4ba32cc91a68f68b9195efb34a26279bcc0519",
+      "success": true,
+      "required": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "passed": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "S4_clicked": true,
+      "S4_selector": "#btn-start-dw",
+      "start_angle_before_click": 5,
+      "start_angle_before_scan": 5,
+      "end_angle_before_scan": 80,
+      "source_actions": {
+        "source_attempt": "20261218T195918-xrd-scan-r1-5f1537",
+        "description": "Deterministic replay of recorded agent pixel actions and timing, with one declared angle-button insertion; controller development reference, not an agent policy or human trial",
+        "source_trace_sha256": "c56248edca92cfa55f102de93b860f12ff38ec81dc910a88934fd77c7f9217cb"
+      },
+      "prespecified_expected": {
+        "declared_completion": true,
+        "S4": true,
+        "angle_changed": false,
+        "interpretation": "Expected source-level overpermissive interaction latch; verify with submitted snapshots"
+      }
+    }
+  ],
+  "interpretation": "Declared S4 success can latch on an enabled angle-button click even when the lower-bound value is unchanged. The separate state-grounding diagnostic is different from the task-completion latch. Do not describe S4 as proof of an actual angle change or scientific validity.",
+  "scope": "Deterministic development controls derived from a recorded pixel-action sequence; not agent evaluations or independent human reference times. Original grader and simulator code remain unchanged.",
+  "failed_ui_session": "An earlier CUA normal-UI session reached a completed scan but browser input transport failed before Save/Submit. It produced no submitted result and is not counted among these controls."
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "skydivetolab.library-development-review.v1",
+  "attempt_id": "20261219T075414-xrd-scan-r1-32828a",
+  "cohort": "xrd-resource-development-20261219-v2",
+  "trial_kind": "harness_validation",
+  "raw_status_unchanged": "submitted",
+  "raw_outcome_unchanged": false,
+  "audited_classification": "submitted_development_attempt",
+  "exclude_from_formal_comparison": true,
+  "original_video_contact_and_final_frame_actually_viewed": true,
+  "real_task_interface_operated": true,
+  "submitted_declared_checks": {
+    "passed": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "required": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "success": false
+  },
+  "interpretation": "One actual frozen-library read, then scan acquired and saved through visible UI; eight of nine original interaction checks, S4 missing. This agrees with earlier known default-angle interaction-latch distinction. No library text or outcome is edited.",
+  "completed_policy_calls": 21,
+  "documentation_lookups": 1,
+  "agent_wall_s": 101.242,
+  "submitted_wall_s": 88.35,
+  "library_sha256": "5f29d101f0b1768e59ef9e6bb5cc038f4e1ee4d8f3094708ec10d65cf20da9ad",
+  "secondary_diagnostic_posthoc_to_this_development_attempt": {
+    "metric": "xrd-save-configuration-v1",
+    "observed_save_event": true,
+    "consistent_save_state": true,
+    "unknown_fields": [],
+    "failed_conditions": [],
+    "snapshot": {
+      "specimen_selected": false,
+      "doors_open": false,
+      "standby_on": true,
+      "power_ready": true,
+      "scanning": false,
+      "save_enabled": true,
+      "angle_range_valid": true,
+      "step_configured": true,
+      "scan_rate_configured": true,
+      "start_angle": 5,
+      "end_angle": 80,
+      "step_val": 0.01,
+      "steptime_val": 0.2
+    },
+    "scope": "Power, doors and scan-configuration proxy at last recorded S8 event; not independent scientific output validation or a specimen-selection check",
+    "specimen_flag_limit": "The upstream specimen_selected flag treats valid specimen index 0 as unselected; it is recorded but excluded from this proxy."
+  },
+  "secondary_metric_scope": "New power/configuration proxy developed after this development attempt and before any forthcoming formal comparison. Not an independent scientific validity metric or retroactive primary score.",
+  "specimen_flag_audit": "Valid 3D Printed ABS is option value 0 in the pinned XRD HTML; simulator chosen_specimen is parseInt(value); benchmark specimen_selected = chosen_specimen !== 0. Thus false in snapshots does not establish absent selection. The primary S1 latch and raw snapshots remain unchanged. Exclude this flag from the prospective power/configuration proxy.",
+  "retained_artifact_sha256": {
+    "attempt.json": "5665f0b52f2ef2e80bff3dca9ee2a19201f05b2e0a8032335d80601cd98441b3",
+    "trace.jsonl": "2a028d911a3694c76a9eeab02589157a7c7eb560492edce9d6ca2ff95fc5fccc",
+    "screen.mp4": "37f097edca3d155ddcc7c58f9cdb6b9c342533b5a93efbd838ed28374ecb9aa1",
+    "record.json": "f51526abf85f399a0fb9550db4c9091107bd4b0edc90634d70ac3940d926d6c1"
+  },
+  "source_derived_content_unchanged": true,
+  "full_sciencecua_reproduction": false
+}

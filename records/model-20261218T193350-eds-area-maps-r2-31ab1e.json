@@ -1,0 +1,563 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "eds-area-maps",
+  "instrument": "eds",
+  "run_id": "f9cb32f6-0eaf-47d7-a755-1fc27fcd6786",
+  "started_at": "2026-12-18T19:34:03.635Z",
+  "wall_s": 62.9,
+  "metadata": {
+    "operator": "codex-session-screen-json-v2 / gpt-5.6-terra",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "model_id": "gpt-5.6-terra",
+    "provider": "ChatGPT-Codex-CLI",
+    "agent_method": "codex-session-screen-json-v2",
+    "cohort": "codex-session-comparison-20261219-v2"
+  },
+  "task_revision": "eds-area-v1",
+  "adapter_version": "eds-area-v1",
+  "adapter_checks": [
+    {
+      "subtask_id": "A1",
+      "name": "Composite output displayed",
+      "success": true,
+      "source": "SkydivetoLab eds-area-v1 local output check",
+      "evidence": {
+        "composite_control_clicked": true,
+        "map_title": "Composite",
+        "background": "url(\"/static/simulator/eds_simulator/images/simulator/microanalysis/composite.jpg\")"
+      }
+    }
+  ],
+  "logging_version": "cross-document-v2",
+  "document_sessions": [
+    {
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "ready_at_wall_s": 0.69
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 9.67,
+      "target": "area-btn",
+      "x": 455,
+      "y": 389,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 10.11
+    },
+    {
+      "type": "click",
+      "at_s": 9.67,
+      "target": "area-btn",
+      "x": 455,
+      "y": 389,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 10.11
+    },
+    {
+      "type": "pointerup",
+      "at_s": 13.71,
+      "target": "close-area",
+      "x": 782,
+      "y": 262,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 14.16
+    },
+    {
+      "type": "click",
+      "at_s": 13.71,
+      "target": "close-area",
+      "x": 782,
+      "y": 262,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 14.16
+    },
+    {
+      "type": "pointerup",
+      "at_s": 23.91,
+      "target": "btn-label",
+      "x": 109,
+      "y": 65,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 24.35
+    },
+    {
+      "type": "click",
+      "at_s": 23.91,
+      "target": "btn-label",
+      "x": 109,
+      "y": 65,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 24.35
+    },
+    {
+      "type": "pointerup",
+      "at_s": 28.18,
+      "target": "close-area",
+      "x": 782,
+      "y": 278,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 28.61
+    },
+    {
+      "type": "click",
+      "at_s": 28.18,
+      "target": "close-area",
+      "x": 782,
+      "y": 278,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 28.61
+    },
+    {
+      "type": "pointerup",
+      "at_s": 32.46,
+      "target": "btn-maps",
+      "x": 112,
+      "y": 153,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 32.91
+    },
+    {
+      "type": "click",
+      "at_s": 32.46,
+      "target": "btn-maps",
+      "x": 112,
+      "y": 153,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 32.91
+    },
+    {
+      "type": "pointerup",
+      "at_s": 36.62,
+      "target": "close-area",
+      "x": 783,
+      "y": 252,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 37.06
+    },
+    {
+      "type": "click",
+      "at_s": 36.62,
+      "target": "close-area",
+      "x": 783,
+      "y": 252,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 37.06
+    },
+    {
+      "type": "pointerup",
+      "at_s": 40.69,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 198,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 41.13
+    },
+    {
+      "type": "click",
+      "at_s": 40.69,
+      "target": "btn-elements",
+      "x": 111,
+      "y": 198,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 41.13
+    },
+    {
+      "type": "pointerup",
+      "at_s": 45.4,
+      "target": "btn-composite",
+      "x": 110,
+      "y": 243,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 45.85
+    },
+    {
+      "type": "click",
+      "at_s": 45.4,
+      "target": "btn-composite",
+      "x": 110,
+      "y": 243,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 45.85
+    },
+    {
+      "type": "pointerup",
+      "at_s": 52.82,
+      "target": "close-area",
+      "x": 782,
+      "y": 270,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 53.26
+    },
+    {
+      "type": "click",
+      "at_s": 52.82,
+      "target": "close-area",
+      "x": 782,
+      "y": 270,
+      "document_id": "e0b94abb-79a2-4f94-979a-504352a7c9cf",
+      "at_run_s": 53.26
+    }
+  ],
+  "upstream": {
+    "task_id": "EDS-Microanalysis-01",
+    "episode_id": "eds_ep_mxtdzmx0_hkos",
+    "env": "EDS_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T19:34:03.972Z",
+      "end_time": "2026-12-18T19:35:06.530Z",
+      "duration_sec": 62.55789999997616
+    },
+    "summary": {
+      "optimal_steps": 8,
+      "actual_steps": 0,
+      "step_efficiency": 0
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 0,
+      "text_grounding_accuracy": 0,
+      "state_grounding_accuracy": 0
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectPointMode",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mode_selection",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Point mode is selected."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "PickSamplePoint",
+        "difficulty": "medium",
+        "success": false,
+        "attempts": 0,
+        "phase": "point_selection",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "A sample point is selected on the BSE micrograph."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "OpenLabel",
+        "difficulty": "easy",
+        "success": true,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The LABEL view is opened."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "OpenSemiQuant",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The SEMI-QUANT view is opened."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "OpenMaps",
+        "difficulty": "easy",
+        "success": true,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The MAPS view is opened."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "ToggleSiMapping",
+        "difficulty": "medium",
+        "success": true,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text",
+          "state"
+        ],
+        "success_criteria": "The Si element map is toggled or displayed in the elements-of-interest workflow."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "OpenComposite",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The composite map view is opened."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "ReturnToMain",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "return",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The workflow returns to the main BSE image view."
+      }
+    ],
+    "steps": [],
+    "scope_last_subtask": "S8"
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend checks + declared local output check",
+    "required": [
+      "S3",
+      "S5",
+      "S6",
+      "A1"
+    ],
+    "passed": [
+      "S3",
+      "S5",
+      "S6",
+      "A1"
+    ],
+    "success": true,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T193350-eds-area-maps-r2-31ab1e",
+    "budget_s": 180,
+    "guidance": "goal-only",
+    "human_interventions": 0,
+    "screen_only": true
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 4.893,
+        "input_tokens": 6346,
+        "output_tokens": 72,
+        "usage_reported": {
+          "input_tokens": 6346,
+          "output_tokens": 72,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 17
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.435,
+        "input_tokens": 7924,
+        "output_tokens": 63,
+        "usage_reported": {
+          "input_tokens": 7924,
+          "output_tokens": 63,
+          "cached_input_tokens": 6343,
+          "reasoning_output_tokens": 7
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.906,
+        "input_tokens": 9512,
+        "output_tokens": 62,
+        "usage_reported": {
+          "input_tokens": 9512,
+          "output_tokens": 62,
+          "cached_input_tokens": 7921,
+          "reasoning_output_tokens": 7
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.292,
+        "input_tokens": 11111,
+        "output_tokens": 66,
+        "usage_reported": {
+          "input_tokens": 11111,
+          "output_tokens": 66,
+          "cached_input_tokens": 9509,
+          "reasoning_output_tokens": 11
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.492,
+        "input_tokens": 12732,
+        "output_tokens": 63,
+        "usage_reported": {
+          "input_tokens": 12732,
+          "output_tokens": 63,
+          "cached_input_tokens": 11108,
+          "reasoning_output_tokens": 8
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.939,
+        "input_tokens": 14368,
+        "output_tokens": 84,
+        "usage_reported": {
+          "input_tokens": 14368,
+          "output_tokens": 84,
+          "cached_input_tokens": 12729,
+          "reasoning_output_tokens": 28
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.652,
+        "input_tokens": 16056,
+        "output_tokens": 107,
+        "usage_reported": {
+          "input_tokens": 16056,
+          "output_tokens": 107,
+          "cached_input_tokens": 14365,
+          "reasoning_output_tokens": 52
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.728,
+        "input_tokens": 17785,
+        "output_tokens": 79,
+        "usage_reported": {
+          "input_tokens": 17785,
+          "output_tokens": 79,
+          "cached_input_tokens": 16053,
+          "reasoning_output_tokens": 24
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.763,
+        "input_tokens": 19504,
+        "output_tokens": 62,
+        "usage_reported": {
+          "input_tokens": 19504,
+          "output_tokens": 62,
+          "cached_input_tokens": 17782,
+          "reasoning_output_tokens": 7
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.607,
+        "input_tokens": 21224,
+        "output_tokens": 68,
+        "usage_reported": {
+          "input_tokens": 21224,
+          "output_tokens": 68,
+          "cached_input_tokens": 19501,
+          "reasoning_output_tokens": 13
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.525,
+        "input_tokens": 22968,
+        "output_tokens": 63,
+        "usage_reported": {
+          "input_tokens": 22968,
+          "output_tokens": 63,
+          "cached_input_tokens": 21221,
+          "reasoning_output_tokens": 8
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.152,
+        "input_tokens": 24725,
+        "output_tokens": 88,
+        "usage_reported": {
+          "input_tokens": 24725,
+          "output_tokens": 88,
+          "cached_input_tokens": 22965,
+          "reasoning_output_tokens": 33
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.868,
+        "input_tokens": 26525,
+        "output_tokens": 135,
+        "usage_reported": {
+          "input_tokens": 26525,
+          "output_tokens": 135,
+          "cached_input_tokens": 24722,
+          "reasoning_output_tokens": 80
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.898,
+        "input_tokens": 28390,
+        "output_tokens": 70,
+        "usage_reported": {
+          "input_tokens": 28390,
+          "output_tokens": 70,
+          "cached_input_tokens": 26522,
+          "reasoning_output_tokens": 14
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.927,
+        "input_tokens": 30221,
+        "output_tokens": 65,
+        "usage_reported": {
+          "input_tokens": 30221,
+          "output_tokens": 65,
+          "cached_input_tokens": 28387,
+          "reasoning_output_tokens": 9
+        },
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full request including CLI startup when applicable"
+  }
+}

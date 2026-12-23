@@ -1,0 +1,79 @@
+{
+  "schema": "skydivetolab.resource-construction-review.v1",
+  "stage": "ScienceCUA released Resource-to-Skill component through declared CLI text/function adaptation",
+  "upstream_commit": "5abfe956dcc7030556896d21f0c3a26442fb0e4b",
+  "model_requested": "gpt-5.6-sol",
+  "internal_model_identity_verified": false,
+  "source_resource": "docs/evaluation/resources/xrd-visible-1ce7e1b/xrd-visible-instructions-chapters-v2.html",
+  "source_sha256": "6de9839656d129b77a7da49b4a8e8cb645ddf5bb65a3adde27a54839b3768072",
+  "source_scope": "Seven public XRD tutorial instructions plus attribution; not a complete manual, held-out task or evaluator feedback.",
+  "source_only": true,
+  "inference_transport": "official-cli-structured-text-function-adaptation",
+  "construction_wrapper_status": "completed",
+  "upstream_outcome": "succeeded",
+  "upstream_run_id": "run_e152b4b3fc354d6c91ce",
+  "budget": {
+    "schema": "skydivetolab.cli-construction-transport.v1",
+    "transport": "official-cli-structured-text-function-adaptation",
+    "max_requests": 60,
+    "forwarded_attempts": 13,
+    "max_input_bytes": 131072,
+    "max_return_chars_after_generation": 16384,
+    "max_wall_s": 1800,
+    "request_timeout_s": 60,
+    "max_output_tokens": null,
+    "dollar_cap": null,
+    "exact_input_token_cap": null,
+    "generation_output_cap": null,
+    "request_count_scope": "Forwarded construction HTTP requests / CLI turns; hidden internal CLI transport retries are not enumerated"
+  },
+  "candidate_limit": 4,
+  "actual_forwarded_requests": 13,
+  "completed_requests": 13,
+  "wall_s": 97.499,
+  "reported_token_usage": {
+    "prompt_tokens": {
+      "reported_total": 119426,
+      "reported_calls": 13,
+      "total_calls": 13
+    },
+    "completion_tokens": {
+      "reported_total": 1953,
+      "reported_calls": 13,
+      "total_calls": 13
+    }
+  },
+  "artifact_bindings": {
+    "construction_manifest_sha256": "afdaefa0b3379e22f3f4377e1d0d9f0b0fa6b64b07ddb0ebd4fe5161142fbeac",
+    "upstream_result_sha256": "4d20d8c48c34bd3103e49f50d58ab6f0b8c8c39fe6a308b77d271a4b41c2a51d",
+    "upstream_manifest_sha256": "0292f74a1136e4cb730ecb602a1ac48785f8fd8cabcc19a8ab355eb2eb407fba",
+    "upstream_audit_sha256": "75a66e9e4a080e957f3706212444d4358661cd161a0a79118a237bfeb125a043"
+  },
+  "review_sha256": "9218d34a1ccc7e0e6aa9f88ba40c6e25239e499d7376272e565325c39d4e1c51",
+  "exported_skills": 1,
+  "exported_references": 0,
+  "entry_review": [
+    {
+      "kind": "skill",
+      "source_id": "SK1",
+      "title": "Run and compare XRD scans",
+      "name": "labosbench-xrd-skill-run-and-compare-xrd-scans",
+      "description": "Use when scanning specimens and capturing diffractograms under different settings.",
+      "entry_path": "entries/labosbench-xrd-skill-run-and-compare-xrd-scans/SKILL.md",
+      "content_path": null,
+      "entry_sha256": "8db9cbc06ba3d3b0acec6e653960be41a604560bd95d324ea183b617500a5a12"
+    }
+  ],
+  "approved_for_evaluation": true,
+  "decision": "Freeze source-cited operational content for declared development validation and a future separately prespecified component comparison.",
+  "reason": "One six-step Skill covers the unchanged seven visible XRD instructions, with exact supporting substring quotes on every step and an entirely successful bound request ledger. This establishes source grounding and operational relevance, not target-UI execution success or method effectiveness.",
+  "execution_guided_evolution": false,
+  "full_method_reproduction": false,
+  "agent_evaluation_trials": 0,
+  "numerical_ScienceCUA_score": null,
+  "privacy": "Raw model conversations/native protocol traces and private output directories are not published.",
+  "source_format_adaptation": "Post-hoc editorial operational h2 before the unchanged ordered list; seven original instructions and all attribution remain byte-identical. Two prior negative attempts remain retained.",
+  "frozen_library_file": "docs/evaluation/libraries/xrd-resource-v1.json",
+  "frozen_library_sha256": "5f29d101f0b1768e59ef9e6bb5cc038f4e1ee4d8f3094708ec10d65cf20da9ad",
+  "limits": "Known-task post-hoc source-format adaptation using an alternative CLI inference transport. No full manual, held-out transfer, controlled causal ablation, online evolution or full-method reproduction."
+}

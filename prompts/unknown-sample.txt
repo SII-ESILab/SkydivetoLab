@@ -1,0 +1,1 @@
+Determine the ORIGINAL concentration of sample S1 to within 3% using the visible laboratory controls. The reader is linear from 0.05 to 0.95 AU with A = 0.020 × concentration in micromolar. If necessary, dilute the sample and remeasure. Submit the original concentration, then export the run. Keep the current seed and account for any dilution you perform.

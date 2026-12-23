@@ -1,0 +1,53 @@
+#eds-context{scroll-margin-top:78px}
+.eds-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);color:#183851;font-size:15px;font-variant-numeric:tabular-nums}
+.eds-grid h3{margin:0;font-size:20px;letter-spacing:-.02em;font-weight:600}
+.eds-grid p{line-height:1.65;color:#47657b;margin:12px 0 18px}
+.eds-grid table{border-collapse:collapse;width:100%;font-size:14px}
+.eds-grid caption{text-align:left;color:#486678;font-size:13px;padding-bottom:7px}
+.eds-grid td,.eds-grid th{border-bottom:1px solid #dce5ea;text-align:center;padding:10px 4px}
+.eds-grid tr th:first-child{text-align:left}
+.eds-grid thead{background:#edf2f6}
+.eds-pick{display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:7px;align-items:center;text-align:center;color:#3b5e72;font-size:13px}
+.eds-pick span:nth-child(3n+1){text-align:left}
+.eds-pick button{padding:10px 2px;cursor:pointer;font:inherit;font-weight:600;border:0;border-radius:4px;box-shadow:none}
+.eds-pick .yes{background:#d9f1ec;color:#00665d}
+.eds-pick .no{background:#fae6dc;color:#9e391b}
+.eds-pick button[aria-pressed=true]{outline:2px solid #153652;outline-offset:1px}
+.eds-readout{margin-top:18px;padding:14px;display:flex;align-items:center;gap:18px;background:#f6f9fa;border-radius:6px;font-size:13px;line-height:1.55}
+.eds-controls{position:relative;width:115px;height:85px;flex:none}
+.eds-controls b{display:grid;place-items:end center;position:absolute;width:100%;height:36%;border:1px solid #0a7369;background:white;border-radius:5px;font-size:10px;line-height:1;text-align:center}
+.eds-controls b+b{bottom:0;border-color:#bec9ce;color:#6f8491;background:#e8edef}
+.eds-controls i{position:absolute;width:7px;height:7px;border-radius:50%;background:#ad380d;border:1px solid white;transform:translate(-50%,-50%)}
+.eds-points{display:grid;grid-template-columns:1fr 1fr;gap:0 9px}
+@media(max-width:880px){.eds-grid{grid-template-columns:1fr;gap:20px}}
+@media(max-width:480px){.eds-grid table,.eds-pick{font-size:12px}.eds-readout{padding:10px;gap:12px;font-size:12px}.eds-controls{width:94px;height:85px}.eds-grid h3{font-size:17px}.eds-grid p{font-size:14px}}
+#eds-control{margin-top:48px;padding-top:36px;border-top:1px solid #dae3eb;scroll-margin-top:78px}
+.eds-runs{display:grid;grid-template-columns:1.25fr repeat(3,1fr);gap:6px;align-items:stretch;font-size:13px;text-align:center}
+.eds-runs span{align-self:center;color:#47657b}
+.eds-runs span:nth-child(4n+1){text-align:left}
+.eds-runs strong{display:block;font-size:15px;color:#183851}
+.eds-runs button{cursor:pointer;border:0;border-radius:4px;font:inherit;font-weight:600;color:#244963;background:#edf2f6;padding:8px 0;min-height:46px}
+.eds-runs button.passed{background:#d9f1ec;color:#00665d}
+.eds-runs button[aria-pressed=true]{outline:2px solid #153652;outline-offset:1px}
+.eds-path{align-self:start;padding:20px;background:#f6f9fa;border-radius:6px}
+.eds-path ol{margin:0 0 8px;padding:0;list-style:decimal inside;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(6,auto);grid-auto-flow:column;gap:4px;font-size:14px}
+.eds-path li{padding:4px}
+.eds-path li::marker{color:#587087}
+.eds-path li:nth-child(7){color:#8c3713;background:#fae6dc;border-radius:4px;font-weight:650}
+.eds-path small{color:#47657b}
+#eds-control .study-meta{margin-top:18px;font-size:13px;line-height:1.65;color:#47657b}
+@media(max-width:520px){.eds-runs{font-size:11px;gap:5px}.eds-path{padding:12px}.eds-path ol{font-size:12px}}
+#eds-repair{padding-top:36px;margin-top:48px;border-top:1px solid #dae3eb;scroll-margin-top:78px}
+#eds-repair .study-meta{margin-top:18px;color:#47657b;font-size:13px;line-height:1.65}
+.repair-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.repair-tabs button{padding:10px 0;font:inherit;font-size:14px;border:none;background:#edf2f6;border-radius:5px;color:#1a4562;cursor:pointer}
+.repair-tabs strong{display:block;margin-top:4px}
+.repair-tabs button[aria-pressed=true]{background:#095960;color:white}
+.repair-output table{table-layout:fixed}
+.repair-output thead th:first-child{width:20%}
+.repair-output tbody tr:first-child{background:#fbecdf;color:#862d12}
+.repair-output tbody tr:first-child td:last-child{background:#d9f1ec;color:#075955}
+.repair-output td small{display:block;font-size:12px;color:#456178}
+.repair-output tfoot{background:#eff5f6;font-weight:700}
+.repair-output td,.repair-output th{padding:6px 3px;overflow-wrap:anywhere}
+@media(max-width:480px){.repair-tabs button,.repair-output td small{font-size:12px}}

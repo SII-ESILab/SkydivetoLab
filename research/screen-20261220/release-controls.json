@@ -1,0 +1,496 @@
+{
+  "plan": {
+    "seeds": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310
+    ],
+    "checkpoints": [
+      "lower_tube",
+      "release_tube",
+      "withdraw"
+    ],
+    "purpose": "Controller diagnostic. Sample each checkpoint on the same trajectory before and after release. No model calls.",
+    "commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+    "script_sha256": "9f2251406f2fa5dd9725d96e6e7bee2fada7b7dad53c0d4c4c1d30f1e04b66af"
+  },
+  "records": [
+    {
+      "seed": 301,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 400.0,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 8.89,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 1.0003,
+        "height_mm": 829.1334
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.29,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.9932,
+        "height_mm": 829.806
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 10.658,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.9925,
+        "height_mm": 829.8037
+      },
+      "final": true
+    },
+    {
+      "seed": 302,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 328.0,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 8.89,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.4011,
+        "height_mm": 829.1166
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.29,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.3993,
+        "height_mm": 829.8037
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 10.692,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.3994,
+        "height_mm": 829.8035
+      },
+      "final": true
+    },
+    {
+      "seed": 303,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 365.7759,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 9.076,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.8098,
+        "height_mm": 829.1031
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.476,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.8044,
+        "height_mm": 829.8062
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 10.904,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.8037,
+        "height_mm": 829.8039
+      },
+      "final": true
+    },
+    {
+      "seed": 304,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 329.9697,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 8.804,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 1.0221,
+        "height_mm": 829.0883
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.204,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 1.0195,
+        "height_mm": 829.8076
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 10.626,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 1.0211,
+        "height_mm": 829.8035
+      },
+      "final": true
+    },
+    {
+      "seed": 305,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 437.4837,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": false,
+        "sim_s": 9.322,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7241,
+        "height_mm": 828.9196
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.722,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7281,
+        "height_mm": 829.7982
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 11.102,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7341,
+        "height_mm": 829.8039
+      },
+      "final": true
+    },
+    {
+      "seed": 306,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 364.0,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": false,
+        "sim_s": 9.212,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7725,
+        "height_mm": 828.8955
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.612,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7728,
+        "height_mm": 829.8053
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 11.024,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7758,
+        "height_mm": 829.806
+      },
+      "final": true
+    },
+    {
+      "seed": 307,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 509.274,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 9.412,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.5094,
+        "height_mm": 829.1405
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.812,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.5092,
+        "height_mm": 829.8058
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 11.18,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.5096,
+        "height_mm": 829.8044
+      },
+      "final": true
+    },
+    {
+      "seed": 308,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 256.0,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 8.724,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7084,
+        "height_mm": 829.1112
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.124,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.705,
+        "height_mm": 829.8041
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 10.532,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.7018,
+        "height_mm": 829.8038
+      },
+      "final": true
+    },
+    {
+      "seed": 309,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 256.0,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 8.682,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.6352,
+        "height_mm": 829.0456
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.082,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.6293,
+        "height_mm": 829.8053
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 10.49,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.6254,
+        "height_mm": 829.8037
+      },
+      "final": true
+    },
+    {
+      "seed": 310,
+      "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+      "initial": {
+        "check": false,
+        "sim_s": 0.0,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 365.7759,
+        "height_mm": 830.0
+      },
+      "lower_tube": {
+        "check": true,
+        "sim_s": 9.296,
+        "tool_command": 240.0,
+        "cap_contacts": [
+          "/ur:2f85:left_pad",
+          "/ur:2f85:right_pad",
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.907,
+        "height_mm": 829.1451
+      },
+      "release_tube": {
+        "check": true,
+        "sim_s": 9.696,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.9006,
+        "height_mm": 829.8043
+      },
+      "withdraw": {
+        "check": true,
+        "sim_s": 11.104,
+        "tool_command": 0.0,
+        "cap_contacts": [
+          "2/centrifuge_50ml_screw_body"
+        ],
+        "xy_mm": 0.8987,
+        "height_mm": 829.8033
+      },
+      "final": true
+    }
+  ]
+}

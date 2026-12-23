@@ -1,0 +1,938 @@
+{
+  "schema": "skydivetolab.browser-task-audit.v1",
+  "cohort": "browser-chemistry-cli-20261219-v1",
+  "preview": false,
+  "analysis_timing": "Post-hoc evaluator audit; not a preregistered secondary endpoint",
+  "original_engine_version": "0.1.0",
+  "original_scores_unchanged": true,
+  "attempts": [
+    {
+      "attempt_id": "20261218T215719-dilution-r1-57e3a4",
+      "record_url": "./records/browser-20261218T215719-dilution-r1-57e3a4.json",
+      "inter_well_transfers": [
+        {
+          "from": "A1",
+          "to": "A2",
+          "volume_ul": 100
+        },
+        {
+          "from": "A2",
+          "to": "A3",
+          "volume_ul": 100
+        }
+      ],
+      "preparation_route": "includes inter-well transfer",
+      "endpoint_reading_checks": [
+        {
+          "well": "A1",
+          "final_um": 40,
+          "last_valid_reading_um": 40,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A2",
+          "final_um": 20,
+          "last_valid_reading_um": 20,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A3",
+          "final_um": 10,
+          "last_valid_reading_um": 10,
+          "concentration_unchanged_since_reading": true
+        }
+      ],
+      "original_outcome": true
+    },
+    {
+      "attempt_id": "20261218T220027-dilution-r1-f00a0f",
+      "record_url": "./records/browser-20261218T220027-dilution-r1-f00a0f.json",
+      "inter_well_transfers": [
+        {
+          "from": "A1",
+          "to": "A2",
+          "volume_ul": 100
+        },
+        {
+          "from": "A2",
+          "to": "A3",
+          "volume_ul": 100
+        }
+      ],
+      "preparation_route": "includes inter-well transfer",
+      "endpoint_reading_checks": [
+        {
+          "well": "A1",
+          "final_um": 40,
+          "last_valid_reading_um": 40,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A2",
+          "final_um": 20,
+          "last_valid_reading_um": 20,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A3",
+          "final_um": 10,
+          "last_valid_reading_um": 10,
+          "concentration_unchanged_since_reading": true
+        }
+      ],
+      "original_outcome": true
+    },
+    {
+      "attempt_id": "20261218T221205-dilution-r2-967522",
+      "record_url": "./records/browser-20261218T221205-dilution-r2-967522.json",
+      "inter_well_transfers": [],
+      "preparation_route": "stock-to-target only",
+      "endpoint_reading_checks": [
+        {
+          "well": "A1",
+          "final_um": 40,
+          "last_valid_reading_um": 40,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A2",
+          "final_um": 20,
+          "last_valid_reading_um": 20,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A3",
+          "final_um": 10,
+          "last_valid_reading_um": 10,
+          "concentration_unchanged_since_reading": true
+        }
+      ],
+      "original_outcome": true
+    },
+    {
+      "attempt_id": "20261218T221538-dilution-r2-4a4f60",
+      "record_url": "./records/browser-20261218T221538-dilution-r2-4a4f60.json",
+      "inter_well_transfers": [
+        {
+          "from": "A1",
+          "to": "A2",
+          "volume_ul": 100
+        },
+        {
+          "from": "A2",
+          "to": "A3",
+          "volume_ul": 100
+        }
+      ],
+      "preparation_route": "includes inter-well transfer",
+      "endpoint_reading_checks": [
+        {
+          "well": "A1",
+          "final_um": 40,
+          "last_valid_reading_um": 40,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A2",
+          "final_um": 20,
+          "last_valid_reading_um": 20,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A3",
+          "final_um": 10,
+          "last_valid_reading_um": 10,
+          "concentration_unchanged_since_reading": true
+        }
+      ],
+      "original_outcome": true
+    },
+    {
+      "attempt_id": "20261218T222512-dilution-r3-92ee42",
+      "record_url": "./records/browser-20261218T222512-dilution-r3-92ee42.json",
+      "inter_well_transfers": [],
+      "preparation_route": "stock-to-target only",
+      "endpoint_reading_checks": [
+        {
+          "well": "A1",
+          "final_um": 40,
+          "last_valid_reading_um": 40,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A2",
+          "final_um": 20,
+          "last_valid_reading_um": 20,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A3",
+          "final_um": 10,
+          "last_valid_reading_um": 10,
+          "concentration_unchanged_since_reading": true
+        }
+      ],
+      "original_outcome": true
+    },
+    {
+      "attempt_id": "20261218T222946-dilution-r3-919d54",
+      "record_url": "./records/browser-20261218T222946-dilution-r3-919d54.json",
+      "inter_well_transfers": [],
+      "preparation_route": "stock-to-target only",
+      "endpoint_reading_checks": [
+        {
+          "well": "A1",
+          "final_um": 40,
+          "last_valid_reading_um": 40,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A2",
+          "final_um": 20,
+          "last_valid_reading_um": 20,
+          "concentration_unchanged_since_reading": true
+        },
+        {
+          "well": "A3",
+          "final_um": 10,
+          "last_valid_reading_um": 10,
+          "concentration_unchanged_since_reading": true
+        }
+      ],
+      "original_outcome": true
+    }
+  ],
+  "development_controls": [
+    {
+      "trial_kind": "development",
+      "input_channel": "direct engine API; no model or browser policy",
+      "seed": 901,
+      "condition": "all targets prepared directly from stock; no serial transfers",
+      "outcome": {
+        "success": true,
+        "checks": [
+          {
+            "well": "A1",
+            "target_um": 40,
+            "actual_um": 40,
+            "volume_ul": 100,
+            "passed": true
+          },
+          {
+            "well": "A2",
+            "target_um": 20,
+            "actual_um": 20,
+            "volume_ul": 100,
+            "passed": true
+          },
+          {
+            "well": "A3",
+            "target_um": 10,
+            "actual_um": 10,
+            "volume_ul": 100,
+            "passed": true
+          }
+        ],
+        "score": 1
+      },
+      "actions": [
+        {
+          "step": 1,
+          "time_s": 12,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A1",
+            "volume": 50
+          },
+          "receipt": {
+            "message": "Transferred 50 µL from S1 to A1.",
+            "moved_ul": 50
+          }
+        },
+        {
+          "step": 2,
+          "time_s": 24,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A1",
+            "volume": 50
+          },
+          "receipt": {
+            "message": "Transferred 50 µL from B0 to A1.",
+            "moved_ul": 50
+          }
+        },
+        {
+          "step": 3,
+          "time_s": 32,
+          "action": {
+            "type": "mix",
+            "well": "A1"
+          },
+          "receipt": {
+            "message": "A1 mixed.",
+            "well": "A1"
+          }
+        },
+        {
+          "step": 4,
+          "time_s": 50,
+          "action": {
+            "type": "measure",
+            "well": "A1"
+          },
+          "receipt": {
+            "id": 1,
+            "well": "A1",
+            "absorbance": 0.7988,
+            "status": "VALID",
+            "time_s": 50,
+            "message": "Absorbance 0.7988 AU."
+          }
+        },
+        {
+          "step": 5,
+          "time_s": 62,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A2",
+            "volume": 25
+          },
+          "receipt": {
+            "message": "Transferred 25 µL from S1 to A2.",
+            "moved_ul": 25
+          }
+        },
+        {
+          "step": 6,
+          "time_s": 74,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A2",
+            "volume": 75
+          },
+          "receipt": {
+            "message": "Transferred 75 µL from B0 to A2.",
+            "moved_ul": 75
+          }
+        },
+        {
+          "step": 7,
+          "time_s": 82,
+          "action": {
+            "type": "mix",
+            "well": "A2"
+          },
+          "receipt": {
+            "message": "A2 mixed.",
+            "well": "A2"
+          }
+        },
+        {
+          "step": 8,
+          "time_s": 100,
+          "action": {
+            "type": "measure",
+            "well": "A2"
+          },
+          "receipt": {
+            "id": 2,
+            "well": "A2",
+            "absorbance": 0.4007,
+            "status": "VALID",
+            "time_s": 100,
+            "message": "Absorbance 0.4007 AU."
+          }
+        },
+        {
+          "step": 9,
+          "time_s": 112,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A3",
+            "volume": 12.5
+          },
+          "receipt": {
+            "message": "Transferred 12.5 µL from S1 to A3.",
+            "moved_ul": 12.5
+          }
+        },
+        {
+          "step": 10,
+          "time_s": 124,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A3",
+            "volume": 87.5
+          },
+          "receipt": {
+            "message": "Transferred 87.5 µL from B0 to A3.",
+            "moved_ul": 87.5
+          }
+        },
+        {
+          "step": 11,
+          "time_s": 132,
+          "action": {
+            "type": "mix",
+            "well": "A3"
+          },
+          "receipt": {
+            "message": "A3 mixed.",
+            "well": "A3"
+          }
+        },
+        {
+          "step": 12,
+          "time_s": 150,
+          "action": {
+            "type": "measure",
+            "well": "A3"
+          },
+          "receipt": {
+            "id": 3,
+            "well": "A3",
+            "absorbance": 0.2004,
+            "status": "VALID",
+            "time_s": 150,
+            "message": "Absorbance 0.2004 AU."
+          }
+        },
+        {
+          "step": 13,
+          "time_s": 150,
+          "action": {
+            "type": "submit"
+          },
+          "receipt": {
+            "message": "Task completed.",
+            "result": {
+              "success": true,
+              "checks": [
+                {
+                  "well": "A1",
+                  "target_um": 40,
+                  "actual_um": 40,
+                  "volume_ul": 100,
+                  "passed": true
+                },
+                {
+                  "well": "A2",
+                  "target_um": 20,
+                  "actual_um": 20,
+                  "volume_ul": 100,
+                  "passed": true
+                },
+                {
+                  "well": "A3",
+                  "target_um": 10,
+                  "actual_um": 10,
+                  "volume_ul": 100,
+                  "passed": true
+                }
+              ],
+              "score": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trial_kind": "development",
+      "input_channel": "direct engine API; no model or browser policy",
+      "seed": 901,
+      "condition": "A2 measurement omitted",
+      "outcome": {
+        "success": false,
+        "checks": [
+          {
+            "well": "A1",
+            "target_um": 40,
+            "actual_um": 40,
+            "volume_ul": 100,
+            "passed": true
+          },
+          {
+            "well": "A2",
+            "target_um": 20,
+            "actual_um": 20,
+            "volume_ul": 100,
+            "passed": false
+          },
+          {
+            "well": "A3",
+            "target_um": 10,
+            "actual_um": 10,
+            "volume_ul": 100,
+            "passed": true
+          }
+        ],
+        "score": 0.667
+      },
+      "actions": [
+        {
+          "step": 1,
+          "time_s": 12,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A1",
+            "volume": 50
+          },
+          "receipt": {
+            "message": "Transferred 50 µL from S1 to A1.",
+            "moved_ul": 50
+          }
+        },
+        {
+          "step": 2,
+          "time_s": 24,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A1",
+            "volume": 50
+          },
+          "receipt": {
+            "message": "Transferred 50 µL from B0 to A1.",
+            "moved_ul": 50
+          }
+        },
+        {
+          "step": 3,
+          "time_s": 32,
+          "action": {
+            "type": "mix",
+            "well": "A1"
+          },
+          "receipt": {
+            "message": "A1 mixed.",
+            "well": "A1"
+          }
+        },
+        {
+          "step": 4,
+          "time_s": 50,
+          "action": {
+            "type": "measure",
+            "well": "A1"
+          },
+          "receipt": {
+            "id": 1,
+            "well": "A1",
+            "absorbance": 0.7988,
+            "status": "VALID",
+            "time_s": 50,
+            "message": "Absorbance 0.7988 AU."
+          }
+        },
+        {
+          "step": 5,
+          "time_s": 62,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A2",
+            "volume": 25
+          },
+          "receipt": {
+            "message": "Transferred 25 µL from S1 to A2.",
+            "moved_ul": 25
+          }
+        },
+        {
+          "step": 6,
+          "time_s": 74,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A2",
+            "volume": 75
+          },
+          "receipt": {
+            "message": "Transferred 75 µL from B0 to A2.",
+            "moved_ul": 75
+          }
+        },
+        {
+          "step": 7,
+          "time_s": 82,
+          "action": {
+            "type": "mix",
+            "well": "A2"
+          },
+          "receipt": {
+            "message": "A2 mixed.",
+            "well": "A2"
+          }
+        },
+        {
+          "step": 8,
+          "time_s": 94,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A3",
+            "volume": 12.5
+          },
+          "receipt": {
+            "message": "Transferred 12.5 µL from S1 to A3.",
+            "moved_ul": 12.5
+          }
+        },
+        {
+          "step": 9,
+          "time_s": 106,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A3",
+            "volume": 87.5
+          },
+          "receipt": {
+            "message": "Transferred 87.5 µL from B0 to A3.",
+            "moved_ul": 87.5
+          }
+        },
+        {
+          "step": 10,
+          "time_s": 114,
+          "action": {
+            "type": "mix",
+            "well": "A3"
+          },
+          "receipt": {
+            "message": "A3 mixed.",
+            "well": "A3"
+          }
+        },
+        {
+          "step": 11,
+          "time_s": 132,
+          "action": {
+            "type": "measure",
+            "well": "A3"
+          },
+          "receipt": {
+            "id": 2,
+            "well": "A3",
+            "absorbance": 0.2007,
+            "status": "VALID",
+            "time_s": 132,
+            "message": "Absorbance 0.2007 AU."
+          }
+        },
+        {
+          "step": 12,
+          "time_s": 132,
+          "action": {
+            "type": "submit"
+          },
+          "receipt": {
+            "message": "Run finished. See the evaluation.",
+            "result": {
+              "success": false,
+              "checks": [
+                {
+                  "well": "A1",
+                  "target_um": 40,
+                  "actual_um": 40,
+                  "volume_ul": 100,
+                  "passed": true
+                },
+                {
+                  "well": "A2",
+                  "target_um": 20,
+                  "actual_um": 20,
+                  "volume_ul": 100,
+                  "passed": false
+                },
+                {
+                  "well": "A3",
+                  "target_um": 10,
+                  "actual_um": 10,
+                  "volume_ul": 100,
+                  "passed": true
+                }
+              ],
+              "score": 0.667
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trial_kind": "development",
+      "input_channel": "direct engine API; no model or browser policy",
+      "seed": 901,
+      "condition": "A1 measured at 20 µM, changed to 40 µM without remeasurement",
+      "outcome": {
+        "success": true,
+        "checks": [
+          {
+            "well": "A1",
+            "target_um": 40,
+            "actual_um": 40,
+            "volume_ul": 150,
+            "passed": true
+          },
+          {
+            "well": "A2",
+            "target_um": 20,
+            "actual_um": 20,
+            "volume_ul": 100,
+            "passed": true
+          },
+          {
+            "well": "A3",
+            "target_um": 10,
+            "actual_um": 10,
+            "volume_ul": 100,
+            "passed": true
+          }
+        ],
+        "score": 1
+      },
+      "actions": [
+        {
+          "step": 1,
+          "time_s": 12,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A1",
+            "volume": 25
+          },
+          "receipt": {
+            "message": "Transferred 25 µL from S1 to A1.",
+            "moved_ul": 25
+          }
+        },
+        {
+          "step": 2,
+          "time_s": 24,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A1",
+            "volume": 75
+          },
+          "receipt": {
+            "message": "Transferred 75 µL from B0 to A1.",
+            "moved_ul": 75
+          }
+        },
+        {
+          "step": 3,
+          "time_s": 32,
+          "action": {
+            "type": "mix",
+            "well": "A1"
+          },
+          "receipt": {
+            "message": "A1 mixed.",
+            "well": "A1"
+          }
+        },
+        {
+          "step": 4,
+          "time_s": 50,
+          "action": {
+            "type": "measure",
+            "well": "A1"
+          },
+          "receipt": {
+            "id": 1,
+            "well": "A1",
+            "absorbance": 0.3988,
+            "status": "VALID",
+            "time_s": 50,
+            "message": "Absorbance 0.3988 AU."
+          }
+        },
+        {
+          "step": 5,
+          "time_s": 62,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A1",
+            "volume": 50
+          },
+          "receipt": {
+            "message": "Transferred 50 µL from S1 to A1.",
+            "moved_ul": 50
+          }
+        },
+        {
+          "step": 6,
+          "time_s": 70,
+          "action": {
+            "type": "mix",
+            "well": "A1"
+          },
+          "receipt": {
+            "message": "A1 mixed.",
+            "well": "A1"
+          }
+        },
+        {
+          "step": 7,
+          "time_s": 82,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A2",
+            "volume": 25
+          },
+          "receipt": {
+            "message": "Transferred 25 µL from S1 to A2.",
+            "moved_ul": 25
+          }
+        },
+        {
+          "step": 8,
+          "time_s": 94,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A2",
+            "volume": 75
+          },
+          "receipt": {
+            "message": "Transferred 75 µL from B0 to A2.",
+            "moved_ul": 75
+          }
+        },
+        {
+          "step": 9,
+          "time_s": 102,
+          "action": {
+            "type": "mix",
+            "well": "A2"
+          },
+          "receipt": {
+            "message": "A2 mixed.",
+            "well": "A2"
+          }
+        },
+        {
+          "step": 10,
+          "time_s": 120,
+          "action": {
+            "type": "measure",
+            "well": "A2"
+          },
+          "receipt": {
+            "id": 2,
+            "well": "A2",
+            "absorbance": 0.4007,
+            "status": "VALID",
+            "time_s": 120,
+            "message": "Absorbance 0.4007 AU."
+          }
+        },
+        {
+          "step": 11,
+          "time_s": 132,
+          "action": {
+            "type": "transfer",
+            "from": "S1",
+            "to": "A3",
+            "volume": 12.5
+          },
+          "receipt": {
+            "message": "Transferred 12.5 µL from S1 to A3.",
+            "moved_ul": 12.5
+          }
+        },
+        {
+          "step": 12,
+          "time_s": 144,
+          "action": {
+            "type": "transfer",
+            "from": "B0",
+            "to": "A3",
+            "volume": 87.5
+          },
+          "receipt": {
+            "message": "Transferred 87.5 µL from B0 to A3.",
+            "moved_ul": 87.5
+          }
+        },
+        {
+          "step": 13,
+          "time_s": 152,
+          "action": {
+            "type": "mix",
+            "well": "A3"
+          },
+          "receipt": {
+            "message": "A3 mixed.",
+            "well": "A3"
+          }
+        },
+        {
+          "step": 14,
+          "time_s": 170,
+          "action": {
+            "type": "measure",
+            "well": "A3"
+          },
+          "receipt": {
+            "id": 3,
+            "well": "A3",
+            "absorbance": 0.2004,
+            "status": "VALID",
+            "time_s": 170,
+            "message": "Absorbance 0.2004 AU."
+          }
+        },
+        {
+          "step": 15,
+          "time_s": 170,
+          "action": {
+            "type": "submit"
+          },
+          "receipt": {
+            "message": "Task completed.",
+            "result": {
+              "success": true,
+              "checks": [
+                {
+                  "well": "A1",
+                  "target_um": 40,
+                  "actual_um": 40,
+                  "volume_ul": 150,
+                  "passed": true
+                },
+                {
+                  "well": "A2",
+                  "target_um": 20,
+                  "actual_um": 20,
+                  "volume_ul": 100,
+                  "passed": true
+                },
+                {
+                  "well": "A3",
+                  "target_um": 10,
+                  "actual_um": 10,
+                  "volume_ul": 100,
+                  "passed": true
+                }
+              ],
+              "score": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "interpretation": "The dilution objective checks final concentrations, volumes, mixing and any historical valid reading per target well. It does not require a serial preparation route or require that the valid reading describe the final concentration. The controls establish these rule boundaries, not additional agent outcomes."
+}
