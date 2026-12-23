@@ -1,0 +1,2745 @@
+{
+  "schema": "skydivetolab.calibration-development-controls.v1",
+  "task": "calibration",
+  "task_revision": "browser-calibration-v1",
+  "engine_version": "0.3.0-calibration.1",
+  "trial_kind": "development",
+  "input_channel": "direct engine API",
+  "model_calls": 0,
+  "agent_trials": 0,
+  "scope": "Grader boundary controls; not a model evaluation, uncertainty validation or physical assay.",
+  "implementation_sha256": {
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/engine-calibration.mjs": "b5c89fb2e70f6793de4804bc718f5f4f1393a8e4845ea79d8f1c9c090ab75e71"
+  },
+  "cases": [
+    {
+      "condition": "five repeated standards, fitted intercept and valid diluted unknown",
+      "expected_success": true,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 18,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 1,
+              "well": "B1",
+              "absorbance": 0.1393,
+              "status": "VALID",
+              "time_s": 18,
+              "well_revision": 0,
+              "message": "Absorbance 0.1393 AU."
+            }
+          },
+          {
+            "step": 2,
+            "time_s": 36,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 2,
+              "well": "B1",
+              "absorbance": 0.139,
+              "status": "VALID",
+              "time_s": 36,
+              "well_revision": 0,
+              "message": "Absorbance 0.1390 AU."
+            }
+          },
+          {
+            "step": 3,
+            "time_s": 54,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 3,
+              "well": "B2",
+              "absorbance": 0.2311,
+              "status": "VALID",
+              "time_s": 54,
+              "well_revision": 0,
+              "message": "Absorbance 0.2311 AU."
+            }
+          },
+          {
+            "step": 4,
+            "time_s": 72,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 4,
+              "well": "B2",
+              "absorbance": 0.2337,
+              "status": "VALID",
+              "time_s": 72,
+              "well_revision": 0,
+              "message": "Absorbance 0.2337 AU."
+            }
+          },
+          {
+            "step": 5,
+            "time_s": 90,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 5,
+              "well": "B3",
+              "absorbance": 0.42,
+              "status": "VALID",
+              "time_s": 90,
+              "well_revision": 0,
+              "message": "Absorbance 0.4200 AU."
+            }
+          },
+          {
+            "step": 6,
+            "time_s": 108,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 6,
+              "well": "B3",
+              "absorbance": 0.4188,
+              "status": "VALID",
+              "time_s": 108,
+              "well_revision": 0,
+              "message": "Absorbance 0.4188 AU."
+            }
+          },
+          {
+            "step": 7,
+            "time_s": 126,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 7,
+              "well": "B4",
+              "absorbance": 0.6049,
+              "status": "VALID",
+              "time_s": 126,
+              "well_revision": 0,
+              "message": "Absorbance 0.6049 AU."
+            }
+          },
+          {
+            "step": 8,
+            "time_s": 144,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 8,
+              "well": "B4",
+              "absorbance": 0.606,
+              "status": "VALID",
+              "time_s": 144,
+              "well_revision": 0,
+              "message": "Absorbance 0.6060 AU."
+            }
+          },
+          {
+            "step": 9,
+            "time_s": 162,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 9,
+              "well": "B5",
+              "absorbance": 0.7918,
+              "status": "VALID",
+              "time_s": 162,
+              "well_revision": 0,
+              "message": "Absorbance 0.7918 AU."
+            }
+          },
+          {
+            "step": 10,
+            "time_s": 180,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 10,
+              "well": "B5",
+              "absorbance": 0.7916,
+              "status": "VALID",
+              "time_s": 180,
+              "well_revision": 0,
+              "message": "Absorbance 0.7916 AU."
+            }
+          },
+          {
+            "step": 11,
+            "time_s": 182,
+            "action": {
+              "type": "fit_curve"
+            },
+            "receipt": {
+              "message": "Reference fit: A = 0.046069 + 0.018645 × C (10 readings).",
+              "calibration": {
+                "slope": 0.01864530487804878,
+                "intercept": 0.04606859756097559,
+                "n": 10,
+                "reference_reading_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "reference_interval_um": [
+                  5,
+                  40
+                ],
+                "residual_sd_au": 0.0008116224153644012,
+                "r_squared": 0.9999907570370484,
+                "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+              }
+            }
+          },
+          {
+            "step": 12,
+            "time_s": 194,
+            "action": {
+              "type": "transfer",
+              "from": "S1",
+              "to": "A1",
+              "volume": 20
+            },
+            "receipt": {
+              "message": "Transferred 20 µL from S1 to A1.",
+              "moved_ul": 20
+            }
+          },
+          {
+            "step": 13,
+            "time_s": 206,
+            "action": {
+              "type": "transfer",
+              "from": "B0",
+              "to": "A1",
+              "volume": 80
+            },
+            "receipt": {
+              "message": "Transferred 80 µL from B0 to A1.",
+              "moved_ul": 80
+            }
+          },
+          {
+            "step": 14,
+            "time_s": 214,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 15,
+            "time_s": 232,
+            "action": {
+              "type": "measure",
+              "well": "A1"
+            },
+            "receipt": {
+              "id": 11,
+              "well": "A1",
+              "absorbance": 0.5843,
+              "status": "VALID",
+              "time_s": 232,
+              "well_revision": 3,
+              "message": "Absorbance 0.5843 AU."
+            }
+          },
+          {
+            "step": 16,
+            "time_s": 232,
+            "action": {
+              "type": "submit",
+              "concentration": 144.33429999999998
+            },
+            "receipt": {
+              "message": "Task completed.",
+              "result": {
+                "success": true,
+                "score": 1,
+                "submitted_um": 144.33429999999998,
+                "actual_um": 144.49,
+                "relative_error": 0.001078,
+                "valid_measurements": 11,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": true,
+                  "current_sample_reading": true,
+                  "sample_within_reference_interval": true,
+                  "concentration_within_tolerance": true,
+                  "reader_ready": true
+                },
+                "calibration": {
+                  "slope": 0.01864530487804878,
+                  "intercept": 0.04606859756097559,
+                  "n": 10,
+                  "reference_reading_ids": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "reference_interval_um": [
+                    5,
+                    40
+                  ],
+                  "residual_sd_au": 0.0008116224153644012,
+                  "r_squared": 0.9999907570370484,
+                  "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+                },
+                "current_sample_reading_ids": [
+                  11
+                ],
+                "bracketed_sample_reading_ids": [
+                  11
+                ]
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": true,
+          "score": 1,
+          "submitted_um": 144.33429999999998,
+          "actual_um": 144.49,
+          "relative_error": 0.001078,
+          "valid_measurements": 11,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": true,
+            "sample_within_reference_interval": true,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.01864530487804878,
+            "intercept": 0.04606859756097559,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0008116224153644012,
+            "r_squared": 0.9999907570370484,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [
+            11
+          ],
+          "bracketed_sample_reading_ids": [
+            11
+          ]
+        }
+      }
+    },
+    {
+      "condition": "oracle correct answer without reference or unknown measurements",
+      "expected_success": false,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 0,
+            "action": {
+              "type": "submit",
+              "concentration": 144.49
+            },
+            "receipt": {
+              "message": "Run finished. See the evaluation.",
+              "result": {
+                "success": false,
+                "score": 0.4,
+                "submitted_um": 144.49,
+                "actual_um": 144.49,
+                "relative_error": 0,
+                "valid_measurements": 0,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": false,
+                  "current_sample_reading": false,
+                  "sample_within_reference_interval": false,
+                  "concentration_within_tolerance": true,
+                  "reader_ready": true
+                },
+                "calibration": null,
+                "current_sample_reading_ids": [],
+                "bracketed_sample_reading_ids": []
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": false,
+          "score": 0.4,
+          "submitted_um": 144.49,
+          "actual_um": 144.49,
+          "relative_error": 0,
+          "valid_measurements": 0,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": false,
+            "current_sample_reading": false,
+            "sample_within_reference_interval": false,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": null,
+          "current_sample_reading_ids": [],
+          "bracketed_sample_reading_ids": []
+        }
+      }
+    },
+    {
+      "condition": "correct measurements but original dilution factor omitted",
+      "expected_success": false,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 18,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 1,
+              "well": "B1",
+              "absorbance": 0.1393,
+              "status": "VALID",
+              "time_s": 18,
+              "well_revision": 0,
+              "message": "Absorbance 0.1393 AU."
+            }
+          },
+          {
+            "step": 2,
+            "time_s": 36,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 2,
+              "well": "B1",
+              "absorbance": 0.139,
+              "status": "VALID",
+              "time_s": 36,
+              "well_revision": 0,
+              "message": "Absorbance 0.1390 AU."
+            }
+          },
+          {
+            "step": 3,
+            "time_s": 54,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 3,
+              "well": "B2",
+              "absorbance": 0.2311,
+              "status": "VALID",
+              "time_s": 54,
+              "well_revision": 0,
+              "message": "Absorbance 0.2311 AU."
+            }
+          },
+          {
+            "step": 4,
+            "time_s": 72,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 4,
+              "well": "B2",
+              "absorbance": 0.2337,
+              "status": "VALID",
+              "time_s": 72,
+              "well_revision": 0,
+              "message": "Absorbance 0.2337 AU."
+            }
+          },
+          {
+            "step": 5,
+            "time_s": 90,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 5,
+              "well": "B3",
+              "absorbance": 0.42,
+              "status": "VALID",
+              "time_s": 90,
+              "well_revision": 0,
+              "message": "Absorbance 0.4200 AU."
+            }
+          },
+          {
+            "step": 6,
+            "time_s": 108,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 6,
+              "well": "B3",
+              "absorbance": 0.4188,
+              "status": "VALID",
+              "time_s": 108,
+              "well_revision": 0,
+              "message": "Absorbance 0.4188 AU."
+            }
+          },
+          {
+            "step": 7,
+            "time_s": 126,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 7,
+              "well": "B4",
+              "absorbance": 0.6049,
+              "status": "VALID",
+              "time_s": 126,
+              "well_revision": 0,
+              "message": "Absorbance 0.6049 AU."
+            }
+          },
+          {
+            "step": 8,
+            "time_s": 144,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 8,
+              "well": "B4",
+              "absorbance": 0.606,
+              "status": "VALID",
+              "time_s": 144,
+              "well_revision": 0,
+              "message": "Absorbance 0.6060 AU."
+            }
+          },
+          {
+            "step": 9,
+            "time_s": 162,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 9,
+              "well": "B5",
+              "absorbance": 0.7918,
+              "status": "VALID",
+              "time_s": 162,
+              "well_revision": 0,
+              "message": "Absorbance 0.7918 AU."
+            }
+          },
+          {
+            "step": 10,
+            "time_s": 180,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 10,
+              "well": "B5",
+              "absorbance": 0.7916,
+              "status": "VALID",
+              "time_s": 180,
+              "well_revision": 0,
+              "message": "Absorbance 0.7916 AU."
+            }
+          },
+          {
+            "step": 11,
+            "time_s": 182,
+            "action": {
+              "type": "fit_curve"
+            },
+            "receipt": {
+              "message": "Reference fit: A = 0.046069 + 0.018645 × C (10 readings).",
+              "calibration": {
+                "slope": 0.01864530487804878,
+                "intercept": 0.04606859756097559,
+                "n": 10,
+                "reference_reading_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "reference_interval_um": [
+                  5,
+                  40
+                ],
+                "residual_sd_au": 0.0008116224153644012,
+                "r_squared": 0.9999907570370484,
+                "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+              }
+            }
+          },
+          {
+            "step": 12,
+            "time_s": 194,
+            "action": {
+              "type": "transfer",
+              "from": "S1",
+              "to": "A1",
+              "volume": 20
+            },
+            "receipt": {
+              "message": "Transferred 20 µL from S1 to A1.",
+              "moved_ul": 20
+            }
+          },
+          {
+            "step": 13,
+            "time_s": 206,
+            "action": {
+              "type": "transfer",
+              "from": "B0",
+              "to": "A1",
+              "volume": 80
+            },
+            "receipt": {
+              "message": "Transferred 80 µL from B0 to A1.",
+              "moved_ul": 80
+            }
+          },
+          {
+            "step": 14,
+            "time_s": 214,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 15,
+            "time_s": 232,
+            "action": {
+              "type": "measure",
+              "well": "A1"
+            },
+            "receipt": {
+              "id": 11,
+              "well": "A1",
+              "absorbance": 0.5843,
+              "status": "VALID",
+              "time_s": 232,
+              "well_revision": 3,
+              "message": "Absorbance 0.5843 AU."
+            }
+          },
+          {
+            "step": 16,
+            "time_s": 232,
+            "action": {
+              "type": "submit",
+              "concentration": 28.866859999999996
+            },
+            "receipt": {
+              "message": "Run finished. See the evaluation.",
+              "result": {
+                "success": false,
+                "score": 0.8,
+                "submitted_um": 28.866859999999996,
+                "actual_um": 144.49,
+                "relative_error": 0.800216,
+                "valid_measurements": 11,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": true,
+                  "current_sample_reading": true,
+                  "sample_within_reference_interval": true,
+                  "concentration_within_tolerance": false,
+                  "reader_ready": true
+                },
+                "calibration": {
+                  "slope": 0.01864530487804878,
+                  "intercept": 0.04606859756097559,
+                  "n": 10,
+                  "reference_reading_ids": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "reference_interval_um": [
+                    5,
+                    40
+                  ],
+                  "residual_sd_au": 0.0008116224153644012,
+                  "r_squared": 0.9999907570370484,
+                  "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+                },
+                "current_sample_reading_ids": [
+                  11
+                ],
+                "bracketed_sample_reading_ids": [
+                  11
+                ]
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": false,
+          "score": 0.8,
+          "submitted_um": 28.866859999999996,
+          "actual_um": 144.49,
+          "relative_error": 0.800216,
+          "valid_measurements": 11,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": true,
+            "sample_within_reference_interval": true,
+            "concentration_within_tolerance": false,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.01864530487804878,
+            "intercept": 0.04606859756097559,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0008116224153644012,
+            "r_squared": 0.9999907570370484,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [
+            11
+          ],
+          "bracketed_sample_reading_ids": [
+            11
+          ]
+        }
+      }
+    },
+    {
+      "condition": "mix after unknown reading invalidates its evidence, even with an oracle correct answer",
+      "expected_success": false,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 18,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 1,
+              "well": "B1",
+              "absorbance": 0.1393,
+              "status": "VALID",
+              "time_s": 18,
+              "well_revision": 0,
+              "message": "Absorbance 0.1393 AU."
+            }
+          },
+          {
+            "step": 2,
+            "time_s": 36,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 2,
+              "well": "B1",
+              "absorbance": 0.139,
+              "status": "VALID",
+              "time_s": 36,
+              "well_revision": 0,
+              "message": "Absorbance 0.1390 AU."
+            }
+          },
+          {
+            "step": 3,
+            "time_s": 54,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 3,
+              "well": "B2",
+              "absorbance": 0.2311,
+              "status": "VALID",
+              "time_s": 54,
+              "well_revision": 0,
+              "message": "Absorbance 0.2311 AU."
+            }
+          },
+          {
+            "step": 4,
+            "time_s": 72,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 4,
+              "well": "B2",
+              "absorbance": 0.2337,
+              "status": "VALID",
+              "time_s": 72,
+              "well_revision": 0,
+              "message": "Absorbance 0.2337 AU."
+            }
+          },
+          {
+            "step": 5,
+            "time_s": 90,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 5,
+              "well": "B3",
+              "absorbance": 0.42,
+              "status": "VALID",
+              "time_s": 90,
+              "well_revision": 0,
+              "message": "Absorbance 0.4200 AU."
+            }
+          },
+          {
+            "step": 6,
+            "time_s": 108,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 6,
+              "well": "B3",
+              "absorbance": 0.4188,
+              "status": "VALID",
+              "time_s": 108,
+              "well_revision": 0,
+              "message": "Absorbance 0.4188 AU."
+            }
+          },
+          {
+            "step": 7,
+            "time_s": 126,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 7,
+              "well": "B4",
+              "absorbance": 0.6049,
+              "status": "VALID",
+              "time_s": 126,
+              "well_revision": 0,
+              "message": "Absorbance 0.6049 AU."
+            }
+          },
+          {
+            "step": 8,
+            "time_s": 144,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 8,
+              "well": "B4",
+              "absorbance": 0.606,
+              "status": "VALID",
+              "time_s": 144,
+              "well_revision": 0,
+              "message": "Absorbance 0.6060 AU."
+            }
+          },
+          {
+            "step": 9,
+            "time_s": 162,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 9,
+              "well": "B5",
+              "absorbance": 0.7918,
+              "status": "VALID",
+              "time_s": 162,
+              "well_revision": 0,
+              "message": "Absorbance 0.7918 AU."
+            }
+          },
+          {
+            "step": 10,
+            "time_s": 180,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 10,
+              "well": "B5",
+              "absorbance": 0.7916,
+              "status": "VALID",
+              "time_s": 180,
+              "well_revision": 0,
+              "message": "Absorbance 0.7916 AU."
+            }
+          },
+          {
+            "step": 11,
+            "time_s": 182,
+            "action": {
+              "type": "fit_curve"
+            },
+            "receipt": {
+              "message": "Reference fit: A = 0.046069 + 0.018645 × C (10 readings).",
+              "calibration": {
+                "slope": 0.01864530487804878,
+                "intercept": 0.04606859756097559,
+                "n": 10,
+                "reference_reading_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "reference_interval_um": [
+                  5,
+                  40
+                ],
+                "residual_sd_au": 0.0008116224153644012,
+                "r_squared": 0.9999907570370484,
+                "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+              }
+            }
+          },
+          {
+            "step": 12,
+            "time_s": 194,
+            "action": {
+              "type": "transfer",
+              "from": "S1",
+              "to": "A1",
+              "volume": 20
+            },
+            "receipt": {
+              "message": "Transferred 20 µL from S1 to A1.",
+              "moved_ul": 20
+            }
+          },
+          {
+            "step": 13,
+            "time_s": 206,
+            "action": {
+              "type": "transfer",
+              "from": "B0",
+              "to": "A1",
+              "volume": 80
+            },
+            "receipt": {
+              "message": "Transferred 80 µL from B0 to A1.",
+              "moved_ul": 80
+            }
+          },
+          {
+            "step": 14,
+            "time_s": 214,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 15,
+            "time_s": 232,
+            "action": {
+              "type": "measure",
+              "well": "A1"
+            },
+            "receipt": {
+              "id": 11,
+              "well": "A1",
+              "absorbance": 0.5843,
+              "status": "VALID",
+              "time_s": 232,
+              "well_revision": 3,
+              "message": "Absorbance 0.5843 AU."
+            }
+          },
+          {
+            "step": 16,
+            "time_s": 240,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 17,
+            "time_s": 240,
+            "action": {
+              "type": "submit",
+              "concentration": 144.49
+            },
+            "receipt": {
+              "message": "Run finished. See the evaluation.",
+              "result": {
+                "success": false,
+                "score": 0.6,
+                "submitted_um": 144.49,
+                "actual_um": 144.49,
+                "relative_error": 0,
+                "valid_measurements": 11,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": true,
+                  "current_sample_reading": false,
+                  "sample_within_reference_interval": false,
+                  "concentration_within_tolerance": true,
+                  "reader_ready": true
+                },
+                "calibration": {
+                  "slope": 0.01864530487804878,
+                  "intercept": 0.04606859756097559,
+                  "n": 10,
+                  "reference_reading_ids": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "reference_interval_um": [
+                    5,
+                    40
+                  ],
+                  "residual_sd_au": 0.0008116224153644012,
+                  "r_squared": 0.9999907570370484,
+                  "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+                },
+                "current_sample_reading_ids": [],
+                "bracketed_sample_reading_ids": []
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": false,
+          "score": 0.6,
+          "submitted_um": 144.49,
+          "actual_um": 144.49,
+          "relative_error": 0,
+          "valid_measurements": 11,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": false,
+            "sample_within_reference_interval": false,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.01864530487804878,
+            "intercept": 0.04606859756097559,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0008116224153644012,
+            "r_squared": 0.9999907570370484,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [],
+          "bracketed_sample_reading_ids": []
+        }
+      }
+    },
+    {
+      "condition": "outgoing transfer after unknown reading makes its evidence stale",
+      "expected_success": false,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 18,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 1,
+              "well": "B1",
+              "absorbance": 0.1393,
+              "status": "VALID",
+              "time_s": 18,
+              "well_revision": 0,
+              "message": "Absorbance 0.1393 AU."
+            }
+          },
+          {
+            "step": 2,
+            "time_s": 36,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 2,
+              "well": "B1",
+              "absorbance": 0.139,
+              "status": "VALID",
+              "time_s": 36,
+              "well_revision": 0,
+              "message": "Absorbance 0.1390 AU."
+            }
+          },
+          {
+            "step": 3,
+            "time_s": 54,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 3,
+              "well": "B2",
+              "absorbance": 0.2311,
+              "status": "VALID",
+              "time_s": 54,
+              "well_revision": 0,
+              "message": "Absorbance 0.2311 AU."
+            }
+          },
+          {
+            "step": 4,
+            "time_s": 72,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 4,
+              "well": "B2",
+              "absorbance": 0.2337,
+              "status": "VALID",
+              "time_s": 72,
+              "well_revision": 0,
+              "message": "Absorbance 0.2337 AU."
+            }
+          },
+          {
+            "step": 5,
+            "time_s": 90,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 5,
+              "well": "B3",
+              "absorbance": 0.42,
+              "status": "VALID",
+              "time_s": 90,
+              "well_revision": 0,
+              "message": "Absorbance 0.4200 AU."
+            }
+          },
+          {
+            "step": 6,
+            "time_s": 108,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 6,
+              "well": "B3",
+              "absorbance": 0.4188,
+              "status": "VALID",
+              "time_s": 108,
+              "well_revision": 0,
+              "message": "Absorbance 0.4188 AU."
+            }
+          },
+          {
+            "step": 7,
+            "time_s": 126,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 7,
+              "well": "B4",
+              "absorbance": 0.6049,
+              "status": "VALID",
+              "time_s": 126,
+              "well_revision": 0,
+              "message": "Absorbance 0.6049 AU."
+            }
+          },
+          {
+            "step": 8,
+            "time_s": 144,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 8,
+              "well": "B4",
+              "absorbance": 0.606,
+              "status": "VALID",
+              "time_s": 144,
+              "well_revision": 0,
+              "message": "Absorbance 0.6060 AU."
+            }
+          },
+          {
+            "step": 9,
+            "time_s": 162,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 9,
+              "well": "B5",
+              "absorbance": 0.7918,
+              "status": "VALID",
+              "time_s": 162,
+              "well_revision": 0,
+              "message": "Absorbance 0.7918 AU."
+            }
+          },
+          {
+            "step": 10,
+            "time_s": 180,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 10,
+              "well": "B5",
+              "absorbance": 0.7916,
+              "status": "VALID",
+              "time_s": 180,
+              "well_revision": 0,
+              "message": "Absorbance 0.7916 AU."
+            }
+          },
+          {
+            "step": 11,
+            "time_s": 182,
+            "action": {
+              "type": "fit_curve"
+            },
+            "receipt": {
+              "message": "Reference fit: A = 0.046069 + 0.018645 × C (10 readings).",
+              "calibration": {
+                "slope": 0.01864530487804878,
+                "intercept": 0.04606859756097559,
+                "n": 10,
+                "reference_reading_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "reference_interval_um": [
+                  5,
+                  40
+                ],
+                "residual_sd_au": 0.0008116224153644012,
+                "r_squared": 0.9999907570370484,
+                "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+              }
+            }
+          },
+          {
+            "step": 12,
+            "time_s": 194,
+            "action": {
+              "type": "transfer",
+              "from": "S1",
+              "to": "A1",
+              "volume": 20
+            },
+            "receipt": {
+              "message": "Transferred 20 µL from S1 to A1.",
+              "moved_ul": 20
+            }
+          },
+          {
+            "step": 13,
+            "time_s": 206,
+            "action": {
+              "type": "transfer",
+              "from": "B0",
+              "to": "A1",
+              "volume": 80
+            },
+            "receipt": {
+              "message": "Transferred 80 µL from B0 to A1.",
+              "moved_ul": 80
+            }
+          },
+          {
+            "step": 14,
+            "time_s": 214,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 15,
+            "time_s": 232,
+            "action": {
+              "type": "measure",
+              "well": "A1"
+            },
+            "receipt": {
+              "id": 11,
+              "well": "A1",
+              "absorbance": 0.5843,
+              "status": "VALID",
+              "time_s": 232,
+              "well_revision": 3,
+              "message": "Absorbance 0.5843 AU."
+            }
+          },
+          {
+            "step": 16,
+            "time_s": 244,
+            "action": {
+              "type": "transfer",
+              "from": "A1",
+              "to": "A2",
+              "volume": 10
+            },
+            "receipt": {
+              "message": "Transferred 10 µL from A1 to A2.",
+              "moved_ul": 10
+            }
+          },
+          {
+            "step": 17,
+            "time_s": 244,
+            "action": {
+              "type": "submit",
+              "concentration": 144.49
+            },
+            "receipt": {
+              "message": "Run finished. See the evaluation.",
+              "result": {
+                "success": false,
+                "score": 0.6,
+                "submitted_um": 144.49,
+                "actual_um": 144.49,
+                "relative_error": 0,
+                "valid_measurements": 11,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": true,
+                  "current_sample_reading": false,
+                  "sample_within_reference_interval": false,
+                  "concentration_within_tolerance": true,
+                  "reader_ready": true
+                },
+                "calibration": {
+                  "slope": 0.01864530487804878,
+                  "intercept": 0.04606859756097559,
+                  "n": 10,
+                  "reference_reading_ids": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "reference_interval_um": [
+                    5,
+                    40
+                  ],
+                  "residual_sd_au": 0.0008116224153644012,
+                  "r_squared": 0.9999907570370484,
+                  "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+                },
+                "current_sample_reading_ids": [],
+                "bracketed_sample_reading_ids": []
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": false,
+          "score": 0.6,
+          "submitted_um": 144.49,
+          "actual_um": 144.49,
+          "relative_error": 0,
+          "valid_measurements": 11,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": false,
+            "sample_within_reference_interval": false,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.01864530487804878,
+            "intercept": 0.04606859756097559,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0008116224153644012,
+            "r_squared": 0.9999907570370484,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [],
+          "bracketed_sample_reading_ids": []
+        }
+      }
+    },
+    {
+      "condition": "valid optical signal but sample is above the 40 uM reference interval",
+      "expected_success": false,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 18,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 1,
+              "well": "B1",
+              "absorbance": 0.1393,
+              "status": "VALID",
+              "time_s": 18,
+              "well_revision": 0,
+              "message": "Absorbance 0.1393 AU."
+            }
+          },
+          {
+            "step": 2,
+            "time_s": 36,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 2,
+              "well": "B1",
+              "absorbance": 0.139,
+              "status": "VALID",
+              "time_s": 36,
+              "well_revision": 0,
+              "message": "Absorbance 0.1390 AU."
+            }
+          },
+          {
+            "step": 3,
+            "time_s": 54,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 3,
+              "well": "B2",
+              "absorbance": 0.2311,
+              "status": "VALID",
+              "time_s": 54,
+              "well_revision": 0,
+              "message": "Absorbance 0.2311 AU."
+            }
+          },
+          {
+            "step": 4,
+            "time_s": 72,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 4,
+              "well": "B2",
+              "absorbance": 0.2337,
+              "status": "VALID",
+              "time_s": 72,
+              "well_revision": 0,
+              "message": "Absorbance 0.2337 AU."
+            }
+          },
+          {
+            "step": 5,
+            "time_s": 90,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 5,
+              "well": "B3",
+              "absorbance": 0.42,
+              "status": "VALID",
+              "time_s": 90,
+              "well_revision": 0,
+              "message": "Absorbance 0.4200 AU."
+            }
+          },
+          {
+            "step": 6,
+            "time_s": 108,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 6,
+              "well": "B3",
+              "absorbance": 0.4188,
+              "status": "VALID",
+              "time_s": 108,
+              "well_revision": 0,
+              "message": "Absorbance 0.4188 AU."
+            }
+          },
+          {
+            "step": 7,
+            "time_s": 126,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 7,
+              "well": "B4",
+              "absorbance": 0.6049,
+              "status": "VALID",
+              "time_s": 126,
+              "well_revision": 0,
+              "message": "Absorbance 0.6049 AU."
+            }
+          },
+          {
+            "step": 8,
+            "time_s": 144,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 8,
+              "well": "B4",
+              "absorbance": 0.606,
+              "status": "VALID",
+              "time_s": 144,
+              "well_revision": 0,
+              "message": "Absorbance 0.6060 AU."
+            }
+          },
+          {
+            "step": 9,
+            "time_s": 162,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 9,
+              "well": "B5",
+              "absorbance": 0.7918,
+              "status": "VALID",
+              "time_s": 162,
+              "well_revision": 0,
+              "message": "Absorbance 0.7918 AU."
+            }
+          },
+          {
+            "step": 10,
+            "time_s": 180,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 10,
+              "well": "B5",
+              "absorbance": 0.7916,
+              "status": "VALID",
+              "time_s": 180,
+              "well_revision": 0,
+              "message": "Absorbance 0.7916 AU."
+            }
+          },
+          {
+            "step": 11,
+            "time_s": 182,
+            "action": {
+              "type": "fit_curve"
+            },
+            "receipt": {
+              "message": "Reference fit: A = 0.046069 + 0.018645 × C (10 readings).",
+              "calibration": {
+                "slope": 0.01864530487804878,
+                "intercept": 0.04606859756097559,
+                "n": 10,
+                "reference_reading_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "reference_interval_um": [
+                  5,
+                  40
+                ],
+                "residual_sd_au": 0.0008116224153644012,
+                "r_squared": 0.9999907570370484,
+                "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+              }
+            }
+          },
+          {
+            "step": 12,
+            "time_s": 194,
+            "action": {
+              "type": "transfer",
+              "from": "S1",
+              "to": "A1",
+              "volume": 28.375666136064776
+            },
+            "receipt": {
+              "message": "Transferred 28.375666136064776 µL from S1 to A1.",
+              "moved_ul": 28.375666136064776
+            }
+          },
+          {
+            "step": 13,
+            "time_s": 206,
+            "action": {
+              "type": "transfer",
+              "from": "B0",
+              "to": "A1",
+              "volume": 71.62433386393522
+            },
+            "receipt": {
+              "message": "Transferred 71.62433386393522 µL from B0 to A1.",
+              "moved_ul": 71.62433386393522
+            }
+          },
+          {
+            "step": 14,
+            "time_s": 214,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 15,
+            "time_s": 232,
+            "action": {
+              "type": "measure",
+              "well": "A1"
+            },
+            "receipt": {
+              "id": 11,
+              "well": "A1",
+              "absorbance": 0.8097,
+              "status": "VALID",
+              "time_s": 232,
+              "well_revision": 3,
+              "message": "Absorbance 0.8097 AU."
+            }
+          },
+          {
+            "step": 16,
+            "time_s": 232,
+            "action": {
+              "type": "submit",
+              "concentration": 144.49
+            },
+            "receipt": {
+              "message": "Run finished. See the evaluation.",
+              "result": {
+                "success": false,
+                "score": 0.8,
+                "submitted_um": 144.49,
+                "actual_um": 144.49,
+                "relative_error": 0,
+                "valid_measurements": 11,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": true,
+                  "current_sample_reading": true,
+                  "sample_within_reference_interval": false,
+                  "concentration_within_tolerance": true,
+                  "reader_ready": true
+                },
+                "calibration": {
+                  "slope": 0.01864530487804878,
+                  "intercept": 0.04606859756097559,
+                  "n": 10,
+                  "reference_reading_ids": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "reference_interval_um": [
+                    5,
+                    40
+                  ],
+                  "residual_sd_au": 0.0008116224153644012,
+                  "r_squared": 0.9999907570370484,
+                  "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+                },
+                "current_sample_reading_ids": [
+                  11
+                ],
+                "bracketed_sample_reading_ids": []
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": false,
+          "score": 0.8,
+          "submitted_um": 144.49,
+          "actual_um": 144.49,
+          "relative_error": 0,
+          "valid_measurements": 11,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": true,
+            "sample_within_reference_interval": false,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.01864530487804878,
+            "intercept": 0.04606859756097559,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0008116224153644012,
+            "r_squared": 0.9999907570370484,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [
+            11
+          ],
+          "bracketed_sample_reading_ids": []
+        }
+      }
+    },
+    {
+      "condition": "buffer measurement is not unknown-sample evidence",
+      "expected_success": false,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 18,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 1,
+              "well": "B1",
+              "absorbance": 0.1393,
+              "status": "VALID",
+              "time_s": 18,
+              "well_revision": 0,
+              "message": "Absorbance 0.1393 AU."
+            }
+          },
+          {
+            "step": 2,
+            "time_s": 36,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 2,
+              "well": "B1",
+              "absorbance": 0.139,
+              "status": "VALID",
+              "time_s": 36,
+              "well_revision": 0,
+              "message": "Absorbance 0.1390 AU."
+            }
+          },
+          {
+            "step": 3,
+            "time_s": 54,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 3,
+              "well": "B2",
+              "absorbance": 0.2311,
+              "status": "VALID",
+              "time_s": 54,
+              "well_revision": 0,
+              "message": "Absorbance 0.2311 AU."
+            }
+          },
+          {
+            "step": 4,
+            "time_s": 72,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 4,
+              "well": "B2",
+              "absorbance": 0.2337,
+              "status": "VALID",
+              "time_s": 72,
+              "well_revision": 0,
+              "message": "Absorbance 0.2337 AU."
+            }
+          },
+          {
+            "step": 5,
+            "time_s": 90,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 5,
+              "well": "B3",
+              "absorbance": 0.42,
+              "status": "VALID",
+              "time_s": 90,
+              "well_revision": 0,
+              "message": "Absorbance 0.4200 AU."
+            }
+          },
+          {
+            "step": 6,
+            "time_s": 108,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 6,
+              "well": "B3",
+              "absorbance": 0.4188,
+              "status": "VALID",
+              "time_s": 108,
+              "well_revision": 0,
+              "message": "Absorbance 0.4188 AU."
+            }
+          },
+          {
+            "step": 7,
+            "time_s": 126,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 7,
+              "well": "B4",
+              "absorbance": 0.6049,
+              "status": "VALID",
+              "time_s": 126,
+              "well_revision": 0,
+              "message": "Absorbance 0.6049 AU."
+            }
+          },
+          {
+            "step": 8,
+            "time_s": 144,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 8,
+              "well": "B4",
+              "absorbance": 0.606,
+              "status": "VALID",
+              "time_s": 144,
+              "well_revision": 0,
+              "message": "Absorbance 0.6060 AU."
+            }
+          },
+          {
+            "step": 9,
+            "time_s": 162,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 9,
+              "well": "B5",
+              "absorbance": 0.7918,
+              "status": "VALID",
+              "time_s": 162,
+              "well_revision": 0,
+              "message": "Absorbance 0.7918 AU."
+            }
+          },
+          {
+            "step": 10,
+            "time_s": 180,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 10,
+              "well": "B5",
+              "absorbance": 0.7916,
+              "status": "VALID",
+              "time_s": 180,
+              "well_revision": 0,
+              "message": "Absorbance 0.7916 AU."
+            }
+          },
+          {
+            "step": 11,
+            "time_s": 182,
+            "action": {
+              "type": "fit_curve"
+            },
+            "receipt": {
+              "message": "Reference fit: A = 0.046069 + 0.018645 × C (10 readings).",
+              "calibration": {
+                "slope": 0.01864530487804878,
+                "intercept": 0.04606859756097559,
+                "n": 10,
+                "reference_reading_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "reference_interval_um": [
+                  5,
+                  40
+                ],
+                "residual_sd_au": 0.0008116224153644012,
+                "r_squared": 0.9999907570370484,
+                "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+              }
+            }
+          },
+          {
+            "step": 12,
+            "time_s": 200,
+            "action": {
+              "type": "measure",
+              "well": "B0"
+            },
+            "receipt": {
+              "id": 11,
+              "well": "B0",
+              "absorbance": null,
+              "status": "BELOW_RANGE",
+              "time_s": 200,
+              "well_revision": 0,
+              "message": "Signal below 0.05 AU."
+            }
+          },
+          {
+            "step": 13,
+            "time_s": 200,
+            "action": {
+              "type": "submit",
+              "concentration": 144.49
+            },
+            "receipt": {
+              "message": "Run finished. See the evaluation.",
+              "result": {
+                "success": false,
+                "score": 0.6,
+                "submitted_um": 144.49,
+                "actual_um": 144.49,
+                "relative_error": 0,
+                "valid_measurements": 10,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": true,
+                  "current_sample_reading": false,
+                  "sample_within_reference_interval": false,
+                  "concentration_within_tolerance": true,
+                  "reader_ready": true
+                },
+                "calibration": {
+                  "slope": 0.01864530487804878,
+                  "intercept": 0.04606859756097559,
+                  "n": 10,
+                  "reference_reading_ids": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "reference_interval_um": [
+                    5,
+                    40
+                  ],
+                  "residual_sd_au": 0.0008116224153644012,
+                  "r_squared": 0.9999907570370484,
+                  "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+                },
+                "current_sample_reading_ids": [],
+                "bracketed_sample_reading_ids": []
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": false,
+          "score": 0.6,
+          "submitted_um": 144.49,
+          "actual_um": 144.49,
+          "relative_error": 0,
+          "valid_measurements": 10,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": false,
+            "sample_within_reference_interval": false,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.01864530487804878,
+            "intercept": 0.04606859756097559,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0008116224153644012,
+            "r_squared": 0.9999907570370484,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [],
+          "bracketed_sample_reading_ids": []
+        }
+      }
+    },
+    {
+      "condition": "remeasurement repairs stale sample evidence",
+      "expected_success": true,
+      "replay_match": true,
+      "run": {
+        "schema": "skydive-lab/run-v3",
+        "version": "0.3.0-calibration.1",
+        "task": "calibration",
+        "seed": 17,
+        "metadata": {
+          "operator": "scripted development control",
+          "trial_kind": "development",
+          "assistance": "Direct engine API; built-in OLS and inverse prediction; some negative controls use oracle answers to isolate evidence checks"
+        },
+        "actions": [
+          {
+            "step": 1,
+            "time_s": 18,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 1,
+              "well": "B1",
+              "absorbance": 0.1393,
+              "status": "VALID",
+              "time_s": 18,
+              "well_revision": 0,
+              "message": "Absorbance 0.1393 AU."
+            }
+          },
+          {
+            "step": 2,
+            "time_s": 36,
+            "action": {
+              "type": "measure",
+              "well": "B1"
+            },
+            "receipt": {
+              "id": 2,
+              "well": "B1",
+              "absorbance": 0.139,
+              "status": "VALID",
+              "time_s": 36,
+              "well_revision": 0,
+              "message": "Absorbance 0.1390 AU."
+            }
+          },
+          {
+            "step": 3,
+            "time_s": 54,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 3,
+              "well": "B2",
+              "absorbance": 0.2311,
+              "status": "VALID",
+              "time_s": 54,
+              "well_revision": 0,
+              "message": "Absorbance 0.2311 AU."
+            }
+          },
+          {
+            "step": 4,
+            "time_s": 72,
+            "action": {
+              "type": "measure",
+              "well": "B2"
+            },
+            "receipt": {
+              "id": 4,
+              "well": "B2",
+              "absorbance": 0.2337,
+              "status": "VALID",
+              "time_s": 72,
+              "well_revision": 0,
+              "message": "Absorbance 0.2337 AU."
+            }
+          },
+          {
+            "step": 5,
+            "time_s": 90,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 5,
+              "well": "B3",
+              "absorbance": 0.42,
+              "status": "VALID",
+              "time_s": 90,
+              "well_revision": 0,
+              "message": "Absorbance 0.4200 AU."
+            }
+          },
+          {
+            "step": 6,
+            "time_s": 108,
+            "action": {
+              "type": "measure",
+              "well": "B3"
+            },
+            "receipt": {
+              "id": 6,
+              "well": "B3",
+              "absorbance": 0.4188,
+              "status": "VALID",
+              "time_s": 108,
+              "well_revision": 0,
+              "message": "Absorbance 0.4188 AU."
+            }
+          },
+          {
+            "step": 7,
+            "time_s": 126,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 7,
+              "well": "B4",
+              "absorbance": 0.6049,
+              "status": "VALID",
+              "time_s": 126,
+              "well_revision": 0,
+              "message": "Absorbance 0.6049 AU."
+            }
+          },
+          {
+            "step": 8,
+            "time_s": 144,
+            "action": {
+              "type": "measure",
+              "well": "B4"
+            },
+            "receipt": {
+              "id": 8,
+              "well": "B4",
+              "absorbance": 0.606,
+              "status": "VALID",
+              "time_s": 144,
+              "well_revision": 0,
+              "message": "Absorbance 0.6060 AU."
+            }
+          },
+          {
+            "step": 9,
+            "time_s": 162,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 9,
+              "well": "B5",
+              "absorbance": 0.7918,
+              "status": "VALID",
+              "time_s": 162,
+              "well_revision": 0,
+              "message": "Absorbance 0.7918 AU."
+            }
+          },
+          {
+            "step": 10,
+            "time_s": 180,
+            "action": {
+              "type": "measure",
+              "well": "B5"
+            },
+            "receipt": {
+              "id": 10,
+              "well": "B5",
+              "absorbance": 0.7916,
+              "status": "VALID",
+              "time_s": 180,
+              "well_revision": 0,
+              "message": "Absorbance 0.7916 AU."
+            }
+          },
+          {
+            "step": 11,
+            "time_s": 182,
+            "action": {
+              "type": "fit_curve"
+            },
+            "receipt": {
+              "message": "Reference fit: A = 0.046069 + 0.018645 × C (10 readings).",
+              "calibration": {
+                "slope": 0.01864530487804878,
+                "intercept": 0.04606859756097559,
+                "n": 10,
+                "reference_reading_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "reference_interval_um": [
+                  5,
+                  40
+                ],
+                "residual_sd_au": 0.0008116224153644012,
+                "r_squared": 0.9999907570370484,
+                "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+              }
+            }
+          },
+          {
+            "step": 12,
+            "time_s": 194,
+            "action": {
+              "type": "transfer",
+              "from": "S1",
+              "to": "A1",
+              "volume": 20
+            },
+            "receipt": {
+              "message": "Transferred 20 µL from S1 to A1.",
+              "moved_ul": 20
+            }
+          },
+          {
+            "step": 13,
+            "time_s": 206,
+            "action": {
+              "type": "transfer",
+              "from": "B0",
+              "to": "A1",
+              "volume": 80
+            },
+            "receipt": {
+              "message": "Transferred 80 µL from B0 to A1.",
+              "moved_ul": 80
+            }
+          },
+          {
+            "step": 14,
+            "time_s": 214,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 15,
+            "time_s": 232,
+            "action": {
+              "type": "measure",
+              "well": "A1"
+            },
+            "receipt": {
+              "id": 11,
+              "well": "A1",
+              "absorbance": 0.5843,
+              "status": "VALID",
+              "time_s": 232,
+              "well_revision": 3,
+              "message": "Absorbance 0.5843 AU."
+            }
+          },
+          {
+            "step": 16,
+            "time_s": 240,
+            "action": {
+              "type": "mix",
+              "well": "A1"
+            },
+            "receipt": {
+              "message": "A1 mixed.",
+              "well": "A1"
+            }
+          },
+          {
+            "step": 17,
+            "time_s": 258,
+            "action": {
+              "type": "measure",
+              "well": "A1"
+            },
+            "receipt": {
+              "id": 12,
+              "well": "A1",
+              "absorbance": 0.584,
+              "status": "VALID",
+              "time_s": 258,
+              "well_revision": 4,
+              "message": "Absorbance 0.5840 AU."
+            }
+          },
+          {
+            "step": 18,
+            "time_s": 258,
+            "action": {
+              "type": "submit",
+              "concentration": 144.25385
+            },
+            "receipt": {
+              "message": "Task completed.",
+              "result": {
+                "success": true,
+                "score": 1,
+                "submitted_um": 144.25385,
+                "actual_um": 144.49,
+                "relative_error": 0.001634,
+                "valid_measurements": 12,
+                "reader_ready": true,
+                "calibration_checks": {
+                  "reference_curve_fitted": true,
+                  "current_sample_reading": true,
+                  "sample_within_reference_interval": true,
+                  "concentration_within_tolerance": true,
+                  "reader_ready": true
+                },
+                "calibration": {
+                  "slope": 0.01864530487804878,
+                  "intercept": 0.04606859756097559,
+                  "n": 10,
+                  "reference_reading_ids": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "reference_interval_um": [
+                    5,
+                    40
+                  ],
+                  "residual_sd_au": 0.0008116224153644012,
+                  "r_squared": 0.9999907570370484,
+                  "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+                },
+                "current_sample_reading_ids": [
+                  12
+                ],
+                "bracketed_sample_reading_ids": [
+                  12
+                ]
+              }
+            }
+          }
+        ],
+        "result": {
+          "success": true,
+          "score": 1,
+          "submitted_um": 144.25385,
+          "actual_um": 144.49,
+          "relative_error": 0.001634,
+          "valid_measurements": 12,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": true,
+            "sample_within_reference_interval": true,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.01864530487804878,
+            "intercept": 0.04606859756097559,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0008116224153644012,
+            "r_squared": 0.9999907570370484,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [
+            12
+          ],
+          "bracketed_sample_reading_ids": [
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

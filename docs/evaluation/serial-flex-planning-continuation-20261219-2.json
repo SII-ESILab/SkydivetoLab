@@ -1,0 +1,98 @@
+{
+  "schema": "skydivetolab.evaluator-continuation.v1",
+  "created_at": "2026-12-19T05:44:48.272611+00:00",
+  "master_plan_sha256": "7ae39397d47989501118fd345a4144e28164b45d96c69abaf1a89a52720dfdac",
+  "allow_remaining_unattempted_only": true,
+  "no_whole_trial_retries": true,
+  "continuation_script_sha256": "45e00d3a780b4306e94313c014f07f71538730c801e71aee0534459e45c3a55a",
+  "prior_attempts": [
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 701
+      },
+      "attempt_id": "20261219T051254-serial-flex-r1-00b536",
+      "manifest_sha256": "ee01cb1a05dfd0ab46e38a3a90118e6043f85190b3d08da7b01d4d6c96916040",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 701
+      },
+      "attempt_id": "20261219T051744-serial-flex-r1-04aecb",
+      "manifest_sha256": "a3a42dbbafbea1b295f97af955c28989e85ef37ba5a73a2411dfe44db2e3a7ac",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 701
+      },
+      "attempt_id": "20261219T052322-serial-flex-r1-c87e3d",
+      "manifest_sha256": "2cd9f8d02c3b067225ec04f27d83b8e47e27823a0be7de15bde6dca7610c15cc",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 701
+      },
+      "attempt_id": "20261219T052735-serial-flex-r1-a96dcb",
+      "manifest_sha256": "c3702cdb7a27261491e27c4ccf6595a6ecb13f633015e7a15ecfedc353a654d1",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 702
+      },
+      "attempt_id": "20261219T053219-serial-flex-r2-52b328",
+      "manifest_sha256": "96fd6252444dd558fdeabe63bfc1476f697a192a5b9c3a500ff55d4dae7c1fc2",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    }
+  ],
+  "prior_continuation_audit_sha256": "8b7aa2270acd0ca28997ebbeacd9d206413f9ef416487aecb3b217df358b8d87",
+  "decision": "Retain both Terra/701 planner and Terra/702 direct infrastructure outcomes as unknown, without retries. Continue only seven untouched cells in original order under unchanged source, model, task, timeout and common budgets. Stop again on infrastructure.",
+  "diagnosis": {
+    "latest_attempt_id": "20261219T053219-serial-flex-r2-52b328",
+    "error_kind": "request_timeout",
+    "per_request_limit_s": 40,
+    "agent_wall_s": 394.239,
+    "reserved_requests": 53,
+    "completed_policy_responses": 52,
+    "scientific_progress": {
+      "laboratory_actions": 11,
+      "simulation_s": 132,
+      "sealed": false,
+      "outcome": null
+    },
+    "partial_record_sha256": "1078d03877613f34b2b417d7b24d510c565c35a6bf6183d3e0e079d412dc025e",
+    "protocol_observation": "The last worker turn started and completed its user-message item, followed by skills/changed notifications without a completed assistant response. These notifications do not establish the cause of timeout.",
+    "root_cause": "Unknown. Preserve the existing 40-second timeout and all recorded settings; no reset, retry or fault repair to a scientific run.",
+    "usage": "Missing usage for the incomplete request remains unknown, not zero."
+  },
+  "evaluated_implementation_commit": "8ab1d749c88a0592522d329786263f2c28d5645d",
+  "implementation_and_controls_unchanged": true,
+  "coverage_before_continuation": {
+    "attempted": 5,
+    "submitted": 3,
+    "infrastructure_unknown": 2,
+    "remaining_untouched": 7
+  }
+}

@@ -1,0 +1,1722 @@
+{
+  "counts": [
+    {
+      "width": 1280,
+      "height": 900,
+      "scale": 500,
+      "eligible": 375585,
+      "unmapped": 3400,
+      "outside": 0,
+      "moved": 293505,
+      "mappedInside": 372185,
+      "recovered": 2357,
+      "change": 2171,
+      "loss": 2180,
+      "same": 286464
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "scale": 1000,
+      "eligible": 375585,
+      "unmapped": 3400,
+      "outside": 0,
+      "moved": 81760,
+      "mappedInside": 372185,
+      "recovered": 644,
+      "change": 443,
+      "loss": 699,
+      "same": 79866
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "scale": 2000,
+      "eligible": 375585,
+      "unmapped": 3400,
+      "outside": 0,
+      "moved": 0,
+      "mappedInside": 372185,
+      "recovered": 0,
+      "change": 0,
+      "loss": 0,
+      "same": 0
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "scale": 10000,
+      "eligible": 375585,
+      "unmapped": 3400,
+      "outside": 0,
+      "moved": 0,
+      "mappedInside": 372185,
+      "recovered": 0,
+      "change": 0,
+      "loss": 0,
+      "same": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 500,
+      "eligible": 307692,
+      "unmapped": 2693,
+      "outside": 666,
+      "moved": 209566,
+      "mappedInside": 304334,
+      "recovered": 1630,
+      "change": 1840,
+      "loss": 1635,
+      "same": 203597
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1000,
+      "eligible": 307692,
+      "unmapped": 2693,
+      "outside": 0,
+      "moved": 6468,
+      "mappedInside": 304999,
+      "recovered": 48,
+      "change": 48,
+      "loss": 49,
+      "same": 6316
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 2000,
+      "eligible": 307692,
+      "unmapped": 2693,
+      "outside": 0,
+      "moved": 0,
+      "mappedInside": 304999,
+      "recovered": 0,
+      "change": 0,
+      "loss": 0,
+      "same": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 10000,
+      "eligible": 307692,
+      "unmapped": 2693,
+      "outside": 0,
+      "moved": 0,
+      "mappedInside": 304999,
+      "recovered": 0,
+      "change": 0,
+      "loss": 0,
+      "same": 0
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "scale": 500,
+      "eligible": 483140,
+      "unmapped": 4357,
+      "outside": 580,
+      "moved": 395573,
+      "mappedInside": 478208,
+      "recovered": 2976,
+      "change": 2458,
+      "loss": 3119,
+      "same": 385880
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "scale": 1000,
+      "eligible": 483140,
+      "unmapped": 4357,
+      "outside": 0,
+      "moved": 147320,
+      "mappedInside": 478783,
+      "recovered": 1038,
+      "change": 587,
+      "loss": 1132,
+      "same": 144335
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "scale": 2000,
+      "eligible": 483140,
+      "unmapped": 4357,
+      "outside": 0,
+      "moved": 0,
+      "mappedInside": 478783,
+      "recovered": 0,
+      "change": 0,
+      "loss": 0,
+      "same": 0
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "scale": 10000,
+      "eligible": 483140,
+      "unmapped": 4357,
+      "outside": 0,
+      "moved": 0,
+      "mappedInside": 478783,
+      "recovered": 0,
+      "change": 0,
+      "loss": 0,
+      "same": 0
+    }
+  ],
+  "points": [
+    {
+      "width": 1280,
+      "height": 900,
+      "x": 800,
+      "y": 495,
+      "arm": "pixel",
+      "kind": "change",
+      "colors": [
+        null,
+        "fe01b8",
+        null
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "x": 799,
+      "y": 495,
+      "arm": "grid",
+      "kind": "change",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "x": 795,
+      "y": 480,
+      "arm": "pixel",
+      "kind": "loss",
+      "colors": [
+        null,
+        "00ddfe",
+        null
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "x": 796,
+      "y": 480,
+      "arm": "grid",
+      "kind": "loss",
+      "colors": [
+        null,
+        "c72fc7",
+        null
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "x": 791,
+      "y": 500,
+      "arm": "pixel",
+      "kind": "same",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "x": 790,
+      "y": 500,
+      "arm": "grid",
+      "kind": "same",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "x": 645,
+      "y": 430,
+      "arm": "pixel",
+      "kind": "change",
+      "colors": [
+        null,
+        "00ddfe",
+        null
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "x": 644,
+      "y": 430,
+      "arm": "grid",
+      "kind": "change",
+      "colors": [
+        null,
+        "0109fe",
+        null
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "x": 600,
+      "y": 433,
+      "arm": "pixel",
+      "kind": "loss",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "x": 601,
+      "y": 433,
+      "arm": "grid",
+      "kind": "loss",
+      "colors": [
+        null,
+        "fe0027",
+        null
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "x": 600,
+      "y": 434,
+      "arm": "pixel",
+      "kind": "same",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "x": 601,
+      "y": 434,
+      "arm": "grid",
+      "kind": "same",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "x": 900,
+      "y": 523,
+      "arm": "pixel",
+      "kind": "change",
+      "colors": [
+        null,
+        "fe01b8",
+        null
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "x": 899,
+      "y": 523,
+      "arm": "grid",
+      "kind": "change",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "x": 887,
+      "y": 522,
+      "arm": "pixel",
+      "kind": "loss",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "x": 886,
+      "y": 522,
+      "arm": "grid",
+      "kind": "loss",
+      "colors": [
+        null,
+        "fe0040",
+        null
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "x": 893,
+      "y": 530,
+      "arm": "pixel",
+      "kind": "same",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "x": 894,
+      "y": 530,
+      "arm": "grid",
+      "kind": "same",
+      "colors": [
+        null,
+        "fe010f",
+        null
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "block": 1,
+      "site": 1,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "13",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "1ed1b128d3e3de3899cada04754596663c192fec902e0806e174869e44f4f10f",
+      "color": "fe01b8",
+      "rgb_xy": [
+        925,
+        619
+      ],
+      "press": [
+        767,
+        327
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 10,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "undefined",
+      "size": null,
+      "sha256": "a43c261a722c73d01989ef03e6ac0705bd8edb964cd0d749e027801b56d345e1",
+      "color": "fe0027",
+      "rgb_xy": [
+        967,
+        629
+      ],
+      "press": [
+        710,
+        358
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "0714183a8753e7263946c531acafbcf08da74a7d93914c358d6e0062c116962f",
+      "curve": false
+    },
+    {
+      "block": 1,
+      "site": 11,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "0e1b4e54830636e5fff2e0ea72cdd9cfcaf65e504f4311c47a1ef76da8563074",
+      "color": "fe010f",
+      "rgb_xy": [
+        964,
+        632
+      ],
+      "press": [
+        709,
+        359
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 12,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "c5467bcc0f13ad68e32145b288a77c0eea67ce41d7926436732be27c7ce8b16e",
+      "color": "fe010f",
+      "rgb_xy": [
+        967,
+        632
+      ],
+      "press": [
+        710,
+        359
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 13,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "13",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "22df63ad3a047243266a1db373ed987c379000d16aa63486d1926873c5ab3f85",
+      "color": "fe01b8",
+      "rgb_xy": [
+        923,
+        618
+      ],
+      "press": [
+        867,
+        303
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 14,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "1322aaf8c120ca8d71c4d9df364543dc2032eba3e2f142f5aa049b62d076c20a",
+      "color": "fe010f",
+      "rgb_xy": [
+        920,
+        618
+      ],
+      "press": [
+        866,
+        303
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 15,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "ab79380be7ac0f04e8343acf57f66ec7eccb5ae8d45964d7dbba962de796352b",
+      "color": "fe010f",
+      "rgb_xy": [
+        895,
+        616
+      ],
+      "press": [
+        854,
+        302
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 16,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "undefined",
+      "size": null,
+      "sha256": "4ec8f8ba039dcd407444b86633e26a9893fd71b034da2ecd764e02e0743d53c5",
+      "color": "fe0040",
+      "rgb_xy": [
+        892,
+        616
+      ],
+      "press": [
+        853,
+        302
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "0714183a8753e7263946c531acafbcf08da74a7d93914c358d6e0062c116962f",
+      "curve": false
+    },
+    {
+      "block": 1,
+      "site": 17,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "27cbef89cf2b29d211fa341df55e0b60ff07c402537c880a3fad60d3503757ad",
+      "color": "fe010f",
+      "rgb_xy": [
+        908,
+        633
+      ],
+      "press": [
+        860,
+        310
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 18,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "ebc5697138aab81e0b51c9775308ac9f7d9dc5a20d37b4f04b7edb1c5c39dde5",
+      "color": "fe010f",
+      "rgb_xy": [
+        910,
+        633
+      ],
+      "press": [
+        861,
+        310
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 2,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "3d378d3f8b10b0ec0466bebb745d0f1497e1a18522a160ce3bfb742a60f69b56",
+      "color": "fe010f",
+      "rgb_xy": [
+        922,
+        619
+      ],
+      "press": [
+        766,
+        327
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 3,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "7",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "76e8fb77adb01d2580e9d1deb9e69dea344b4c99b97430977640cbab7443c532",
+      "color": "00ddfe",
+      "rgb_xy": [
+        912,
+        582
+      ],
+      "press": [
+        762,
+        312
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 4,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "undefined",
+      "size": null,
+      "sha256": "2d8ebbe12ae4051cf9df1de6b67bd9d920b72f3242e7001bc05bd260e8cea16e",
+      "color": "c72fc7",
+      "rgb_xy": [
+        915,
+        582
+      ],
+      "press": [
+        763,
+        312
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "0714183a8753e7263946c531acafbcf08da74a7d93914c358d6e0062c116962f",
+      "curve": false
+    },
+    {
+      "block": 1,
+      "site": 5,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "5401036206f7b1a185c77c58cc9c4729edc67dddb3b77f6afd7b5b14eb8f34c4",
+      "color": "fe010f",
+      "rgb_xy": [
+        903,
+        631
+      ],
+      "press": [
+        758,
+        332
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 6,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "c035299c665744ca04654af94514cc9e1c37d76f8cdde768b6faa8d088611450",
+      "color": "fe010f",
+      "rgb_xy": [
+        900,
+        631
+      ],
+      "press": [
+        757,
+        332
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 7,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "7",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "754f5aaa912c3f86bf7fef1358ecce804fea0f82c076916e6c51dfda8c35e813",
+      "color": "00ddfe",
+      "rgb_xy": [
+        1085,
+        621
+      ],
+      "press": [
+        754,
+        355
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 8,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "10",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "366ff599b82b3b86f1c73373fe790af37ac5c94004263c033395b617a304d9cf",
+      "color": "0109fe",
+      "rgb_xy": [
+        1083,
+        621
+      ],
+      "press": [
+        753,
+        355
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "f47c911493d327e487aa4c7cb3ac4ecc580e5c2caf128e27e84932992565a8be",
+      "curve": true
+    },
+    {
+      "block": 1,
+      "site": 9,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "c7cb31f1577bb5d2850316992462e2519ad6868e85f11de82b0e67d64757f02f",
+      "color": "fe010f",
+      "rgb_xy": [
+        964,
+        629
+      ],
+      "press": [
+        709,
+        358
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 1,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "13",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "77637fb31969c790e44871faf9b9b9bd43bfbde67a237dea23a4c2626bf50691",
+      "color": "fe01b8",
+      "rgb_xy": [
+        925,
+        619
+      ],
+      "press": [
+        767,
+        327
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 10,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "undefined",
+      "size": null,
+      "sha256": "96073051dd36ec903e85fd812f354f2680a1ab19ff20d96d9fe287c079405868",
+      "color": "fe0027",
+      "rgb_xy": [
+        967,
+        629
+      ],
+      "press": [
+        710,
+        358
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "0714183a8753e7263946c531acafbcf08da74a7d93914c358d6e0062c116962f",
+      "curve": false
+    },
+    {
+      "block": 2,
+      "site": 11,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "3245da5c46cf6afc8a18d343ee2c9c41b2ac47f7616adf9607a125963fae443f",
+      "color": "fe010f",
+      "rgb_xy": [
+        964,
+        632
+      ],
+      "press": [
+        709,
+        359
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 12,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "09c7d177d6eafa749032fe004a99486a01503a5d6758bcee72677e5c75c8a5b7",
+      "color": "fe010f",
+      "rgb_xy": [
+        967,
+        632
+      ],
+      "press": [
+        710,
+        359
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 13,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "13",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "88a39fd34a1a5371792fabf3e3ed2416fccad648f6046e753ff54e2d204feadf",
+      "color": "fe01b8",
+      "rgb_xy": [
+        923,
+        618
+      ],
+      "press": [
+        867,
+        303
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 14,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "356fa3ea31f799eced6c70b9079eefa6b66aa37b1b4b46a67c58b044cb43f8ed",
+      "color": "fe010f",
+      "rgb_xy": [
+        920,
+        618
+      ],
+      "press": [
+        866,
+        303
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 15,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "f30deb0cd3d135d4d8c64122c0aa3e86eb1e3aa9e948c16354c9c3a1f39dc76e",
+      "color": "fe010f",
+      "rgb_xy": [
+        895,
+        616
+      ],
+      "press": [
+        854,
+        302
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 16,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "undefined",
+      "size": null,
+      "sha256": "bc6a87c25bb720092adb7c5f7e3499e8b144665339baea883f59d16577f30fea",
+      "color": "fe0040",
+      "rgb_xy": [
+        892,
+        616
+      ],
+      "press": [
+        853,
+        302
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "0714183a8753e7263946c531acafbcf08da74a7d93914c358d6e0062c116962f",
+      "curve": false
+    },
+    {
+      "block": 2,
+      "site": 17,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "1bd45c098771a04efde19d53c1d78b65cab267975d64bd97e407011e6aecbc31",
+      "color": "fe010f",
+      "rgb_xy": [
+        908,
+        633
+      ],
+      "press": [
+        860,
+        310
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 18,
+      "dx": 0,
+      "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "49f06af8bc4aff1810c16c2152c6a7a6fee2eadbcc3997a91eac34f04d5b8be9",
+      "color": "fe010f",
+      "rgb_xy": [
+        910,
+        633
+      ],
+      "press": [
+        861,
+        310
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 2,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "8ad62dd447fce3c07336221568d74629c5e562fb1d8da9149a544df168e74963",
+      "color": "fe010f",
+      "rgb_xy": [
+        922,
+        619
+      ],
+      "press": [
+        766,
+        327
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 3,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "7",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "8e1988413c8ecfd4de591ff360fbd12aa094264fcfbb8dd1791999c23adedd89",
+      "color": "00ddfe",
+      "rgb_xy": [
+        912,
+        582
+      ],
+      "press": [
+        762,
+        312
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 4,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "undefined",
+      "size": null,
+      "sha256": "588bfc39953236f74fc8635add25d001fc534cfb76115c80f919a95e5288beb1",
+      "color": "c72fc7",
+      "rgb_xy": [
+        915,
+        582
+      ],
+      "press": [
+        763,
+        312
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "0714183a8753e7263946c531acafbcf08da74a7d93914c358d6e0062c116962f",
+      "curve": false
+    },
+    {
+      "block": 2,
+      "site": 5,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "b16557d362266e415415c5841c4ed7b2594598dbdc11433f8fed550056c44df0",
+      "color": "fe010f",
+      "rgb_xy": [
+        903,
+        631
+      ],
+      "press": [
+        758,
+        332
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 6,
+      "dx": 0,
+      "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "8d04c26028bd9a58ac1ce88927ea6852f0dbe557567701b4afac0153a1e84e70",
+      "color": "fe010f",
+      "rgb_xy": [
+        900,
+        631
+      ],
+      "press": [
+        757,
+        332
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 7,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "7",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "d357fbc7056e0a6d511e4bbdcc6d578772a6cd17db1676d68ad7af5ae95d8298",
+      "color": "00ddfe",
+      "rgb_xy": [
+        1085,
+        621
+      ],
+      "press": [
+        754,
+        355
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 8,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "10",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "55b5f447fd75364804ad5c704b7dc4bb6486f2b8d50e909d7510f444d157f391",
+      "color": "0109fe",
+      "rgb_xy": [
+        1083,
+        621
+      ],
+      "press": [
+        753,
+        355
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "f47c911493d327e487aa4c7cb3ac4ecc580e5c2caf128e27e84932992565a8be",
+      "curve": true
+    },
+    {
+      "block": 2,
+      "site": 9,
+      "dx": 0,
+      "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "name": "6",
+      "size": [
+        1652,
+        678
+      ],
+      "sha256": "a5a8e6a3d16252a92b6f963cd10d1709e6c46894ef7910cdcee70f12cbb16a90",
+      "color": "fe010f",
+      "rgb_xy": [
+        964,
+        629
+      ],
+      "press": [
+        709,
+        358
+      ],
+      "down": "micrograph-canvas",
+      "clicks": [
+        "BODY",
+        "btn-label",
+        "close-area",
+        "btn-semiquant"
+      ],
+      "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+      "curve": true
+    }
+  ],
+  "history": {
+    "instruments": {
+      "qwen3-vl-plus": {
+        "clicks": 55,
+        "point": 7
+      },
+      "deepseek-v4.1-flash-1214": {
+        "clicks": 98,
+        "point": 11
+      },
+      "gemini-3.1-flash-lite": {
+        "clicks": 176,
+        "point": 34
+      },
+      "qwen4-max": {
+        "clicks": 121,
+        "point": 10
+      },
+      "glm-5.4": {
+        "clicks": 158,
+        "point": 30
+      },
+      "kimi-k3.1-pro": {
+        "clicks": 210,
+        "point": 34
+      }
+    },
+    "robot": {
+      "match": 358,
+      "wrong": 67,
+      "miss": 43
+    },
+    "distinctBoxes": 9
+  }
+}

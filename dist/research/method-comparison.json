@@ -1,0 +1,94 @@
+{
+  "schema": "skydivetolab.static-note-comparison.v1",
+  "rows": [
+    {
+      "model_requested": "gpt-5.6-sol",
+      "task_id": "sem-scan",
+      "agent_method": "codex-session-screen-json-v2",
+      "attempted_cells": 3,
+      "scored_attempts": 3,
+      "successes": 3,
+      "infrastructure_errors": 0,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "median_submitted_wall_s": 111.51,
+      "submitted_time_n": 3,
+      "mean_submitted_check_fraction": 1.0,
+      "median_observed_agent_wall_s": 119.94,
+      "condition": "goal-only",
+      "cohort": "codex-session-sol-supplement-20261219-v1"
+    },
+    {
+      "model_requested": "gpt-5.6-sol",
+      "task_id": "sem-scan",
+      "agent_method": "codex-session-screen-json-v2",
+      "attempted_cells": 3,
+      "scored_attempts": 3,
+      "successes": 3,
+      "infrastructure_errors": 0,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "median_submitted_wall_s": 120.89,
+      "submitted_time_n": 3,
+      "mean_submitted_check_fraction": 1.0,
+      "median_observed_agent_wall_s": 132.607,
+      "condition": "static-notes",
+      "cohort": "codex-session-static-notes-20261219-v1"
+    },
+    {
+      "model_requested": "gpt-5.6-sol",
+      "task_id": "xrd-scan",
+      "agent_method": "codex-session-screen-json-v2",
+      "attempted_cells": 3,
+      "scored_attempts": 3,
+      "successes": 0,
+      "infrastructure_errors": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "median_submitted_wall_s": 89.11,
+      "submitted_time_n": 3,
+      "mean_submitted_check_fraction": 0.8888888888888888,
+      "median_observed_agent_wall_s": 95.808,
+      "condition": "goal-only",
+      "cohort": "codex-session-sol-supplement-20261219-v1"
+    },
+    {
+      "model_requested": "gpt-5.6-sol",
+      "task_id": "xrd-scan",
+      "agent_method": "codex-session-screen-json-v2",
+      "attempted_cells": 3,
+      "scored_attempts": 3,
+      "successes": 3,
+      "infrastructure_errors": 0,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "median_submitted_wall_s": 99.21,
+      "submitted_time_n": 3,
+      "mean_submitted_check_fraction": 1.0,
+      "median_observed_agent_wall_s": 105.507,
+      "condition": "static-notes",
+      "cohort": "codex-session-static-notes-20261219-v1"
+    }
+  ],
+  "baseline_cohort": "codex-session-sol-supplement-20261219-v1",
+  "note_cohort": "codex-session-static-notes-20261219-v1",
+  "note_attempts": 6,
+  "note_infrastructure_errors": 0,
+  "notes_sha256_by_task": {
+    "xrd-scan": "afe622c2318bbcb555096b87011c0e3a501d3c8db4dc0e049bfdf02a2ba5a146",
+    "sem-scan": "10902524794aeda623bea2a752c1617a7b44a5e9f494e2691d17e4ad06fcf788"
+  },
+  "interpretation": "Task-aware exploratory sequential comparison. Notes were authored after baseline outcomes and audits, then frozen before six note-conditioned trials. Same requested Sol, task/interface, CLI protocol and 180s budget; conditions are not randomized. This is not held-out evidence or a ScienceCUA reproduction."
+}

@@ -1,0 +1,458 @@
+{
+  "qwen3-vl-plus": {
+    "fits_by_test_seed": {
+      "211": [
+        10.289497251131735,
+        0.623988264857171
+      ],
+      "212": [
+        6.614378631743591,
+        0.6365405639584881
+      ]
+    },
+    "baseline": {
+      "all": {
+        "n": 89,
+        "normalized": 89,
+        "pixels": 0,
+        "affine": 89
+      },
+      "211": {
+        "n": 51,
+        "normalized": 51,
+        "pixels": 0,
+        "affine": 51
+      },
+      "turn1": {
+        "n": 6,
+        "normalized": 6,
+        "pixels": 0,
+        "affine": 6
+      },
+      "unique_xy_per_run": {
+        "n": 75,
+        "normalized": 75,
+        "pixels": 0,
+        "affine": 75
+      },
+      "212": {
+        "n": 38,
+        "normalized": 38,
+        "pixels": 0,
+        "affine": 38
+      }
+    },
+    "procedure": {
+      "all": {
+        "n": 49,
+        "normalized": 48,
+        "pixels": 0,
+        "affine": 48
+      },
+      "211": {
+        "n": 27,
+        "normalized": 26,
+        "pixels": 0,
+        "affine": 26
+      },
+      "turn1": {
+        "n": 4,
+        "normalized": 4,
+        "pixels": 0,
+        "affine": 4
+      },
+      "unique_xy_per_run": {
+        "n": 31,
+        "normalized": 30,
+        "pixels": 0,
+        "affine": 30
+      },
+      "212": {
+        "n": 22,
+        "normalized": 22,
+        "pixels": 0,
+        "affine": 22
+      }
+    }
+  },
+  "deepseek-v4.1-flash-1214": {
+    "fits_by_test_seed": {
+      "211": [
+        46.58293788162683,
+        0.5952865797578744
+      ],
+      "212": [
+        35.67106470871994,
+        0.5699480084701724
+      ]
+    },
+    "baseline": {
+      "all": {
+        "n": 84,
+        "normalized": 45,
+        "pixels": 6,
+        "affine": 42
+      },
+      "211": {
+        "n": 38,
+        "normalized": 24,
+        "pixels": 4,
+        "affine": 18
+      },
+      "turn1": {
+        "n": 8,
+        "normalized": 6,
+        "pixels": 1,
+        "affine": 4
+      },
+      "unique_xy_per_run": {
+        "n": 84,
+        "normalized": 45,
+        "pixels": 6,
+        "affine": 42
+      },
+      "212": {
+        "n": 46,
+        "normalized": 21,
+        "pixels": 2,
+        "affine": 24
+      }
+    },
+    "procedure": {
+      "all": {
+        "n": 40,
+        "normalized": 24,
+        "pixels": 0,
+        "affine": 20
+      },
+      "211": {
+        "n": 16,
+        "normalized": 10,
+        "pixels": 0,
+        "affine": 6
+      },
+      "turn1": {
+        "n": 4,
+        "normalized": 3,
+        "pixels": 0,
+        "affine": 3
+      },
+      "unique_xy_per_run": {
+        "n": 40,
+        "normalized": 24,
+        "pixels": 0,
+        "affine": 20
+      },
+      "212": {
+        "n": 24,
+        "normalized": 14,
+        "pixels": 0,
+        "affine": 14
+      }
+    }
+  },
+  "gemini-3.1-flash-lite": {
+    "fits_by_test_seed": {
+      "211": [
+        0.32147745474077283,
+        0.6399767787157158
+      ],
+      "212": [
+        -0.06937047846980704,
+        0.6405290939828525
+      ]
+    },
+    "baseline": {
+      "all": {
+        "n": 84,
+        "normalized": 84,
+        "pixels": 0,
+        "affine": 84
+      },
+      "211": {
+        "n": 38,
+        "normalized": 38,
+        "pixels": 0,
+        "affine": 38
+      },
+      "turn1": {
+        "n": 8,
+        "normalized": 8,
+        "pixels": 0,
+        "affine": 8
+      },
+      "unique_xy_per_run": {
+        "n": 67,
+        "normalized": 67,
+        "pixels": 0,
+        "affine": 67
+      },
+      "212": {
+        "n": 46,
+        "normalized": 46,
+        "pixels": 0,
+        "affine": 46
+      }
+    },
+    "procedure": {
+      "all": {
+        "n": 32,
+        "normalized": 32,
+        "pixels": 0,
+        "affine": 32
+      },
+      "211": {
+        "n": 16,
+        "normalized": 16,
+        "pixels": 0,
+        "affine": 16
+      },
+      "turn1": {
+        "n": 4,
+        "normalized": 4,
+        "pixels": 0,
+        "affine": 4
+      },
+      "unique_xy_per_run": {
+        "n": 32,
+        "normalized": 32,
+        "pixels": 0,
+        "affine": 32
+      },
+      "212": {
+        "n": 16,
+        "normalized": 16,
+        "pixels": 0,
+        "affine": 16
+      }
+    }
+  },
+  "qwen4-max": {
+    "fits_by_test_seed": {
+      "211": [
+        0.8530879600748449,
+        0.6407517155333751
+      ],
+      "212": [
+        0.5602520094576562,
+        0.6415043295580072
+      ]
+    },
+    "baseline": {
+      "all": {
+        "n": 78,
+        "normalized": 78,
+        "pixels": 0,
+        "affine": 78
+      },
+      "211": {
+        "n": 39,
+        "normalized": 39,
+        "pixels": 0,
+        "affine": 39
+      },
+      "turn1": {
+        "n": 7,
+        "normalized": 7,
+        "pixels": 0,
+        "affine": 7
+      },
+      "unique_xy_per_run": {
+        "n": 71,
+        "normalized": 71,
+        "pixels": 0,
+        "affine": 71
+      },
+      "212": {
+        "n": 39,
+        "normalized": 39,
+        "pixels": 0,
+        "affine": 39
+      }
+    },
+    "procedure": {
+      "all": {
+        "n": 32,
+        "normalized": 32,
+        "pixels": 0,
+        "affine": 32
+      },
+      "211": {
+        "n": 16,
+        "normalized": 16,
+        "pixels": 0,
+        "affine": 16
+      },
+      "turn1": {
+        "n": 4,
+        "normalized": 4,
+        "pixels": 0,
+        "affine": 4
+      },
+      "unique_xy_per_run": {
+        "n": 32,
+        "normalized": 32,
+        "pixels": 0,
+        "affine": 32
+      },
+      "212": {
+        "n": 16,
+        "normalized": 16,
+        "pixels": 0,
+        "affine": 16
+      }
+    }
+  },
+  "glm-5.4": {
+    "fits_by_test_seed": {
+      "211": [
+        34.43223717177989,
+        0.8582793847657786
+      ],
+      "212": [
+        0.2112134534602319,
+        1.002005538512756
+      ]
+    },
+    "baseline": {
+      "all": {
+        "n": 73,
+        "normalized": 12,
+        "pixels": 72,
+        "affine": 63
+      },
+      "211": {
+        "n": 35,
+        "normalized": 5,
+        "pixels": 35,
+        "affine": 26
+      },
+      "turn1": {
+        "n": 8,
+        "normalized": 5,
+        "pixels": 8,
+        "affine": 7
+      },
+      "unique_xy_per_run": {
+        "n": 72,
+        "normalized": 12,
+        "pixels": 71,
+        "affine": 62
+      },
+      "212": {
+        "n": 38,
+        "normalized": 7,
+        "pixels": 37,
+        "affine": 37
+      }
+    },
+    "procedure": {
+      "all": {
+        "n": 33,
+        "normalized": 3,
+        "pixels": 33,
+        "affine": 20
+      },
+      "211": {
+        "n": 22,
+        "normalized": 2,
+        "pixels": 22,
+        "affine": 9
+      },
+      "turn1": {
+        "n": 4,
+        "normalized": 0,
+        "pixels": 4,
+        "affine": 4
+      },
+      "unique_xy_per_run": {
+        "n": 33,
+        "normalized": 3,
+        "pixels": 33,
+        "affine": 20
+      },
+      "212": {
+        "n": 11,
+        "normalized": 1,
+        "pixels": 11,
+        "affine": 11
+      }
+    }
+  },
+  "kimi-k3.1-pro": {
+    "fits_by_test_seed": {
+      "211": [
+        30.003066388566992,
+        0.6015511745031202
+      ],
+      "212": [
+        31.419290139922737,
+        0.6408320867990808
+      ]
+    },
+    "baseline": {
+      "all": {
+        "n": 60,
+        "normalized": 50,
+        "pixels": 13,
+        "affine": 28
+      },
+      "211": {
+        "n": 24,
+        "normalized": 19,
+        "pixels": 7,
+        "affine": 20
+      },
+      "turn1": {
+        "n": 8,
+        "normalized": 8,
+        "pixels": 2,
+        "affine": 5
+      },
+      "unique_xy_per_run": {
+        "n": 60,
+        "normalized": 50,
+        "pixels": 13,
+        "affine": 28
+      },
+      "212": {
+        "n": 36,
+        "normalized": 31,
+        "pixels": 6,
+        "affine": 8
+      }
+    },
+    "procedure": {
+      "all": {
+        "n": 29,
+        "normalized": 23,
+        "pixels": 7,
+        "affine": 18
+      },
+      "211": {
+        "n": 16,
+        "normalized": 15,
+        "pixels": 2,
+        "affine": 16
+      },
+      "turn1": {
+        "n": 4,
+        "normalized": 2,
+        "pixels": 2,
+        "affine": 2
+      },
+      "unique_xy_per_run": {
+        "n": 29,
+        "normalized": 23,
+        "pixels": 7,
+        "affine": 18
+      },
+      "212": {
+        "n": 13,
+        "normalized": 8,
+        "pixels": 5,
+        "affine": 2
+      }
+    }
+  }
+}

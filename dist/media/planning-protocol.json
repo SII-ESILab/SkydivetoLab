@@ -1,0 +1,15 @@
+{
+  "schema": "skydivetolab.protocol-figure.v1",
+  "kind": "method schematic, not empirical results",
+  "master_plan_sha256": "324d9ba5ae8aed1d31d222a4b1a56e904237d47550c7088040dfddf7e1b4b754",
+  "cohort_plan_sha256": {
+    "browser-serial-direct-cli-20261219-v3": "0e46b726804d3ab9dcd4f420f843eeb7c052ea3e038a538173bce0e12d300e4f",
+    "browser-serial-plan-act-cli-20261219-v1": "3bfa36211d834f970a776a43803b2aaa834b6c53396a6c6a7195155ed15d65d8"
+  },
+  "generator_sha256": "6f8695eb7366965717be7f8d00eb474806bffe331cad2fc514a14086418def7e",
+  "files_sha256": {
+    "planning-protocol.pdf": "e003c8c757677712e186c5e2d1dbb1f0cbddc02475b88447c475ff804ac5ad95",
+    "planning-protocol.png": "be3eab26b75883fd163de383ddc549d76db90eb146410a5ab80d7f8d34197a66",
+    "planning-protocol.svg": "01f5fbf0cc58c84d3eaf390a632437518ccf53538e7e834e874fb0a1c93ede48"
+  }
+}

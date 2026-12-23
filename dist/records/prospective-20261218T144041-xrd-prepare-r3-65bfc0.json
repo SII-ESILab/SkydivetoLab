@@ -1,0 +1,383 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "xrd-prepare",
+  "instrument": "xrd",
+  "run_id": "37812026-1ebf-43b8-aa57-1e5780a62043",
+  "started_at": "2026-12-18T14:40:47.414Z",
+  "wall_s": 17.41,
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective)",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "model_id": null,
+    "cohort": "prospective-20261218"
+  },
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 0.83,
+      "target": "SPAN",
+      "x": 276,
+      "y": 156
+    },
+    {
+      "type": "click",
+      "at_s": 0.83,
+      "target": "SPAN",
+      "x": 276,
+      "y": 156
+    },
+    {
+      "type": "pointerup",
+      "at_s": 1.59,
+      "target": "ui-id-4",
+      "x": 247,
+      "y": 254
+    },
+    {
+      "type": "click",
+      "at_s": 1.59,
+      "target": "ui-id-4",
+      "x": 247,
+      "y": 254
+    },
+    {
+      "type": "pointerup",
+      "at_s": 2.41,
+      "target": "btn-doors",
+      "x": 273,
+      "y": 214
+    },
+    {
+      "type": "click",
+      "at_s": 2.41,
+      "target": "btn-doors",
+      "x": 273,
+      "y": 214
+    },
+    {
+      "type": "pointerup",
+      "at_s": 6.06,
+      "target": "btn-doors",
+      "x": 276,
+      "y": 214
+    },
+    {
+      "type": "click",
+      "at_s": 6.06,
+      "target": "btn-doors",
+      "x": 276,
+      "y": 214
+    },
+    {
+      "type": "pointerup",
+      "at_s": 7.96,
+      "target": "btn-standby",
+      "x": 148,
+      "y": 323
+    },
+    {
+      "type": "click",
+      "at_s": 7.96,
+      "target": "btn-standby",
+      "x": 148,
+      "y": 323
+    }
+  ],
+  "upstream": {
+    "task_id": "XRD-Scan-And-Save-01",
+    "episode_id": "xrd_ep_mxt3iir3_ha5e",
+    "env": "XRD_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T14:40:49.263Z",
+      "end_time": "2026-12-18T14:41:04.822Z",
+      "duration_sec": 15.5585
+    },
+    "summary": {
+      "optimal_steps": 12,
+      "actual_steps": 4,
+      "step_efficiency": 3
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 1,
+      "text_grounding_accuracy": 1,
+      "state_grounding_accuracy": 1
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectSpecimen",
+        "success": true,
+        "attempts": 2,
+        "phase": "setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Specimen dropdown is set to a non-empty valid sample."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "OpenDoors",
+        "success": true,
+        "attempts": 2,
+        "phase": "chamber_transition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber door opens and the sample-loading transition begins."
+      },
+      {
+        "subtask_id": "S2a",
+        "name": "CloseDoors",
+        "success": true,
+        "attempts": 2,
+        "phase": "chamber_transition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber door closes after loading and the system returns to a closed state."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "PowerUp",
+        "success": true,
+        "attempts": 2,
+        "phase": "power_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Standby is engaged and power reaches the ready state."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "SetAngles",
+        "success": false,
+        "attempts": 0,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Start/end angles remain within bounds and satisfy start_angle < end_angle - 5."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "SetStepSize",
+        "success": false,
+        "attempts": 0,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A legal non-empty STEP SIZE option is selected."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "SetScanRate",
+        "success": false,
+        "attempts": 0,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A legal non-empty SCAN RATE option is selected."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "RunScan",
+        "success": false,
+        "attempts": 0,
+        "phase": "execution",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Scan starts only after parameters are ready and completes until Save becomes available."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "SaveResult",
+        "success": false,
+        "attempts": 0,
+        "phase": "finalization",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The diffraction result is exported only after scan completion."
+      }
+    ],
+    "steps": [
+      {
+        "index": 0,
+        "timestamp_offset_sec": 1.6190999999642373,
+        "subtask_id": "S1",
+        "action_type": "select",
+        "target": {
+          "dom_selector": "#specimen",
+          "bbox": [],
+          "text": "Aluminium"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "Aluminium",
+        "state_snapshot": {
+          "specimen_selected": null,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 1,
+        "timestamp_offset_sec": 2.4415999999642373,
+        "subtask_id": "S2",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-doors",
+          "bbox": [],
+          "text": "OPEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 2,
+        "timestamp_offset_sec": 6.087699999988079,
+        "subtask_id": "S2a",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-doors",
+          "bbox": [],
+          "text": "CLOSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": true,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 3,
+        "timestamp_offset_sec": 7.986899999976158,
+        "subtask_id": "S3",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-standby",
+          "bbox": [],
+          "text": "off"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      }
+    ]
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3"
+    ],
+    "passed": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3"
+    ],
+    "success": true,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T144041-xrd-prepare-r3-65bfc0",
+    "guidance": "goal-only",
+    "budget_s": 180,
+    "human_interventions": 0,
+    "screen_only": true,
+    "selection": "prospective repeated trial; retain all attempts",
+    "event_logging_scope": "Final iframe document only; page reload may reset both event log and upstream checks"
+  }
+}

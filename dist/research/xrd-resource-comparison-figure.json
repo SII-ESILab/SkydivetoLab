@@ -1,0 +1,8 @@
+{
+  "schema": "skydivetolab.xrd-resource-figure.v1",
+  "input_sha256": "2fa044629fc375ffda97bcf14c6e011fbcf056e6f591cb1df3b88ba7d6b9fa57",
+  "script_sha256": "4b7947bce4da719f60434b0798764cef467866f004838b5a269c206fbaabf3e9",
+  "master_plan_sha256": "b5dbe1e477fe88b0c05d07ab096285be68195e8d71af182f4211cb605412a040",
+  "private_preview": false,
+  "scope": "Public-data-only plot. No private pixels, raw policy text or inferred billed usage."
+}

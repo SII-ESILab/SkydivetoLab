@@ -1,0 +1,102 @@
+{
+  "schema": "skydivetolab.xrd-save-configuration-controls.v1",
+  "stage": "Post-hoc analysis of retained deterministic development controls; prospective only for future comparison",
+  "metric_implementation_sha256": "5a4961c13bebbca55183c727f1dfd861c13eb2d66aed46e74247101fcd18bd2e",
+  "controls": [
+    {
+      "condition": "change-angle",
+      "record_url": "./records/development-20261218T204612-xrd-control-change-angle-d1cb27.json",
+      "record_sha256": "65527953f13960c893e555405c8e01cc653b687c33b199ae95ac7dce7fb4e67b",
+      "original_declared_success_unchanged": true,
+      "save_configuration": {
+        "metric": "xrd-save-configuration-v1",
+        "observed_save_event": true,
+        "consistent_save_state": true,
+        "unknown_fields": [],
+        "failed_conditions": [],
+        "snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "scanning": false,
+          "save_enabled": true,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": true,
+          "start_angle": 10,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0.2
+        },
+        "scope": "Power, doors and scan-configuration proxy at last recorded S8 event; not independent scientific output validation or a specimen-selection check",
+        "specimen_flag_limit": "The upstream specimen_selected flag treats valid specimen index 0 as unselected; it is recorded but excluded from this proxy."
+      },
+      "model_invocations": 0
+    },
+    {
+      "condition": "omit-angle",
+      "record_url": "./records/development-20261218T204804-xrd-control-omit-angle-5d708d.json",
+      "record_sha256": "081f5673f5863ca16541357cc2e7eeb218d9dc3de2c74d81e2a5ca78876062e3",
+      "original_declared_success_unchanged": false,
+      "save_configuration": {
+        "metric": "xrd-save-configuration-v1",
+        "observed_save_event": true,
+        "consistent_save_state": true,
+        "unknown_fields": [],
+        "failed_conditions": [],
+        "snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "scanning": false,
+          "save_enabled": true,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": true,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0.2
+        },
+        "scope": "Power, doors and scan-configuration proxy at last recorded S8 event; not independent scientific output validation or a specimen-selection check",
+        "specimen_flag_limit": "The upstream specimen_selected flag treats valid specimen index 0 as unselected; it is recorded but excluded from this proxy."
+      },
+      "model_invocations": 0
+    },
+    {
+      "condition": "lower-bound-noop",
+      "record_url": "./records/development-20261218T204956-xrd-control-lower-bound-noop-26bffe.json",
+      "record_sha256": "37df54aa0ea5b9c130b6cbfa9e4ba32cc91a68f68b9195efb34a26279bcc0519",
+      "original_declared_success_unchanged": true,
+      "save_configuration": {
+        "metric": "xrd-save-configuration-v1",
+        "observed_save_event": true,
+        "consistent_save_state": true,
+        "unknown_fields": [],
+        "failed_conditions": [],
+        "snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "scanning": false,
+          "save_enabled": true,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": true,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0.2
+        },
+        "scope": "Power, doors and scan-configuration proxy at last recorded S8 event; not independent scientific output validation or a specimen-selection check",
+        "specimen_flag_limit": "The upstream specimen_selected flag treats valid specimen index 0 as unselected; it is recorded but excluded from this proxy."
+      },
+      "model_invocations": 0
+    }
+  ],
+  "scientific_validity_claim": false,
+  "new_agent_trials": 0
+}

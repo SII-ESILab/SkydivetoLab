@@ -1,0 +1,306 @@
+[
+  {
+    "session": 1,
+    "coarse": 27,
+    "browser": "150.0.7871.46",
+    "official": {
+      "score": 99.4,
+      "mse": 4.28,
+      "psnr": 41.82,
+      "ssim_approx": 0.972,
+      "sharpness_ratio": 1.131,
+      "capture_mode": "display_region",
+      "compare_width": 745,
+      "compare_height": 529,
+      "intrinsic_width": 1214,
+      "intrinsic_height": 620,
+      "filter_baked": true
+    },
+    "params": {
+      "blurPx": 2.569999933242798,
+      "contrast": 1.45,
+      "brightness": 0.2
+    },
+    "radii": [
+      2.569999933242798,
+      5.710000038146973,
+      0
+    ],
+    "cells": [
+      [
+        {
+          "score": 99.4,
+          "mse": 4.28,
+          "psnr": 41.82,
+          "ssim_approx": 0.972,
+          "sharpness_ratio": 1.131
+        },
+        {
+          "score": 95.6,
+          "mse": 12.94,
+          "psnr": 37.01,
+          "ssim_approx": 0.9219,
+          "sharpness_ratio": 2.17
+        },
+        {
+          "score": 74.1,
+          "mse": 19.98,
+          "psnr": 35.12,
+          "ssim_approx": 0.9039,
+          "sharpness_ratio": 0.028
+        }
+      ],
+      [
+        {
+          "score": 88.5,
+          "mse": 9.37,
+          "psnr": 38.41,
+          "ssim_approx": 0.9418,
+          "sharpness_ratio": 0.561
+        },
+        {
+          "score": 99.4,
+          "mse": 4.02,
+          "psnr": 42.09,
+          "ssim_approx": 0.9718,
+          "sharpness_ratio": 1.076
+        },
+        {
+          "score": 69.8,
+          "mse": 35.17,
+          "psnr": 32.67,
+          "ssim_approx": 0.8198,
+          "sharpness_ratio": 0.014
+        }
+      ]
+    ]
+  },
+  {
+    "session": 2,
+    "coarse": 175,
+    "browser": "150.0.7871.46",
+    "official": {
+      "score": 99.4,
+      "mse": 4.01,
+      "psnr": 42.09,
+      "ssim_approx": 0.9719,
+      "sharpness_ratio": 1.076,
+      "capture_mode": "display_region",
+      "compare_width": 745,
+      "compare_height": 529,
+      "intrinsic_width": 1214,
+      "intrinsic_height": 620,
+      "filter_baked": true
+    },
+    "params": {
+      "blurPx": 5.710000038146973,
+      "contrast": 1.45,
+      "brightness": 0.2
+    },
+    "radii": [
+      2.569999933242798,
+      5.710000038146973,
+      0
+    ],
+    "cells": [
+      [
+        {
+          "score": 99.4,
+          "mse": 4.28,
+          "psnr": 41.82,
+          "ssim_approx": 0.972,
+          "sharpness_ratio": 1.132
+        },
+        {
+          "score": 95.6,
+          "mse": 12.96,
+          "psnr": 37,
+          "ssim_approx": 0.9217,
+          "sharpness_ratio": 2.171
+        },
+        {
+          "score": 74.1,
+          "mse": 19.95,
+          "psnr": 35.13,
+          "ssim_approx": 0.9039,
+          "sharpness_ratio": 0.028
+        }
+      ],
+      [
+        {
+          "score": 88.5,
+          "mse": 9.36,
+          "psnr": 38.42,
+          "ssim_approx": 0.9418,
+          "sharpness_ratio": 0.561
+        },
+        {
+          "score": 99.4,
+          "mse": 4.01,
+          "psnr": 42.09,
+          "ssim_approx": 0.9719,
+          "sharpness_ratio": 1.076
+        },
+        {
+          "score": 69.8,
+          "mse": 35.16,
+          "psnr": 32.67,
+          "ssim_approx": 0.8198,
+          "sharpness_ratio": 0.014
+        }
+      ]
+    ]
+  },
+  {
+    "session": 3,
+    "coarse": 175,
+    "browser": "150.0.7871.46",
+    "official": {
+      "score": 99.4,
+      "mse": 4.04,
+      "psnr": 42.07,
+      "ssim_approx": 0.9717,
+      "sharpness_ratio": 1.078,
+      "capture_mode": "display_region",
+      "compare_width": 745,
+      "compare_height": 529,
+      "intrinsic_width": 1214,
+      "intrinsic_height": 620,
+      "filter_baked": true
+    },
+    "params": {
+      "blurPx": 5.710000038146973,
+      "contrast": 1.45,
+      "brightness": 0.2
+    },
+    "radii": [
+      2.569999933242798,
+      5.710000038146973,
+      0
+    ],
+    "cells": [
+      [
+        {
+          "score": 99.4,
+          "mse": 4.29,
+          "psnr": 41.81,
+          "ssim_approx": 0.972,
+          "sharpness_ratio": 1.128
+        },
+        {
+          "score": 95.6,
+          "mse": 12.94,
+          "psnr": 37.01,
+          "ssim_approx": 0.9218,
+          "sharpness_ratio": 2.164
+        },
+        {
+          "score": 74.1,
+          "mse": 20.02,
+          "psnr": 35.12,
+          "ssim_approx": 0.9037,
+          "sharpness_ratio": 0.028
+        }
+      ],
+      [
+        {
+          "score": 88.5,
+          "mse": 9.37,
+          "psnr": 38.41,
+          "ssim_approx": 0.9418,
+          "sharpness_ratio": 0.562
+        },
+        {
+          "score": 99.4,
+          "mse": 4.04,
+          "psnr": 42.07,
+          "ssim_approx": 0.9717,
+          "sharpness_ratio": 1.078
+        },
+        {
+          "score": 69.8,
+          "mse": 35.19,
+          "psnr": 32.67,
+          "ssim_approx": 0.8197,
+          "sharpness_ratio": 0.014
+        }
+      ]
+    ]
+  },
+  {
+    "session": 4,
+    "coarse": 27,
+    "browser": "150.0.7871.46",
+    "official": {
+      "score": 99.4,
+      "mse": 4.32,
+      "psnr": 41.78,
+      "ssim_approx": 0.9718,
+      "sharpness_ratio": 1.131,
+      "capture_mode": "display_region",
+      "compare_width": 745,
+      "compare_height": 529,
+      "intrinsic_width": 1214,
+      "intrinsic_height": 620,
+      "filter_baked": true
+    },
+    "params": {
+      "blurPx": 2.569999933242798,
+      "contrast": 1.45,
+      "brightness": 0.2
+    },
+    "radii": [
+      2.569999933242798,
+      5.710000038146973,
+      0
+    ],
+    "cells": [
+      [
+        {
+          "score": 99.4,
+          "mse": 4.32,
+          "psnr": 41.78,
+          "ssim_approx": 0.9718,
+          "sharpness_ratio": 1.131
+        },
+        {
+          "score": 95.6,
+          "mse": 13.02,
+          "psnr": 36.99,
+          "ssim_approx": 0.9215,
+          "sharpness_ratio": 2.169
+        },
+        {
+          "score": 74.1,
+          "mse": 20,
+          "psnr": 35.12,
+          "ssim_approx": 0.9038,
+          "sharpness_ratio": 0.028
+        }
+      ],
+      [
+        {
+          "score": 88.5,
+          "mse": 9.38,
+          "psnr": 38.41,
+          "ssim_approx": 0.9417,
+          "sharpness_ratio": 0.561
+        },
+        {
+          "score": 99.4,
+          "mse": 4.05,
+          "psnr": 42.05,
+          "ssim_approx": 0.9716,
+          "sharpness_ratio": 1.077
+        },
+        {
+          "score": 69.8,
+          "mse": 35.18,
+          "psnr": 32.67,
+          "ssim_approx": 0.8198,
+          "sharpness_ratio": 0.014
+        }
+      ]
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "schema": "skydivetolab.browser-comparison-plan.v1",
+  "cohort": "browser-chemistry-cli-20261219-v1",
+  "frozen_at": "2026-12-18T21:50:41.959373Z",
+  "tasks": [
+    "quantify",
+    "dilution",
+    "recovery"
+  ],
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-5.6-terra"
+  ],
+  "seeds": [
+    301,
+    302,
+    303
+  ],
+  "budget_s": 360,
+  "max_requests": 80,
+  "reasoning_effort": "low",
+  "viewport": [
+    1280,
+    900
+  ],
+  "backend": "codex-session",
+  "agent_method": "codex-session-screen-json-v2",
+  "task_revision": "browser-experiments-v1",
+  "engine_version": "0.1.0",
+  "guidance": "goal-only",
+  "planned_cells": 18,
+  "whole_trial_retries": 0,
+  "implementation_sha256": {
+    "scripts/run_browser_trial.py": "2e6c6450ce699371538cb9a4bda84674dd1b71e6989e211834473c0f3b359775",
+    "scripts/browser_eval_server.mjs": "c5c60b5edd1a9178078ea570e2d819e125308c72433607c18e6a77d5d0e7fda5",
+    "scripts/run_api_trial.py": "b7b40901affdfb0b5760d2f87a2f7f6d409ff4a70cd52ce59afcf5fd5e2f3cb7",
+    "scripts/eval_codex_session.py": "c2d3309350ea04b314ad8b751c67e5443ff313a220cd8098fc08515a1264a47e",
+    "dist/modules/app.mjs": "1ff8f8970c7a7bea83614ad54d82cc4d0fdfd7ed89a4ff903f04ec5eabe1beb2",
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/bench.mjs": "18e2e6ca85bc6dc374e9526c71436f13419fd36b16d992e186c1c80ef8a9ac06",
+    "dist/sandbox.html": "d056b50c30684ee5c501a7837c5752f4bf6fd013389412e802ca8aa2b555a8ce"
+  },
+  "order": "seeds ascending; task order quantify/dilution/recovery; model order alternates by (seed-index+task-index) parity",
+  "limits": [
+    "Not randomized or held-out",
+    "Requested CLI identity not independently verified",
+    "Different client timing from instrument cohort; do not pool",
+    "Infrastructure outcomes unknown, never scored as task failures"
+  ]
+}

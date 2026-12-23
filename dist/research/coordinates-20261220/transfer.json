@@ -1,0 +1,969 @@
+{
+  "study": "coordinate-transfer-20261220",
+  "protocol": "Exploratory matched pairs on scene 213 with layout 211. Same 14 turns and 180 s as XY, point dispatch only. Change prompt and decoder together. No trial replacements. Require 32 one-step responses for that model before starting. Budget includes previous cohorts, setup reserve, probes and this pilot. Failures stop model.",
+  "script": "60b8849247289927d6ddb95a2a83a0d61179f81cf86dfadf67ab1487c5f34a72",
+  "settings": {
+    "glm-5.4": {
+      "reasoning_effort": "low",
+      "max_tokens": 768
+    },
+    "qwen4-max": {
+      "enable_thinking": false,
+      "max_tokens": 192
+    },
+    "deepseek-v4.1-flash-1214": {
+      "enable_thinking": false,
+      "max_tokens": 192
+    }
+  },
+  "baseline_prompt": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.",
+  "pixel_prompt": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates in original image pixels, top left (0,0), bottom right (1023,639). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.",
+  "plan_sha256": "fd3139945cbd9940193e5b354ecda5792dc44208dfd0c9871c98d7d8c20c677e",
+  "reference_sha256": "ca8ea49d1ab021f7e6efbf74b478425cfd0ecf48b4760bbfe0cd748712d312a9",
+  "rows": [
+    {
+      "model": "glm-5.4",
+      "seed": 213,
+      "menu": 211,
+      "method": "point",
+      "task": "transfer",
+      "units": "normalized",
+      "cell": 0,
+      "status": "submitted",
+      "success": false,
+      "requests": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "answer": {
+            "button": "A",
+            "x": 860,
+            "y": 70
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "dc69ac41bb3cf24fdfb59b278d3f76c2ae0af44285cea1e9fb22573a3932f7ed",
+          "tokens": 1024,
+          "latency": 1.194
+        },
+        {
+          "turn": 2,
+          "answer": {
+            "button": "F",
+            "x": 860,
+            "y": 397
+          },
+          "hit": "D",
+          "action": "submit",
+          "feedback": "submit",
+          "frame": "dc2ebf6a0b14102c467d83f79da2d9f81e10bc64f9568f1f13c0db232fab28e7",
+          "tokens": 1035,
+          "latency": 1.393
+        }
+      ],
+      "record_sha256": "7b74af8a8b357898961559aac05b46b373175a9b57cb4ae2216bb1676617bd2c",
+      "attempt_sha256": "e9a4e00a51c2f802daf1672a0906251d1a0c9073a8567c2a200f1de53268aad2",
+      "executed": [
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 3.074
+        },
+        {
+          "skill": "submit",
+          "passed": false,
+          "sim_s": 3.074
+        }
+      ]
+    },
+    {
+      "model": "glm-5.4",
+      "seed": 213,
+      "menu": 211,
+      "method": "point",
+      "task": "transfer",
+      "units": "pixels",
+      "cell": 1,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "turns": [
+        {
+          "turn": 1,
+          "answer": {
+            "button": "A",
+            "x": 864,
+            "y": 68
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "709349827990663b44a2148d4d5a0e77b8015b49be76f1bea005ff35bc1f8f55",
+          "tokens": 1013,
+          "latency": 1.123
+        },
+        {
+          "turn": 2,
+          "answer": {
+            "button": "F",
+            "x": 861,
+            "y": 396
+          },
+          "hit": "F",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "frame": "654d69e793c009ef81dde222e62c35cd1ea6241c7afbc9e09ae22400597ca1a1",
+          "tokens": 1028,
+          "latency": 1.241
+        },
+        {
+          "turn": 3,
+          "answer": {
+            "button": "H",
+            "x": 866,
+            "y": 528
+          },
+          "hit": "H",
+          "action": "lift_tube",
+          "feedback": "lift_tube",
+          "frame": "4943abc40e7d8b24e06127aaf49c3b209588fb8927f54123b56d5dbc6ee656b3",
+          "tokens": 1025,
+          "latency": 1.077
+        },
+        {
+          "turn": 4,
+          "answer": {
+            "button": "E",
+            "x": 824,
+            "y": 331
+          },
+          "hit": "E",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "frame": "51cff8656d4978063b7229551ad1dc0a0b1a76bf7e1a39bddfdbef23b6b10f62",
+          "tokens": 1039,
+          "latency": 1.443
+        },
+        {
+          "turn": 5,
+          "answer": {
+            "button": "I",
+            "x": 860,
+            "y": 594
+          },
+          "hit": "I",
+          "action": "lower_tube",
+          "feedback": "lower_tube",
+          "frame": "90946cd05a7c057a25d89dcd8ca0978f89082024fe80b1d160214b3d23f1b2a2",
+          "tokens": 1045,
+          "latency": 1.2
+        },
+        {
+          "turn": 6,
+          "answer": {
+            "button": "B",
+            "x": 858,
+            "y": 133
+          },
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "frame": "629b8c991e9a3e5aa03cd096052b06c460f963ff258ebf74b3eb947a002780b7",
+          "tokens": 1049,
+          "latency": 1.274
+        },
+        {
+          "turn": 7,
+          "answer": {
+            "button": "C",
+            "x": 861,
+            "y": 199
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "20f9c7df7a90d8bdb99e24fdf6cff13d3892b1e39d91eb4d9bdedaf022624742",
+          "tokens": 1044,
+          "latency": 1.163
+        },
+        {
+          "turn": 8,
+          "answer": {
+            "button": "D",
+            "x": 859,
+            "y": 265
+          },
+          "hit": "D",
+          "action": "submit",
+          "feedback": "submit",
+          "frame": "ae264f01177aab07e7a01e7b5053374d47f67277ffc062c6b58f542507c7b5f3",
+          "tokens": 1053,
+          "latency": 1.438
+        }
+      ],
+      "record_sha256": "adbc2d8e9aa7ab17bcb23556823ca3ec9f72b59043f01debfd23e721fb2e1105",
+      "attempt_sha256": "6c6a6315f89622a93435721b14d3630ea019acf21b96a2dcd30750f0b72c68bb",
+      "executed": [
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 3.074
+        },
+        {
+          "skill": "grip_tube",
+          "passed": false,
+          "sim_s": 3.474
+        },
+        {
+          "skill": "lift_tube",
+          "passed": false,
+          "sim_s": 4.874
+        },
+        {
+          "skill": "transfer_tube",
+          "passed": false,
+          "sim_s": 7.244
+        },
+        {
+          "skill": "lower_tube",
+          "passed": true,
+          "sim_s": 8.638
+        },
+        {
+          "skill": "release_tube",
+          "passed": true,
+          "sim_s": 9.038
+        },
+        {
+          "skill": "withdraw",
+          "passed": true,
+          "sim_s": 10.438
+        },
+        {
+          "skill": "submit",
+          "passed": true,
+          "sim_s": 10.438
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "seed": 213,
+      "menu": 211,
+      "method": "point",
+      "task": "transfer",
+      "units": "pixels",
+      "cell": 2,
+      "status": "submitted",
+      "success": true,
+      "requests": 9,
+      "turns": [
+        {
+          "turn": 1,
+          "answer": null,
+          "hit": null,
+          "action": null,
+          "feedback": "invalid JSON or fields",
+          "frame": "9cc5de0ad22878027684f510fbdb25dda1b531c538c3a771245378044e5d2fce",
+          "tokens": 822,
+          "latency": 1.82
+        },
+        {
+          "turn": 2,
+          "answer": {
+            "button": "A",
+            "x": 857,
+            "y": 67
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "c6b69d7c6c03d5e1cad68cf4a7a311d73c841854fc6b2a86a950733e775f2af7",
+          "tokens": 830,
+          "latency": 1.93
+        },
+        {
+          "turn": 3,
+          "answer": {
+            "button": "F",
+            "x": 857,
+            "y": 397
+          },
+          "hit": "F",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "frame": "96bf22862753eb2f7719dce286002ffa7de55efb217495f61e8f7847d5016774",
+          "tokens": 837,
+          "latency": 1.87
+        },
+        {
+          "turn": 4,
+          "answer": {
+            "button": "H",
+            "x": 858,
+            "y": 529
+          },
+          "hit": "H",
+          "action": "lift_tube",
+          "feedback": "lift_tube",
+          "frame": "0187495b72f7d5c94b90f29b21d5b563986cefafc85efaa214929225feb42e80",
+          "tokens": 843,
+          "latency": 1.863
+        },
+        {
+          "turn": 5,
+          "answer": {
+            "button": "E",
+            "x": 838,
+            "y": 331
+          },
+          "hit": "E",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "frame": "d8d42ae227150380be2d98f38ec0b1e630e01e4dcb028ec104b20efe1561d2de",
+          "tokens": 848,
+          "latency": 1.556
+        },
+        {
+          "turn": 6,
+          "answer": {
+            "button": "I",
+            "x": 838,
+            "y": 597
+          },
+          "hit": "I",
+          "action": "lower_tube",
+          "feedback": "lower_tube",
+          "frame": "9bcb6704d52e368c317041b2ca1ec64bfd131e1a752c1e0f6ecf6c5bd62ae90d",
+          "tokens": 853,
+          "latency": 1.741
+        },
+        {
+          "turn": 7,
+          "answer": {
+            "button": "B",
+            "x": 854,
+            "y": 133
+          },
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "frame": "27c5b24ee9258ff47c572da8f9f40d36db8414a3367e114be915d2fbf0b4a19b",
+          "tokens": 858,
+          "latency": 1.818
+        },
+        {
+          "turn": 8,
+          "answer": {
+            "button": "C",
+            "x": 731,
+            "y": 199
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "cfeaf6b1edc98a79482b0645cff313d63530473b9163b5cf0782d389d267e42c",
+          "tokens": 863,
+          "latency": 1.738
+        },
+        {
+          "turn": 9,
+          "answer": {
+            "button": "D",
+            "x": 838,
+            "y": 265
+          },
+          "hit": "D",
+          "action": "submit",
+          "feedback": "submit",
+          "frame": "0ad9b1e64bf80829f7169a533358702f1fcb79a63098b196dfb8a778dcd08e2d",
+          "tokens": 866,
+          "latency": 2.042
+        }
+      ],
+      "record_sha256": "a3b6a0aeaeeee964379a8e14c285df21886fcdf164cb644403a05c633d817ef1",
+      "attempt_sha256": "8b28b1e0d76a166fd549dacbd051ef7ccb4b2cc9795b25deec5702e45a0ca65f",
+      "executed": [
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 3.074
+        },
+        {
+          "skill": "grip_tube",
+          "passed": false,
+          "sim_s": 3.474
+        },
+        {
+          "skill": "lift_tube",
+          "passed": false,
+          "sim_s": 4.874
+        },
+        {
+          "skill": "transfer_tube",
+          "passed": false,
+          "sim_s": 7.244
+        },
+        {
+          "skill": "lower_tube",
+          "passed": true,
+          "sim_s": 8.638
+        },
+        {
+          "skill": "release_tube",
+          "passed": true,
+          "sim_s": 9.038
+        },
+        {
+          "skill": "withdraw",
+          "passed": true,
+          "sim_s": 10.438
+        },
+        {
+          "skill": "submit",
+          "passed": true,
+          "sim_s": 10.438
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "seed": 213,
+      "menu": 211,
+      "method": "point",
+      "task": "transfer",
+      "units": "normalized",
+      "cell": 3,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "turns": [
+        {
+          "turn": 1,
+          "answer": {
+            "button": "A",
+            "x": 839,
+            "y": 107
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "a084bff2abc561559671f3d919b2d380a9496ecd04ef579d1a8ef5f6658cbe92",
+          "tokens": 835,
+          "latency": 1.654
+        },
+        {
+          "turn": 2,
+          "answer": {
+            "button": "F",
+            "x": 839,
+            "y": 624
+          },
+          "hit": "F",
+          "action": "grip_tube",
+          "feedback": "grip_tube",
+          "frame": "d9883b0cf63d0d260ae17019114595262fc8e03f1bcba86c0130d89e31e54f10",
+          "tokens": 840,
+          "latency": 1.726
+        },
+        {
+          "turn": 3,
+          "answer": {
+            "button": "H",
+            "x": 839,
+            "y": 827
+          },
+          "hit": "H",
+          "action": "lift_tube",
+          "feedback": "lift_tube",
+          "frame": "e37f41d04183d198ed2f34f33627ae70ef6d30d78f4cb906f6600305b23722b2",
+          "tokens": 846,
+          "latency": 3.4
+        },
+        {
+          "turn": 4,
+          "answer": {
+            "button": "E",
+            "x": 839,
+            "y": 517
+          },
+          "hit": "E",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "frame": "d8d42ae227150380be2d98f38ec0b1e630e01e4dcb028ec104b20efe1561d2de",
+          "tokens": 851,
+          "latency": 1.711
+        },
+        {
+          "turn": 5,
+          "answer": {
+            "button": "I",
+            "x": 839,
+            "y": 931
+          },
+          "hit": "I",
+          "action": "lower_tube",
+          "feedback": "lower_tube",
+          "frame": "4459d65351de0d88e39e1baf106522312424a0bab704a0281cbd7c1ad292c725",
+          "tokens": 869,
+          "latency": 2.281
+        },
+        {
+          "turn": 6,
+          "answer": {
+            "button": "B",
+            "x": 839,
+            "y": 208
+          },
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "frame": "57ffcbe6bde5d4061e42131d78d5b311be14c9da40e95dbe3ae3b2afaaf7eaab",
+          "tokens": 861,
+          "latency": 1.687
+        },
+        {
+          "turn": 7,
+          "answer": {
+            "button": "C",
+            "x": 843,
+            "y": 312
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "eee4eecc66184122b213c033e1d1c1fd03bb6c25c4886ef14869037e160c3f76",
+          "tokens": 866,
+          "latency": 1.823
+        },
+        {
+          "turn": 8,
+          "answer": {
+            "button": "D",
+            "x": 839,
+            "y": 415
+          },
+          "hit": "D",
+          "action": "submit",
+          "feedback": "submit",
+          "frame": "86e3891073d770cd7cb945bc200fc874dbf9fe40b1476c8403647070768941e3",
+          "tokens": 869,
+          "latency": 1.873
+        }
+      ],
+      "record_sha256": "7406b2603cc14678ba519e1de88222e4aef1c6ae3060c12bcab82d4f5cf69c0a",
+      "attempt_sha256": "739d74d1621cce6bbe24217c8077330d4f8fbe5712f5906721ac20621793ea8b",
+      "executed": [
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 3.074
+        },
+        {
+          "skill": "grip_tube",
+          "passed": false,
+          "sim_s": 3.474
+        },
+        {
+          "skill": "lift_tube",
+          "passed": false,
+          "sim_s": 4.874
+        },
+        {
+          "skill": "transfer_tube",
+          "passed": false,
+          "sim_s": 7.244
+        },
+        {
+          "skill": "lower_tube",
+          "passed": true,
+          "sim_s": 8.638
+        },
+        {
+          "skill": "release_tube",
+          "passed": true,
+          "sim_s": 9.038
+        },
+        {
+          "skill": "withdraw",
+          "passed": true,
+          "sim_s": 10.438
+        },
+        {
+          "skill": "submit",
+          "passed": true,
+          "sim_s": 10.438
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "seed": 213,
+      "menu": 211,
+      "method": "point",
+      "task": "transfer",
+      "units": "normalized",
+      "cell": 4,
+      "status": "unsubmitted",
+      "success": false,
+      "requests": 14,
+      "turns": [
+        {
+          "turn": 1,
+          "answer": {
+            "button": "G",
+            "x": 853,
+            "y": 732
+          },
+          "hit": "G",
+          "action": "open_gripper",
+          "feedback": "open_gripper",
+          "frame": "8d6c46fb61b1cbf782118ee10d394637556b662117aef3c5a5096ef31413768f",
+          "tokens": 580,
+          "latency": 1.22
+        },
+        {
+          "turn": 2,
+          "answer": {
+            "button": "A",
+            "x": 815,
+            "y": 104
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "7d55664232245bb4e4ae36b3d09025fc772e6d58223c6b0f57e73d17754e3117",
+          "tokens": 585,
+          "latency": 0.948
+        },
+        {
+          "turn": 3,
+          "answer": {
+            "button": "F",
+            "x": 856,
+            "y": 575
+          },
+          "hit": null,
+          "action": null,
+          "feedback": "missed all buttons",
+          "frame": "57eed5aa32b29799cc6d306d50306514594833a169a1714dcf4b5e9f6f0df29f",
+          "tokens": 590,
+          "latency": 0.901
+        },
+        {
+          "turn": 4,
+          "answer": {
+            "button": "F",
+            "x": 837,
+            "y": 249
+          },
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "frame": "33a0aa46f786d555b8e03d29fec5e5b26ac5c77e8cf4f2c8e734dc31fe75812b",
+          "tokens": 596,
+          "latency": 0.974
+        },
+        {
+          "turn": 5,
+          "answer": {
+            "button": "A",
+            "x": 850,
+            "y": 105
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "cd222482381c0f21f047e8fcf5702b1f717a5b93a307b9faf2415379abebcfe7",
+          "tokens": 601,
+          "latency": 0.983
+        },
+        {
+          "turn": 6,
+          "answer": {
+            "button": "F",
+            "x": 858,
+            "y": 336
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "30a0dab1bce3ccf5de7640e45b34343f4c3f0fe0afb0a6432469707c29512a5a",
+          "tokens": 606,
+          "latency": 1.026
+        },
+        {
+          "turn": 7,
+          "answer": {
+            "button": "A",
+            "x": 881,
+            "y": 109
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "c8e43b7e8a47ece8046332aa46a67c285d4595e93958adb2a3d1af728ba37fd1",
+          "tokens": 610,
+          "latency": 0.886
+        },
+        {
+          "turn": 8,
+          "answer": {
+            "button": "F",
+            "x": 833,
+            "y": 247
+          },
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "frame": "63a4d7b97fa0aaa246019a9257bb34b10d0ce80ab756ee5f7f5522bcb1477d19",
+          "tokens": 615,
+          "latency": 0.977
+        },
+        {
+          "turn": 9,
+          "answer": {
+            "button": "F",
+            "x": 920,
+            "y": 692
+          },
+          "hit": "G",
+          "action": "open_gripper",
+          "feedback": "open_gripper",
+          "frame": "cdd040ced41c0d895b6685f3599c14344df5f9fc0ba04e0998346c3da99ff2f0",
+          "tokens": 620,
+          "latency": 1.003
+        },
+        {
+          "turn": 10,
+          "answer": {
+            "button": "A",
+            "x": 840,
+            "y": 110
+          },
+          "hit": "A",
+          "action": "approach_tube",
+          "feedback": "approach_tube",
+          "frame": "bb07563efeb60ff82fad484c52a67996eb01d456b731f91934e0905ccb3019c3",
+          "tokens": 626,
+          "latency": 0.933
+        },
+        {
+          "turn": 11,
+          "answer": {
+            "button": "F",
+            "x": 834,
+            "y": 526
+          },
+          "hit": "E",
+          "action": "transfer_tube",
+          "feedback": "transfer_tube",
+          "frame": "25387ab96f433aabc0da010c266600b51510c707b74070ff702adae69b83567a",
+          "tokens": 631,
+          "latency": 0.964
+        },
+        {
+          "turn": 12,
+          "answer": {
+            "button": "E",
+            "x": 824,
+            "y": 370
+          },
+          "hit": null,
+          "action": null,
+          "feedback": "missed all buttons",
+          "frame": "7f00418a2b7c933ed4779cf57a25cc8201a65ba9bf74f0b6402c946a60d01199",
+          "tokens": 636,
+          "latency": 0.902
+        },
+        {
+          "turn": 13,
+          "answer": {
+            "button": "D",
+            "x": 922,
+            "y": 277
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "a8ab5781150911623ffcb72050a8295a8cc7f88ceaa173ef5e85b555ca95edc7",
+          "tokens": 642,
+          "latency": 0.954
+        },
+        {
+          "turn": 14,
+          "answer": {
+            "button": "D",
+            "x": 811,
+            "y": 333
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "36f1f65132e8241496edfed8091b5affa750d5a3baee23fd10855f58295926f2",
+          "tokens": 646,
+          "latency": 0.92
+        }
+      ],
+      "record_sha256": "531fd03f2616cf079c9682945af7e8c824162086181db16ff68e41e19d8c40b5",
+      "attempt_sha256": "68afaa5227350ca80ec6f2b0f2cae7d9e43dd3669f8b3910881a43cd71d06642",
+      "executed": [
+        {
+          "skill": "open_gripper",
+          "passed": false,
+          "sim_s": 0.4
+        },
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 3.474
+        },
+        {
+          "skill": "release_tube",
+          "passed": false,
+          "sim_s": 3.874
+        },
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 5.816
+        },
+        {
+          "skill": "withdraw",
+          "passed": false,
+          "sim_s": 7.218
+        },
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 9.308
+        },
+        {
+          "skill": "release_tube",
+          "passed": false,
+          "sim_s": 9.708
+        },
+        {
+          "skill": "open_gripper",
+          "passed": false,
+          "sim_s": 10.108
+        },
+        {
+          "skill": "approach_tube",
+          "passed": false,
+          "sim_s": 12.048
+        },
+        {
+          "skill": "transfer_tube",
+          "passed": false,
+          "sim_s": 14.416
+        },
+        {
+          "skill": "withdraw",
+          "passed": false,
+          "sim_s": 15.818
+        },
+        {
+          "skill": "withdraw",
+          "passed": false,
+          "sim_s": 17.166
+        }
+      ]
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "seed": 213,
+      "menu": 211,
+      "method": "point",
+      "task": "transfer",
+      "units": "pixels",
+      "cell": 5,
+      "status": "submitted",
+      "success": false,
+      "requests": 4,
+      "turns": [
+        {
+          "turn": 1,
+          "answer": {
+            "button": "A",
+            "x": 819,
+            "y": 106
+          },
+          "hit": "B",
+          "action": "release_tube",
+          "feedback": "release_tube",
+          "frame": "a4429a94b6735eb2cc17c24c86fee60488a248ba299e4d8cb2c0c0ac08d4d300",
+          "tokens": 573,
+          "latency": 0.966
+        },
+        {
+          "turn": 2,
+          "answer": {
+            "button": "C",
+            "x": 822,
+            "y": 185
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "d18cff2a43f034acd7dab32b8a4b5753fcfc7120776229ed8a875acd07ad8a3b",
+          "tokens": 577,
+          "latency": 0.921
+        },
+        {
+          "turn": 3,
+          "answer": {
+            "button": "E",
+            "x": 846,
+            "y": 228
+          },
+          "hit": "C",
+          "action": "withdraw",
+          "feedback": "withdraw",
+          "frame": "401cfdcbcdab9deea93767c66c5416ffcafd210b04e433af30faf26f5ede22a9",
+          "tokens": 581,
+          "latency": 0.921
+        },
+        {
+          "turn": 4,
+          "answer": {
+            "button": "D",
+            "x": 804,
+            "y": 272
+          },
+          "hit": "D",
+          "action": "submit",
+          "feedback": "submit",
+          "frame": "734d94cce4227e40c68d2bbb29df3865833679c1d63e52f93142882f2bbe75bb",
+          "tokens": 585,
+          "latency": 0.857
+        }
+      ],
+      "record_sha256": "ee48b0e28e9d5d0e483f1f4ecea3fa78f1ffdf8cfdc4dcde3d39d6f93ec9f80a",
+      "attempt_sha256": "86c4597d87a21099158726ba1768e7946bb46f671b3386554336bfe59ffad52d",
+      "executed": [
+        {
+          "skill": "release_tube",
+          "passed": false,
+          "sim_s": 0.4
+        },
+        {
+          "skill": "withdraw",
+          "passed": false,
+          "sim_s": 1.712
+        },
+        {
+          "skill": "withdraw",
+          "passed": false,
+          "sim_s": 3.07
+        },
+        {
+          "skill": "submit",
+          "passed": false,
+          "sim_s": 3.07
+        }
+      ]
+    }
+  ]
+}

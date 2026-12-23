@@ -1,0 +1,11 @@
+{
+  "schema": "skydivetolab.plan-supersession.v1",
+  "at": "2026-12-19T01:32:38.383506+00:00",
+  "superseded_study": "calibration-memory-cli-20261219-v1",
+  "replacement_study": "calibration-memory-cli-20261219-v2",
+  "actual_model_calls_in_superseded_study": 0,
+  "actual_agent_attempts_in_superseded_study": 0,
+  "reason": "Pre-execution order audit found first condition was constant per requested model under coupled within-seed position parity. Corrected to fixed model identity parity; unused plans retained.",
+  "superseded_master_sha256": "8aeda7db14e948fca838cf2a90bb7a8fb8bcf0be566988da98a29a098683e037",
+  "replacement_master_sha256": "4865fb9473f8e1ea7f55d7c10d448b45398a4d0525294c4192d3af22709b84aa"
+}

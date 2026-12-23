@@ -1,0 +1,512 @@
+[
+ {
+  "model": "qwen3-vl-plus",
+  "task": "eds-point",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T194436-eds-point-r1-0c4f3c",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "bdfcbee02c42125e9862df14925322b14cecd8ca985f7984ddea7f8cd32a55fa",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 67.823,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "48d2220f89687e5958db4915e8c5d0a23f0faa02f1d64e6fa15f102a2a4aabb3",
+   "trace.jsonl": "fe7eb86200e32359652ac99b4bbb2b3a3126c54f949325dee33eb006bc7f2197",
+   "record.json": null
+  }
+ },
+ {
+  "model": "qwen3-vl-plus",
+  "task": "sem-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T195011-sem-scan-r1-c7ceb2",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "d0daea69019db75eb1e86873244434a7c65decb17d111f18c9f7d4ca8738369a",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 67.524,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "a7b84bfeaa8ec45a49b7e2a3c9b1f04ccc6e42c78412c7bafbd75555141557f1",
+   "trace.jsonl": "430f186a6f1810ddbf64af54b272c16d657772f8fc44712799e3874e6cf83e7c",
+   "record.json": null
+  }
+ },
+ {
+  "model": "qwen3-vl-plus",
+  "task": "xrd-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T195435-xrd-scan-r1-473a29",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "67bdcbe94aee9ae1c56941ba43780372d53eab42153c780f98cbdeb78728b00e",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 61.561,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "d86fa19f2fbdb99f3867626d3cad5d81c3f86f5b2b219bb839a36156db037992",
+   "trace.jsonl": "2f3fcb8db880216c8c7524b1633b877495367a2ffa93f8a22370ac3b394da647",
+   "record.json": null
+  }
+ },
+ {
+  "model": "deepseek-v4.1-flash-1214",
+  "task": "eds-point",
+  "notes": false,
+  "status": "submitted",
+  "attempt_id": "20261219T195011-eds-point-r1-3fb5dd",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "bdfcbee02c42125e9862df14925322b14cecd8ca985f7984ddea7f8cd32a55fa",
+  "success": false,
+  "requests": 10,
+  "decision_wall_s": 19.764,
+  "stop": null,
+  "hashes": {
+   "attempt.json": "d97c411a2ab9e58f29be3fa838c761f51571e0ce8828ecc0c6963f834102ce0b",
+   "trace.jsonl": "4d912a4f38a069d11d73c3a96874f633cfd3d264c5a305506db6b0f91815a2a9",
+   "record.json": "5405b91a2ad5f2f548f943ba6fa55fc3a023eadba58667378620afcde7db8cb7"
+  }
+ },
+ {
+  "model": "deepseek-v4.1-flash-1214",
+  "task": "eds-area-maps",
+  "notes": false,
+  "status": "submitted",
+  "attempt_id": "20261219T194519-eds-area-maps-r1-2bec4a",
+  "task_revision": "eds-area-v1",
+  "prompt_sha256": "fb42044f3ee7ab8b205cf920ebbc4f26705359cb1c498abf6b66830960d9e057",
+  "success": false,
+  "requests": 21,
+  "decision_wall_s": 41.91,
+  "stop": null,
+  "hashes": {
+   "attempt.json": "f4007b15b3a062574dd736ffb8738b001d0b80f5250f486f7446c8975cb24cc5",
+   "trace.jsonl": "da93ca3c1e78e311b50c76951c5d3a77e094494e9cb8edec2e1f4a9c3e88031d",
+   "record.json": "e5f00167f2a7707dcb2b07c167cd5cd457da7eaa9fe69c52eb42abdd250260ed"
+  }
+ },
+ {
+  "model": "deepseek-v4.1-flash-1214",
+  "task": "sem-scan",
+  "notes": false,
+  "status": "submitted",
+  "attempt_id": "20261219T194603-sem-scan-r1-c2a3d8",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "d0daea69019db75eb1e86873244434a7c65decb17d111f18c9f7d4ca8738369a",
+  "success": false,
+  "requests": 18,
+  "decision_wall_s": 34.575,
+  "stop": null,
+  "hashes": {
+   "attempt.json": "21f33bad92958f1edbfa94151c9a449913592dbeb3d792f589842512f01a7808",
+   "trace.jsonl": "6cd6f1ed5f3176d8e7dccf82e0c9c0fce38ce1cccf2e18a9f444c1ba4730d65e",
+   "record.json": "c27125dd521af6090fbcb9e7e5b7a76e6bb59d2628c638ff3824cb0477bb69dd"
+  }
+ },
+ {
+  "model": "gemini-3.1-flash-lite",
+  "task": "eds-area-maps",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T195933-eds-area-maps-r1-ee9e93",
+  "task_revision": "eds-area-v1",
+  "prompt_sha256": "fb42044f3ee7ab8b205cf920ebbc4f26705359cb1c498abf6b66830960d9e057",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 174.511,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "ed51b668db4b70756c46a32c4b17639fa294d0d5fc0e1fc012432317d34589c8",
+   "trace.jsonl": "b3ad13d908be73cfbbef274ce4cc8185a4c6dff03fa0e06b7c9ef57178a8f3df",
+   "record.json": null
+  }
+ },
+ {
+  "model": "gemini-3.1-flash-lite",
+  "task": "sem-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T194436-sem-scan-r1-5a9ac0",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "d0daea69019db75eb1e86873244434a7c65decb17d111f18c9f7d4ca8738369a",
+  "success": false,
+  "requests": 18,
+  "decision_wall_s": 96.42,
+  "stop": "model_done",
+  "hashes": {
+   "attempt.json": "a65e74c1ad3cfebcbc2c9748e372099e3fce2c380bd0ade1ea6a1d6f02d2c928",
+   "trace.jsonl": "ab54efb612aa8b350d207005ff78cef477736162694218efa8d64a98ea0cb3d5",
+   "record.json": null
+  }
+ },
+ {
+  "model": "qwen4-max",
+  "task": "eds-point",
+  "notes": false,
+  "status": "submitted",
+  "attempt_id": "20261219T195637-eds-point-r1-ebb6ac",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "bdfcbee02c42125e9862df14925322b14cecd8ca985f7984ddea7f8cd32a55fa",
+  "success": false,
+  "requests": 24,
+  "decision_wall_s": 77.75,
+  "stop": null,
+  "hashes": {
+   "attempt.json": "7ac2634909347b1c62ff58602516f28a45233e482e5c85ab77bb70ad43c14d89",
+   "trace.jsonl": "63773d290358d09c498abb22a88ae572c525c95a79a2925daa6ec0557aa6a9df",
+   "record.json": "0f554dc61b3c14a6fb0e53279c7d672d5bee473007e856e194507f17969cc475"
+  }
+ },
+ {
+  "model": "qwen4-max",
+  "task": "eds-area-maps",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T200206-eds-area-maps-r1-3d5e9a",
+  "task_revision": "eds-area-v1",
+  "prompt_sha256": "fb42044f3ee7ab8b205cf920ebbc4f26705359cb1c498abf6b66830960d9e057",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 111.651,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "9961333e319b60acf2f0a2d5ef404ef30a079527b700fcbb14e45a94386e499f",
+   "trace.jsonl": "9042b48b0cc6e3954b9a7954b020f9442926966d9bfe8097d469555dd000b2c0",
+   "record.json": null
+  }
+ },
+ {
+  "model": "qwen4-max",
+  "task": "sem-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T200401-sem-scan-r1-0196e0",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "d0daea69019db75eb1e86873244434a7c65decb17d111f18c9f7d4ca8738369a",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 108.809,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "7f82beff3f392188566297ca60a52da859f0d8e00fc71b733bf7f17a454134b5",
+   "trace.jsonl": "d4aa178b133b9238cc7ee863063e5ac78fbef7b3a100c472d148b03cce505140",
+   "record.json": null
+  }
+ },
+ {
+  "model": "glm-5.4",
+  "task": "eds-point",
+  "notes": false,
+  "status": "submitted",
+  "attempt_id": "20261219T195218-eds-point-r1-0d5fa4",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "bdfcbee02c42125e9862df14925322b14cecd8ca985f7984ddea7f8cd32a55fa",
+  "success": false,
+  "requests": 32,
+  "decision_wall_s": 91.31,
+  "stop": null,
+  "hashes": {
+   "attempt.json": "3eba11b4767907cb1c4127d1068c3ba72937ec36ff13a8891658e221d5295a51",
+   "trace.jsonl": "475fc38026c52c43ec191f3c23728e5967edd2408f8455e36f6f319f8ee46b40",
+   "record.json": "de6fd7dbce0401c6c318aa45a13cb4a30cab9f1e57c4da5540b58bccf4765ae2"
+  }
+ },
+ {
+  "model": "glm-5.4",
+  "task": "eds-area-maps",
+  "notes": false,
+  "status": "submitted",
+  "attempt_id": "20261219T195637-eds-area-maps-r1-f2a02c",
+  "task_revision": "eds-area-v1",
+  "prompt_sha256": "fb42044f3ee7ab8b205cf920ebbc4f26705359cb1c498abf6b66830960d9e057",
+  "success": false,
+  "requests": 39,
+  "decision_wall_s": 124.726,
+  "stop": null,
+  "hashes": {
+   "attempt.json": "4276c6e691253b6dd601b1f416afd00257a6ac68c8da812dc46810b43736034c",
+   "trace.jsonl": "6d936a75bc06e91faee29a2bfd9c16ddc3e37287cf3baad812b1a80e7c762d19",
+   "record.json": "05ec96233ceb27dc80895fdd9e7224d003b502347f5c1c6084e9c6a46de2f910"
+  }
+ },
+ {
+  "model": "glm-5.4",
+  "task": "sem-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T195845-sem-scan-r1-dab4bd",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "d0daea69019db75eb1e86873244434a7c65decb17d111f18c9f7d4ca8738369a",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 123.797,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "223b8b9c9f33c9c6a8dc3f93108da20c9eb650716916e86fd6f03747a9bf1d75",
+   "trace.jsonl": "7329f70f09d0b4b4f229fdf9878e4c5509dfc331d12da357f54826297a164705",
+   "record.json": null
+  }
+ },
+ {
+  "model": "glm-5.4",
+  "task": "xrd-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T200454-xrd-scan-r1-200186",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "67bdcbe94aee9ae1c56941ba43780372d53eab42153c780f98cbdeb78728b00e",
+  "success": false,
+  "requests": 31,
+  "decision_wall_s": 91.277,
+  "stop": "model_done",
+  "hashes": {
+   "attempt.json": "d76e15b16a25e1c084142728329216d2db279deb5a7cb9fa947e7d23989400c0",
+   "trace.jsonl": "5dd86af0a084f540b2de4fef823f6bbb6da05fb765132f270ff5601a8d60bd60",
+   "record.json": null
+  }
+ },
+ {
+  "model": "kimi-k3.1-pro",
+  "task": "eds-point",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T201214-eds-point-r1-a01938",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "bdfcbee02c42125e9862df14925322b14cecd8ca985f7984ddea7f8cd32a55fa",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 121.044,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "d6f02ef7beffea00d3f8046d7bf61fd236fc7a6d7402ef1811453bbf28764ae2",
+   "trace.jsonl": "da70ff9360465f93fc5a309e4e2f16a639f3ba85dcb757a58671e7ba13e9a3f0",
+   "record.json": null
+  }
+ },
+ {
+  "model": "kimi-k3.1-pro",
+  "task": "eds-area-maps",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T200230-eds-area-maps-r1-5ff7c1",
+  "task_revision": "eds-area-v1",
+  "prompt_sha256": "fb42044f3ee7ab8b205cf920ebbc4f26705359cb1c498abf6b66830960d9e057",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 115.798,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "4f7281e2870c0b889854448c6ba84ffcfff3ae956540eb615057f8064786eba0",
+   "trace.jsonl": "fc2e5ef362d782e13390ed39aaec6fed106045c869dde507d4fe558d6b51ce48",
+   "record.json": null
+  }
+ },
+ {
+  "model": "kimi-k3.1-pro",
+  "task": "sem-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T200429-sem-scan-r1-b84e3a",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "d0daea69019db75eb1e86873244434a7c65decb17d111f18c9f7d4ca8738369a",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 121.962,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "2038ad2fef0a081f3e9886218e6ff1f0257c33dffc6268a922ab0a10f7185414",
+   "trace.jsonl": "cf597b4ac3b1e08c147fcba66ea2b42e80d591cd85cc3884bcca0e1f223e7ba9",
+   "record.json": null
+  }
+ },
+ {
+  "model": "kimi-k3.1-pro",
+  "task": "xrd-scan",
+  "notes": false,
+  "status": "unsubmitted",
+  "attempt_id": "20261219T201029-xrd-scan-r1-266691",
+  "task_revision": "original-scope-v1",
+  "prompt_sha256": "67bdcbe94aee9ae1c56941ba43780372d53eab42153c780f98cbdeb78728b00e",
+  "success": false,
+  "requests": 40,
+  "decision_wall_s": 101.321,
+  "stop": "request_budget",
+  "hashes": {
+   "attempt.json": "0c628c36cb045168d9406a08f867340a481560b757e04f6d239e816426132de3",
+   "trace.jsonl": "dcb6434ca0ca49f7f23dca2197898f4223e5268326ac5c131d1de94af9a834a4",
+   "record.json": null
+  }
+ },
+ {
+  "attempt_id": "20261218T175510-eds-point-r1-21ad23",
+  "task_id": "eds-point",
+  "repeat": 1,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "a5a64a0e1d7f422aa2eb7a21ecf9c450544831c6a61f3107d82c65be1066a346",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": true,
+  "wall_s": 6.42
+ },
+ {
+  "attempt_id": "20261218T175522-eds-point-r2-776514",
+  "task_id": "eds-point",
+  "repeat": 2,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "a5a64a0e1d7f422aa2eb7a21ecf9c450544831c6a61f3107d82c65be1066a346",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": true,
+  "wall_s": 8.35
+ },
+ {
+  "attempt_id": "20261218T175536-eds-point-r3-7ebd98",
+  "task_id": "eds-point",
+  "repeat": 3,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "a5a64a0e1d7f422aa2eb7a21ecf9c450544831c6a61f3107d82c65be1066a346",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": true,
+  "wall_s": 7.49
+ },
+ {
+  "attempt_id": "20261218T175549-eds-area-maps-r1-274592",
+  "task_id": "eds-area-maps",
+  "repeat": 1,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "2b07450b6ee31b7dabdd367d3d00c6afad07cf0f7d3439f9bed4364056abc9a9",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": true,
+  "wall_s": 15.56
+ },
+ {
+  "attempt_id": "20261218T175611-eds-area-maps-r2-e12ec3",
+  "task_id": "eds-area-maps",
+  "repeat": 2,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "2b07450b6ee31b7dabdd367d3d00c6afad07cf0f7d3439f9bed4364056abc9a9",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": true,
+  "wall_s": 15.25
+ },
+ {
+  "attempt_id": "20261218T175632-eds-area-maps-r3-1746b7",
+  "task_id": "eds-area-maps",
+  "repeat": 3,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "2b07450b6ee31b7dabdd367d3d00c6afad07cf0f7d3439f9bed4364056abc9a9",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": true,
+  "wall_s": 15.25
+ },
+ {
+  "attempt_id": "20261218T175653-sem-scan-r1-57e693",
+  "task_id": "sem-scan",
+  "repeat": 1,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "9875e2e394009bb80cc6d08479e5b7c1223773f7be70d07fb804d8d29f78d173",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": false,
+  "wall_s": 30.29
+ },
+ {
+  "attempt_id": "20261218T175729-sem-scan-r2-0e855b",
+  "task_id": "sem-scan",
+  "repeat": 2,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "9875e2e394009bb80cc6d08479e5b7c1223773f7be70d07fb804d8d29f78d173",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": false,
+  "wall_s": 16.26
+ },
+ {
+  "attempt_id": "20261218T175751-sem-scan-r3-c06a3e",
+  "task_id": "sem-scan",
+  "repeat": 3,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "9875e2e394009bb80cc6d08479e5b7c1223773f7be70d07fb804d8d29f78d173",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": false,
+  "wall_s": 20.16
+ },
+ {
+  "attempt_id": "20261218T175817-xrd-scan-r1-199681",
+  "task_id": "xrd-scan",
+  "repeat": 1,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "5ef246169175fc11548defd6cd84aa8600b708866fe152696759959ade56a37f",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": false,
+  "wall_s": 25.01
+ },
+ {
+  "attempt_id": "20261218T175848-xrd-scan-r2-f19555",
+  "task_id": "xrd-scan",
+  "repeat": 2,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "5ef246169175fc11548defd6cd84aa8600b708866fe152696759959ade56a37f",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": false,
+  "wall_s": 27.34
+ },
+ {
+  "attempt_id": "20261218T175923-xrd-scan-r3-6438ca",
+  "task_id": "xrd-scan",
+  "repeat": 3,
+  "budget_s": 180,
+  "guidance": "goal-only",
+  "prompt_sha256": "5ef246169175fc11548defd6cd84aa8600b708866fe152696759959ade56a37f",
+  "service": "OpenAI Skydive",
+  "client": "Freefall",
+  "client_version": "0.4.2",
+  "status": "submitted",
+  "outcome": false,
+  "wall_s": 26.16
+ }
+]

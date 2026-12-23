@@ -1,0 +1,83 @@
+{
+  "schema": "skydivetolab.browser-comparison-plan.v1",
+  "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+  "frozen_at": "2026-12-19T05:10:28.922371+00:00",
+  "tasks": [
+    "serial-flex"
+  ],
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-5.6-terra"
+  ],
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "budget_s": 480,
+  "max_requests": 100,
+  "per_request_timeout_s": 40,
+  "max_output_tokens": null,
+  "reasoning_effort": "low",
+  "viewport": [
+    1280,
+    900
+  ],
+  "backend": "codex-session",
+  "agent_method": "codex-session-screen-plan-act-v1",
+  "task_revision": "browser-serial-flex-v1",
+  "engine_version": "0.4.0-serial-flex.1",
+  "guidance": "goal-only",
+  "planned_cells": 6,
+  "whole_trial_retries": 0,
+  "laboratory_action_budget": 40,
+  "engine_components": [
+    "dist/modules/engine.mjs",
+    "dist/modules/engine-serial.mjs",
+    "dist/modules/engine-serial-flex.mjs",
+    "dist/modules/engine-registry.mjs"
+  ],
+  "implementation_sha256": {
+    "scripts/run_browser_trial.py": "dcf15f8efcabc4bdf4d53c5435632274ec15ac06a7d39c122393d3587e273690",
+    "scripts/browser_eval_server.mjs": "683c9310a1596f2df18d5bc0832923197d1c774520a4a17d8f4bf349b05ba3e0",
+    "scripts/eval_codex_session.py": "c318100e06cee3d0ecdf7361fc2937686d09f4037e5864cd9676731e3d11dd43",
+    "scripts/eval_model_api.py": "407c3ec2a7c7586f733460bfc6ac4be2ab14070ef9965334e51262838f3aef9a",
+    "scripts/run_instrument_trial.py": "1cdbcf360f6f05e436d87e8f8775a5c7b5bdcd8c2909127e7bdace65aabdc85f",
+    "scripts/configure_eval_api.py": "77c526db06f20b5e9da2f422e78096eaa56540d8b04c0478ffc17424d3bca808",
+    "dist/modules/app.mjs": "8d10659519c16839553db295d0377ec7facf65cf25ce298a80983aa7084eff7d",
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/engine-serial.mjs": "c7980df6cacbb150b8f0d1d23cc53d31c45c9748e6e52fffc69778cb873112f5",
+    "dist/modules/engine-registry.mjs": "e420c90ea4edf3e6a767700d6e244919270d4e5bdd085fa2ce60e76e6939e59f",
+    "dist/modules/bench.mjs": "18e2e6ca85bc6dc374e9526c71436f13419fd36b16d992e186c1c80ef8a9ac06",
+    "dist/modules/site.mjs": "e3a58d0dc2f7e0df61c2c4c7f6f7db0be06727efab62e0959507241e63b71170",
+    "dist/modules/i18n.mjs": "e36eddecdc4bb86d2a58488cbfc7e5e9afd29cbbb580ade50ec8f53bcd15dea5",
+    "dist/modules/zh.mjs": "f912ab318ba5b0904c95a031f77225e3630a451d8387116528213b916fb3c7a9",
+    "dist/sandbox.html": "39567a37df6d452b27d0c7e30c6be8e61f4742f7381966b6016be54f3cbca0ff",
+    "dist/style.css": "e8abacf8c259548d737725b5475b9205bfdcc8879b129fe61aa4c931c63ba8ba",
+    "scripts/screen_planning_policy.py": "f11f618a4dafbd389f5c702668e3ed5ccc810f169ed9127f03b572c87592937c",
+    "scripts/run_serial_flex_comparison.py": "a09537aea39f202e504751aabea5f789518cdc7907710bcf1c33a46cc8feddb2",
+    "dist/modules/engine-serial-flex.mjs": "493734bb148b2920bee12f8bb0af694a9745f89f2f55d891e79da6055009f6e3",
+    "scripts/collect_browser_results.py": "478465cdf67267e6009a59c082f6f625c70772a278fd0cadca892a40217001da",
+    "scripts/publish_browser_results.py": "c114f3ca74bd4ac7e24a80a86c7687c541588a3cf142a3158b2a750dfa896872",
+    "dist/modules/metrics.mjs": "c01ec8526bd258cbeb4cc70f0ec48a686fb5e552271d448461c2650548e922af"
+  },
+  "order": "Explicit deterministic order in serial-flex-planning-cli-20261219-v1.json; three direct-first and three planner-first pairs overall, not randomized.",
+  "stop_rule": "Stop the queue on infrastructure errors without whole-trial retries; retain every attempted cell and diagnose before any explicit continuation.",
+  "protocol_url": "https://github.com/HaochengWang23/SkydivetoLab/blob/main/docs/evaluation/SERIAL_FLEX_COMPARISON.md",
+  "limits": [
+    "Exploratory known-task consistency study; no randomization, held-out task or scene generalization claim.",
+    "Requested CLI model names are not independently verified internal identities.",
+    "Both conditions retain a persistent worker conversation; planning adds a separate persistent same-model screenshot-only planner.",
+    "All planner and worker requests share the same 480 s and 100 policy-request limits; no exact output-token or dollar cap.",
+    "Planning changes prompt and computation allocation; no isolation of an individual algorithmic component.",
+    "No ScienceCUA, source-derived library, execution-guided evolution or external procedural notes.",
+    "Idealized volumes and concentration; procedural checks do not validate physical assay accuracy.",
+    "Unknown infrastructure outcomes remain unknown and stop the queue without whole-trial retries.",
+    "Seed varies declared stock, target concentrations, ordered target wells and optical noise; generator and task family remain known.",
+    "Eight authored stock/ratio profiles are not independent task families or a held-out protocol split.",
+    "Prior fixed-route serial-v2 scores use a different task initialization and are not pooled or treated as this matched baseline."
+  ],
+  "planning_interval": 8,
+  "memory_chars": 0,
+  "master_plan": "serial-flex-planning-cli-20261219-v1.json"
+}

@@ -1,0 +1,183 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "eds-maps",
+  "instrument": "eds",
+  "run_id": "7c76c04c-6d25-40e2-b21f-18c073a016c3",
+  "started_at": "2026-12-18T14:45:49.174Z",
+  "wall_s": 34.22,
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective)",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints; static procedural notes",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "model_id": null,
+    "cohort": "prospective-20261218"
+  },
+  "events": [],
+  "upstream": {
+    "task_id": "EDS-Microanalysis-01",
+    "episode_id": "eds_ep_mxt3png8_eqzr",
+    "env": "EDS_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T14:46:21.944Z",
+      "end_time": "2026-12-18T14:46:23.389Z",
+      "duration_sec": 1.445
+    },
+    "summary": {
+      "optimal_steps": 8,
+      "actual_steps": 0,
+      "step_efficiency": 0
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 0,
+      "text_grounding_accuracy": 0,
+      "state_grounding_accuracy": 0
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectPointMode",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mode_selection",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Point mode is selected."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "PickSamplePoint",
+        "difficulty": "medium",
+        "success": false,
+        "attempts": 0,
+        "phase": "point_selection",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "A sample point is selected on the BSE micrograph."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "OpenLabel",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The LABEL view is opened."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "OpenSemiQuant",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The SEMI-QUANT view is opened."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "OpenMaps",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The MAPS view is opened."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "ToggleSiMapping",
+        "difficulty": "medium",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text",
+          "state"
+        ],
+        "success_criteria": "The Si element map is toggled or displayed in the elements-of-interest workflow."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "OpenComposite",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The composite map view is opened."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "ReturnToMain",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "return",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The workflow returns to the main BSE image view."
+      }
+    ],
+    "steps": [],
+    "scope_last_subtask": "S8"
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "passed": [],
+    "success": false,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T144543-eds-maps-r1-d7b8b3",
+    "guidance": "static-notes",
+    "budget_s": 120,
+    "human_interventions": 0,
+    "screen_only": true,
+    "selection": "prospective repeated trial; retain all attempts",
+    "task_validity": "invalid_task_definition",
+    "audit_reference": "docs/evaluation/EDS_AUDIT_20261219.md",
+    "event_logging_scope": "Final iframe document only; page reload may reset both event log and upstream checks",
+    "input_counts_reliable": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective robot)",
+    "trial_kind": "agent_trial",
+    "assistance": "Original AutoBio expert-derived stepwise object-aware skills; simulator state used by controller",
+    "interface_level": "high-level controller skills",
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "official_skydive": false,
+    "cohort": "prospective-20261218"
+  },
+  "project": "AutoBio",
+  "task": "tube_transfer",
+  "seed": 103,
+  "run_id": "310a07c8-de7e-4bc0-aaa1-ed9a13dc0c71",
+  "interface": "screen UI / high-level controller skills",
+  "sim_s": 0.4,
+  "native_success": false,
+  "sealed": false,
+  "actions": 1,
+  "budget": 24,
+  "history": [
+    {
+      "action": "open_gripper",
+      "before_sim_s": 0.0,
+      "after_sim_s": 0.4,
+      "at_wall_s": 6.4716,
+      "wall_s": 0.5109,
+      "native_success": false
+    }
+  ],
+  "instruction": "pick up the centrifuge tube and move it to the other rack, row 1, col 4",
+  "wall_s": 36.151,
+  "implementation_sha256": "e307b3a033191837f0f4230eea014f76f4d55fe1f4799ccf8f0cfff7552a553f",
+  "grader_scope": "Unchanged AutoBio tube position predicate: xy distance <15 mm, height 829\u2013831 mm; no cap or release predicate.",
+  "evaluation_notes": {
+    "attempt_id": "tube-transfer-seed103",
+    "budget_s": 120,
+    "screen_only": true,
+    "human_interventions": 0,
+    "selection": "Five prespecified evaluation seeds 101\u2013105; all attempts retained"
+  },
+  "attempt_status": "unsubmitted"
+}

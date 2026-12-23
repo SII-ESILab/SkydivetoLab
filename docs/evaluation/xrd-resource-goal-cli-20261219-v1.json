@@ -1,0 +1,72 @@
+{
+  "schema": "skydivetolab.frozen-matrix.v1",
+  "cohort": "xrd-resource-goal-cli-20261219-v1",
+  "created_at": "2026-12-19T08:07:05.267453+00:00",
+  "tasks": [
+    "xrd-scan"
+  ],
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-5.6-terra"
+  ],
+  "repeats": [
+    1,
+    2,
+    3
+  ],
+  "task_revision": "original-scope-v1",
+  "agent_method": "codex-session-screen-json-v2",
+  "budget_s": 180,
+  "max_requests": 40,
+  "max_output_tokens": null,
+  "per_request_timeout_s": 40,
+  "reasoning_effort": "low",
+  "input_driver": "screen-input-v3-drag-bounded",
+  "viewport": [
+    1280,
+    900
+  ],
+  "human_interventions": 0,
+  "catalog_sha256": "3b9b2ffff47a877da0bd2d6644f5051b2469978f22d05ec3e2187b14927f3f4b",
+  "evaluated_implementation_commit": "ad8c5fc8aac5d7e391918d0d375908c01a5da546",
+  "implementation_sha256": {
+    "scripts/run_api_trial.py": "edb0ea5206c7e52f53f865e48c3749094ba4f0dda4b2d267edabd25e695da838",
+    "scripts/eval_codex_session.py": "c318100e06cee3d0ecdf7361fc2937686d09f4037e5864cd9676731e3d11dd43",
+    "scripts/eval_model_api.py": "407c3ec2a7c7586f733460bfc6ac4be2ab14070ef9965334e51262838f3aef9a",
+    "scripts/sciencecua_library.py": "b9902432e757537156adfab2c43c1987e35aa1088346e45a9af45c96c64a8798",
+    "scripts/run_instrument_trial.py": "1cdbcf360f6f05e436d87e8f8775a5c7b5bdcd8c2909127e7bdace65aabdc85f",
+    "scripts/labosbench_bridge.py": "5736224d90d438fc06534702508fe08337c6cd55352912ffb1d3db6e733c4e55",
+    "scripts/collect_model_results.py": "1333b9ea826295cb2d75e268a11627565ee55e5ba8d819d0a62860a84228ce39",
+    "scripts/run_xrd_resource_comparison.py": "a1cf07cfca55094bae82826c8ea9c5eb27e10cd23015648ff57783aacc11d2c3",
+    "scripts/xrd_save_state.py": "5a4961c13bebbca55183c727f1dfd861c13eb2d66aed46e74247101fcd18bd2e",
+    "dist/instruments.json": "3b9b2ffff47a877da0bd2d6644f5051b2469978f22d05ec3e2187b14927f3f4b",
+    "dist/instruments.html": "8860457b412cd51543b6619f045f1e884a0ae1b195dee1ec0e2692f115b7f899",
+    "dist/modules/instruments.mjs": "e118ed535997f9b31bb6a25eaf039fb8e244666b8a4e9247fa8846badee91d84",
+    "dist/modules/labos-frame.mjs": "40221f49fb0763bcd8cc9d81cd29768ddf8019f2834fdf9f89b78d5475d5880f",
+    "dist/modules/site.mjs": "b817e26db458a63cc40e5e05c807fb257d75099d45352435cbaea3002fec1e26",
+    "dist/style.css": "e8abacf8c259548d737725b5475b9205bfdcc8879b129fe61aa4c931c63ba8ba"
+  },
+  "require_service_preflight": true,
+  "guidance": "goal-only",
+  "conversation": "One persistent ephemeral conversation per trial; no cross-trial context. Both conditions see visible upstream tutorial hints. Library condition additionally sees discovery metadata and may query unchanged text.",
+  "primary_outcome": "Complete all nine ORIGINAL declared interaction checks after visible submission. Known no-submission/early-done/wall/request-budget exhaustion is false. Infrastructure failure is unknown and stops batch; no whole-trial retry.",
+  "secondary_outcomes": [
+    "Submitted declared-check fraction and individual S4/S8 outcomes; no invented missing record scores.",
+    "xrd-save-configuration-v1 on original submitted snapshots, separately reported true/false/unknown. Prespecified before this cohort, post-hoc to earlier development. Excludes known first-specimen snapshot flag defect; no scientific validity claim.",
+    "All attempted and completed policy calls, invalid responses, library lookup attempts/reads, reported usage with missingness, observed agent wall time.",
+    "Submitted wall time only among submitted records; paired library-minus-goal times only when both members submitted, regardless of pass/fail. Report pair count and all missing members."
+  ],
+  "selection": "Six cells in this cohort, all retained. Twelve-cell joint order is fixed in master before inference, alternating condition/model order with 3:3 goal/library first overall and 2:1 within-model imbalance. Deterministic known scene repeated, not different scientific test instances, randomized assignment, held-out transfer or causal model ranking.",
+  "privacy": "No credentials, raw model/native traces, browser profiles or private recordings published. Review original videos and exported records before any result export.",
+  "development_exclusion": [
+    "xrd-resource-development-20261219-v1 (10 actual calls; service-startup error)",
+    "xrd-resource-readiness-negative-20261219 (0 calls; readiness stop)",
+    "xrd-resource-development-20261219-v2 (21 calls; 8/9 original checks)"
+  ],
+  "construction_scope": "One fixed library constructed by requested Sol via unchanged Resource-to-Skill component and declared CLI transport, after source-format development. Do not regenerate per model or alter source/skill from trial feedback. Local lexical lookup is not full ScienceCUA execution or evolution.",
+  "internal_model_identity_verified": false,
+  "execution_guided_evolution": false,
+  "full_sciencecua_reproduction": false,
+  "hard_generation_token_cap": null,
+  "dollar_cap": null
+}

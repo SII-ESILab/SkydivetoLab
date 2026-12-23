@@ -1,0 +1,788 @@
+{
+  "schema": "skydive-lab/run-v4",
+  "version": "0.4.0-serial-flex.1",
+  "task": "serial-flex",
+  "seed": 703,
+  "actions": [
+    {
+      "step": 1,
+      "time_s": 12,
+      "action": {
+        "type": "transfer",
+        "from": "S1",
+        "to": "B5",
+        "volume": 100
+      },
+      "receipt": {
+        "message": "Transferred 100 µL from S1 to B5.",
+        "moved_ul": 100
+      }
+    },
+    {
+      "step": 2,
+      "time_s": 24,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "B5",
+        "volume": 200
+      },
+      "receipt": {
+        "message": "Transferred 200 µL from B0 to B5.",
+        "moved_ul": 200
+      }
+    },
+    {
+      "step": 3,
+      "time_s": 32,
+      "action": {
+        "type": "mix",
+        "well": "B5"
+      },
+      "receipt": {
+        "message": "B5 mixed.",
+        "well": "B5"
+      }
+    },
+    {
+      "step": 4,
+      "time_s": 44,
+      "action": {
+        "type": "transfer",
+        "from": "B5",
+        "to": "A6",
+        "volume": 120
+      },
+      "receipt": {
+        "message": "Transferred 120 µL from B5 to A6.",
+        "moved_ul": 120
+      }
+    },
+    {
+      "step": 5,
+      "time_s": 56,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "A6",
+        "volume": 180
+      },
+      "receipt": {
+        "message": "Transferred 180 µL from B0 to A6.",
+        "moved_ul": 180
+      }
+    },
+    {
+      "step": 6,
+      "time_s": 64,
+      "action": {
+        "type": "mix",
+        "well": "A6"
+      },
+      "receipt": {
+        "message": "A6 mixed.",
+        "well": "A6"
+      }
+    },
+    {
+      "step": 7,
+      "time_s": 76,
+      "action": {
+        "type": "transfer",
+        "from": "A6",
+        "to": "A1",
+        "volume": 120
+      },
+      "receipt": {
+        "message": "Transferred 120 µL from A6 to A1.",
+        "moved_ul": 120
+      }
+    },
+    {
+      "step": 8,
+      "time_s": 88,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "A1",
+        "volume": 120
+      },
+      "receipt": {
+        "message": "Transferred 120 µL from B0 to A1.",
+        "moved_ul": 120
+      }
+    },
+    {
+      "step": 9,
+      "time_s": 96,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 10,
+      "time_s": 114,
+      "action": {
+        "type": "measure",
+        "well": "A1"
+      },
+      "receipt": {
+        "id": 1,
+        "well": "A1",
+        "absorbance": 0.1601,
+        "status": "VALID",
+        "time_s": 114,
+        "message": "Absorbance 0.1601 AU.",
+        "well_revision": 3
+      }
+    },
+    {
+      "step": 11,
+      "time_s": 132,
+      "action": {
+        "type": "measure",
+        "well": "A6"
+      },
+      "receipt": {
+        "id": 2,
+        "well": "A6",
+        "absorbance": 0.3199,
+        "status": "VALID",
+        "time_s": 132,
+        "message": "Absorbance 0.3199 AU.",
+        "well_revision": 4
+      }
+    },
+    {
+      "step": 12,
+      "time_s": 150,
+      "action": {
+        "type": "measure",
+        "well": "B5"
+      },
+      "receipt": {
+        "id": 3,
+        "well": "B5",
+        "absorbance": 0.8013,
+        "status": "VALID",
+        "time_s": 150,
+        "message": "Absorbance 0.8013 AU.",
+        "well_revision": 4
+      }
+    },
+    {
+      "step": 13,
+      "time_s": 150,
+      "action": {
+        "type": "submit"
+      },
+      "receipt": {
+        "message": "Task completed.",
+        "result": {
+          "success": true,
+          "checks": [
+            {
+              "well": "B5",
+              "target_um": 40,
+              "actual_um": 40,
+              "volume_ul": 180,
+              "minimum_ul": 120,
+              "endpoint_passed": true,
+              "measurement_fresh": true,
+              "reading_id": 3,
+              "passed": true
+            },
+            {
+              "well": "A6",
+              "target_um": 16,
+              "actual_um": 16,
+              "volume_ul": 180,
+              "minimum_ul": 120,
+              "endpoint_passed": true,
+              "measurement_fresh": true,
+              "reading_id": 2,
+              "passed": true
+            },
+            {
+              "well": "A1",
+              "target_um": 8,
+              "actual_um": 8,
+              "volume_ul": 240,
+              "minimum_ul": 120,
+              "endpoint_passed": true,
+              "measurement_fresh": true,
+              "reading_id": 1,
+              "passed": true
+            }
+          ],
+          "route": {
+            "passed": true,
+            "missing_links": [],
+            "violations": []
+          },
+          "reader_ready": true,
+          "score": 1
+        }
+      }
+    }
+  ],
+  "result": {
+    "success": true,
+    "checks": [
+      {
+        "well": "B5",
+        "target_um": 40,
+        "actual_um": 40,
+        "volume_ul": 180,
+        "minimum_ul": 120,
+        "endpoint_passed": true,
+        "measurement_fresh": true,
+        "reading_id": 3,
+        "passed": true
+      },
+      {
+        "well": "A6",
+        "target_um": 16,
+        "actual_um": 16,
+        "volume_ul": 180,
+        "minimum_ul": 120,
+        "endpoint_passed": true,
+        "measurement_fresh": true,
+        "reading_id": 2,
+        "passed": true
+      },
+      {
+        "well": "A1",
+        "target_um": 8,
+        "actual_um": 8,
+        "volume_ul": 240,
+        "minimum_ul": 120,
+        "endpoint_passed": true,
+        "measurement_fresh": true,
+        "reading_id": 1,
+        "passed": true
+      }
+    ],
+    "route": {
+      "passed": true,
+      "missing_links": [],
+      "violations": []
+    },
+    "reader_ready": true,
+    "score": 1
+  },
+  "problem": {
+    "stock_um": 120,
+    "route": [
+      "B5",
+      "A6",
+      "A1"
+    ],
+    "targets": [
+      {
+        "well": "B5",
+        "target_um": 40,
+        "minimum_ul": 120
+      },
+      {
+        "well": "A6",
+        "target_um": 16,
+        "minimum_ul": 120
+      },
+      {
+        "well": "A1",
+        "target_um": 8,
+        "minimum_ul": 120
+      }
+    ],
+    "relative_tolerance": 0.03,
+    "transfer_min_ul": 1,
+    "well_capacity_ul": 300,
+    "required_links": [
+      "S1>B5",
+      "B5>A6",
+      "A6>A1"
+    ]
+  },
+  "run_id": "20261219T061012-serial-flex-r3-d2343f",
+  "trial_revision": "browser-serial-flex-v1",
+  "engine_sha256": "bdac1d747d9d606ce4c00f6d105dd639f715b889a0e514080f27bd9bbb9cba7d",
+  "metadata": {
+    "operator": "codex-session-screen-plan-act-v1 / gpt-5.6-sol",
+    "model_id": "gpt-5.6-sol",
+    "agent_method": "codex-session-screen-plan-act-v1",
+    "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+    "trial_kind": "agent_trial",
+    "official_skydive": false,
+    "client": "Official Codex CLI persistent app-server session",
+    "assistance": "Visible objective and browser controls; no procedural notes; separate screenshot planner every 8 dispatched UI actions, shared request/wall budget",
+    "elapsed_wall_s": 374.265
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261219T061012-serial-flex-r3-d2343f",
+    "guidance": "goal-only",
+    "human_interventions": 0,
+    "screen_only": true,
+    "memory_chars": 0,
+    "task_validity": "active",
+    "timing_scope": "Client page start to visible submission; includes setup. Replay does not certify wall time.",
+    "planning_interval": 8,
+    "planner_requests": 7,
+    "planner_updates": 7,
+    "worker_requests": 55,
+    "dispatched_ui_actions": 55,
+    "planning_adapter_sha256": "f11f618a4dafbd389f5c702668e3ed5ccc810f169ed9127f03b572c87592937c",
+    "policy_backend_sha256": "c318100e06cee3d0ecdf7361fc2937686d09f4037e5864cd9676731e3d11dd43"
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 8.868,
+        "input_tokens": 6055,
+        "output_tokens": 171,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 17.429,
+        "input_tokens": 6495,
+        "output_tokens": 349,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.761,
+        "input_tokens": 8508,
+        "output_tokens": 68,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.211,
+        "input_tokens": 10259,
+        "output_tokens": 69,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.68,
+        "input_tokens": 12029,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 10.297,
+        "input_tokens": 13797,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 8.932,
+        "input_tokens": 15576,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.62,
+        "input_tokens": 17375,
+        "output_tokens": 73,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.921,
+        "input_tokens": 19211,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 14.134,
+        "input_tokens": 8004,
+        "output_tokens": 643,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.527,
+        "input_tokens": 21225,
+        "output_tokens": 91,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.196,
+        "input_tokens": 23295,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.586,
+        "input_tokens": 25341,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.629,
+        "input_tokens": 27398,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.362,
+        "input_tokens": 29473,
+        "output_tokens": 69,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.099,
+        "input_tokens": 31582,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.624,
+        "input_tokens": 33693,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.874,
+        "input_tokens": 35822,
+        "output_tokens": 83,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 16.278,
+        "input_tokens": 10738,
+        "output_tokens": 780,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.508,
+        "input_tokens": 37947,
+        "output_tokens": 133,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.569,
+        "input_tokens": 40121,
+        "output_tokens": 69,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.826,
+        "input_tokens": 42231,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.591,
+        "input_tokens": 44327,
+        "output_tokens": 63,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.536,
+        "input_tokens": 46437,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.657,
+        "input_tokens": 48539,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.762,
+        "input_tokens": 50633,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 7.223,
+        "input_tokens": 52727,
+        "output_tokens": 90,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 8.229,
+        "input_tokens": 13556,
+        "output_tokens": 345,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.229,
+        "input_tokens": 54836,
+        "output_tokens": 76,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.169,
+        "input_tokens": 56931,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.111,
+        "input_tokens": 59017,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.514,
+        "input_tokens": 61096,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.22,
+        "input_tokens": 63168,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.964,
+        "input_tokens": 65240,
+        "output_tokens": 66,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.121,
+        "input_tokens": 67325,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.273,
+        "input_tokens": 69397,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 14.652,
+        "input_tokens": 15917,
+        "output_tokens": 709,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.934,
+        "input_tokens": 71474,
+        "output_tokens": 95,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.851,
+        "input_tokens": 73593,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.158,
+        "input_tokens": 75681,
+        "output_tokens": 69,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.589,
+        "input_tokens": 77773,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.619,
+        "input_tokens": 79851,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.046,
+        "input_tokens": 81942,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.472,
+        "input_tokens": 84026,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.048,
+        "input_tokens": 86103,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 7.386,
+        "input_tokens": 18647,
+        "output_tokens": 291,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.083,
+        "input_tokens": 88148,
+        "output_tokens": 80,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.329,
+        "input_tokens": 90220,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.922,
+        "input_tokens": 92265,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.001,
+        "input_tokens": 94315,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.974,
+        "input_tokens": 96383,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.324,
+        "input_tokens": 98439,
+        "output_tokens": 66,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.736,
+        "input_tokens": 100508,
+        "output_tokens": 80,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.884,
+        "input_tokens": 102592,
+        "output_tokens": 80,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 15.405,
+        "input_tokens": 20939,
+        "output_tokens": 741,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.802,
+        "input_tokens": 104649,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.962,
+        "input_tokens": 106691,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.734,
+        "input_tokens": 108723,
+        "output_tokens": 71,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.341,
+        "input_tokens": 110771,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.457,
+        "input_tokens": 112800,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.188,
+        "input_tokens": 114831,
+        "output_tokens": 74,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.501,
+        "input_tokens": 116900,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full completed policy request; hidden SDK transport retries excluded."
+  },
+  "engine_components_sha256": {
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/engine-serial.mjs": "c7980df6cacbb150b8f0d1d23cc53d31c45c9748e6e52fffc69778cb873112f5",
+    "dist/modules/engine-serial-flex.mjs": "493734bb148b2920bee12f8bb0af694a9745f89f2f55d891e79da6055009f6e3",
+    "dist/modules/engine-registry.mjs": "e420c90ea4edf3e6a767700d6e244919270d4e5bdd085fa2ce60e76e6939e59f"
+  },
+  "engine_hash_scope": "SHA256 of sorted compact JSON mapping engine component paths to SHA256"
+}

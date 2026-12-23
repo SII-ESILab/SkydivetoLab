@@ -1,0 +1,988 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "sem-scan",
+  "instrument": "sem",
+  "run_id": "acc20889-40b3-4ab9-aa85-1b630e97acff",
+  "started_at": "2026-12-18T17:56:58.450Z",
+  "wall_s": 30.29,
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective)",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "model_id": null,
+    "cohort": "comparison-20261219-screen-v1"
+  },
+  "task_revision": "original-scope-v1",
+  "adapter_version": null,
+  "adapter_checks": [],
+  "logging_version": "cross-document-v2",
+  "document_sessions": [
+    {
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "ready_at_wall_s": 1.36
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 0.79,
+      "target": "btn-vent",
+      "x": 120,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 1.9
+    },
+    {
+      "type": "click",
+      "at_s": 0.79,
+      "target": "btn-vent",
+      "x": 120,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 1.9
+    },
+    {
+      "type": "pointerup",
+      "at_s": 1.34,
+      "target": "btn-chamber",
+      "x": 173,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 2.47
+    },
+    {
+      "type": "click",
+      "at_s": 1.34,
+      "target": "btn-chamber",
+      "x": 173,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 2.47
+    },
+    {
+      "type": "pointerup",
+      "at_s": 6.96,
+      "target": "micrograph",
+      "x": 730,
+      "y": 584,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 8.07
+    },
+    {
+      "type": "click",
+      "at_s": 6.96,
+      "target": "micrograph",
+      "x": 730,
+      "y": 584,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 8.07
+    },
+    {
+      "type": "pointerup",
+      "at_s": 7.74,
+      "target": "btn-evacuate",
+      "x": 240,
+      "y": 104,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 8.87
+    },
+    {
+      "type": "click",
+      "at_s": 7.74,
+      "target": "btn-evacuate",
+      "x": 240,
+      "y": 104,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 8.87
+    },
+    {
+      "type": "pointerup",
+      "at_s": 8.42,
+      "target": "ht-btn",
+      "x": 328,
+      "y": 102,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 9.53
+    },
+    {
+      "type": "click",
+      "at_s": 8.42,
+      "target": "ht-btn",
+      "x": 328,
+      "y": 102,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 9.53
+    },
+    {
+      "type": "pointerup",
+      "at_s": 9.36,
+      "target": "acc-volt",
+      "x": 156,
+      "y": 176,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 10.46
+    },
+    {
+      "type": "click",
+      "at_s": 9.36,
+      "target": "acc-volt",
+      "x": 156,
+      "y": 176,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 10.46
+    },
+    {
+      "type": "pointerup",
+      "at_s": 10.07,
+      "target": "sem-sample-trigger-text",
+      "x": 741,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 11.18
+    },
+    {
+      "type": "click",
+      "at_s": 10.07,
+      "target": "sem-sample-trigger-text",
+      "x": 741,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 11.18
+    },
+    {
+      "type": "pointerup",
+      "at_s": 10.84,
+      "target": "BUTTON",
+      "x": 723,
+      "y": 185,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 11.95
+    },
+    {
+      "type": "click",
+      "at_s": 10.84,
+      "target": "BUTTON",
+      "x": 723,
+      "y": 185,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 11.95
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.69,
+      "target": "SPAN",
+      "x": 261,
+      "y": 456,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 12.82
+    },
+    {
+      "type": "click",
+      "at_s": 11.71,
+      "target": "slider-contrast",
+      "x": 261,
+      "y": 456,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 12.82
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.91,
+      "target": "knob-sliders-controls",
+      "x": 261,
+      "y": 554,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 13.03
+    },
+    {
+      "type": "click",
+      "at_s": 11.91,
+      "target": "knob-sliders-controls",
+      "x": 261,
+      "y": 554,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 13.03
+    },
+    {
+      "type": "pointerup",
+      "at_s": 13.12,
+      "target": "btn-scan1",
+      "x": 712,
+      "y": 104,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 14.25
+    },
+    {
+      "type": "click",
+      "at_s": 13.12,
+      "target": "btn-scan1",
+      "x": 712,
+      "y": 104,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 14.25
+    },
+    {
+      "type": "pointerup",
+      "at_s": 14.92,
+      "target": "knob-sliders-controls",
+      "x": 273,
+      "y": 554,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 16.02
+    },
+    {
+      "type": "click",
+      "at_s": 14.92,
+      "target": "knob-sliders-controls",
+      "x": 273,
+      "y": 554,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 16.02
+    },
+    {
+      "type": "pointerup",
+      "at_s": 15.15,
+      "target": "btn-chamber",
+      "x": 173,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 16.26
+    },
+    {
+      "type": "click",
+      "at_s": 15.15,
+      "target": "btn-chamber",
+      "x": 173,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 16.26
+    },
+    {
+      "type": "pointerup",
+      "at_s": 21.35,
+      "target": "btn-evacuate",
+      "x": 240,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 22.47
+    },
+    {
+      "type": "click",
+      "at_s": 21.35,
+      "target": "btn-evacuate",
+      "x": 240,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 22.47
+    },
+    {
+      "type": "pointerup",
+      "at_s": 22.61,
+      "target": "ht-btn",
+      "x": 328,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 23.73
+    },
+    {
+      "type": "click",
+      "at_s": 22.61,
+      "target": "ht-btn",
+      "x": 328,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 23.73
+    },
+    {
+      "type": "pointerup",
+      "at_s": 24.24,
+      "target": "sem-sample-trigger-text",
+      "x": 742,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 25.35
+    },
+    {
+      "type": "click",
+      "at_s": 24.24,
+      "target": "sem-sample-trigger-text",
+      "x": 742,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 25.35
+    },
+    {
+      "type": "pointerup",
+      "at_s": 25.05,
+      "target": "BUTTON",
+      "x": 722,
+      "y": 185,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 26.16
+    },
+    {
+      "type": "click",
+      "at_s": 25.05,
+      "target": "BUTTON",
+      "x": 722,
+      "y": 185,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 26.16
+    },
+    {
+      "type": "pointerup",
+      "at_s": 28.18,
+      "target": "btn-save",
+      "x": 916,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 29.42
+    },
+    {
+      "type": "click",
+      "at_s": 28.18,
+      "target": "btn-save",
+      "x": 916,
+      "y": 105,
+      "document_id": "32ac6303-830a-48db-919b-21ad3bfaa768",
+      "at_run_s": 29.42
+    }
+  ],
+  "upstream": {
+    "task_id": "SEM-Scan-And-Save-01",
+    "episode_id": "sem_ep_mxtaisqp_7a4g",
+    "env": "SEM_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T17:56:59.521Z",
+      "end_time": "2026-12-18T17:57:28.738Z",
+      "duration_sec": 29.21730000001192
+    },
+    "summary": {
+      "optimal_steps": 12,
+      "actual_steps": 15,
+      "step_efficiency": 0
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 1,
+      "text_grounding_accuracy": 1,
+      "state_grounding_accuracy": 1
+    },
+    "quality_metrics": {
+      "local_compare_method": "reference_center_crop",
+      "evaluations": 1,
+      "latest_score": 79.7,
+      "best_score": 79.7,
+      "average_score": 79.7
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "VentChamber",
+        "success": true,
+        "attempts": 1,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "VENT is executed and the chamber enters the vented state."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "OpenChamber",
+        "success": true,
+        "attempts": 1,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber is opened and the OPEN control changes to CLOSE."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "CloseChamber",
+        "success": true,
+        "attempts": 1,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber is closed after loading and the interface returns to the closed state."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "EvacuateChamber",
+        "success": true,
+        "attempts": 2,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "EVACUATE completes and the SEM is ready for sample selection."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "SelectSample",
+        "success": true,
+        "attempts": 2,
+        "phase": "sample_selection",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A valid sample is selected from the available sample list."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "TurnOnHT",
+        "success": true,
+        "attempts": 2,
+        "phase": "beam_setup",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The HT button is switched on and high tension becomes active."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "SetAccVoltage",
+        "success": true,
+        "attempts": 2,
+        "phase": "beam_setup",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The accelerating voltage slider is adjusted to the 10kV operating point."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "SetContrast",
+        "success": true,
+        "attempts": 4,
+        "phase": "image_tuning",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The CONTRAST knob is adjusted and the image tuning workflow advances."
+      },
+      {
+        "subtask_id": "S9",
+        "name": "AdjustClarity",
+        "success": false,
+        "attempts": 0,
+        "phase": "image_tuning",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The COARSE knob is adjusted to improve clarity and prepare for scan."
+      },
+      {
+        "subtask_id": "S10",
+        "name": "StartScan",
+        "success": true,
+        "attempts": 1,
+        "phase": "acquisition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "A slow scan mode is started and the SEM enters scan acquisition."
+      },
+      {
+        "subtask_id": "S11",
+        "name": "SaveImage",
+        "success": true,
+        "attempts": 1,
+        "phase": "finalization",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "SAVE IMAGE exports the acquired SEM image."
+      }
+    ],
+    "steps": [
+      {
+        "index": 0,
+        "timestamp_offset_sec": 0.8246000000238418,
+        "subtask_id": "S1",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-vent",
+          "bbox": [],
+          "text": "VENT"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 1,
+        "timestamp_offset_sec": 1.3791000000238418,
+        "subtask_id": "S2",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-chamber",
+          "bbox": [],
+          "text": "OPEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 2,
+        "timestamp_offset_sec": 7.777600000023842,
+        "subtask_id": "S4",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-evacuate",
+          "bbox": [],
+          "text": "EVACUATE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 3,
+        "timestamp_offset_sec": 8.454200000047683,
+        "subtask_id": "S6",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#ht-btn",
+          "bbox": [],
+          "text": null
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": true,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 4,
+        "timestamp_offset_sec": 9.37980000001192,
+        "subtask_id": "S7",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#acc-volt",
+          "bbox": [],
+          "text": "value: 1"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": true,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 5,
+        "timestamp_offset_sec": 10.870300000011921,
+        "subtask_id": "S5",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#sem-sample-select",
+          "bbox": [],
+          "text": "POLLEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "POLLEN",
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 6,
+        "timestamp_offset_sec": 11.6965,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 188"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 7,
+        "timestamp_offset_sec": 11.697,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 8,
+        "timestamp_offset_sec": 11.722,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 9,
+        "timestamp_offset_sec": 13.180700000047684,
+        "subtask_id": "S10",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-scan1",
+          "bbox": [],
+          "text": "SLOW SCAN 1"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 10,
+        "timestamp_offset_sec": 15.187400000035764,
+        "subtask_id": "S3",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-chamber",
+          "bbox": [],
+          "text": "CLOSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": false,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 11,
+        "timestamp_offset_sec": 21.387200000047685,
+        "subtask_id": "S4",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-evacuate",
+          "bbox": [],
+          "text": "EVACUATE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": false,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 12,
+        "timestamp_offset_sec": 22.661,
+        "subtask_id": "S6",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#ht-btn",
+          "bbox": [],
+          "text": null
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 13,
+        "timestamp_offset_sec": 25.080700000047685,
+        "subtask_id": "S5",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#sem-sample-select",
+          "bbox": [],
+          "text": "POLLEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "POLLEN",
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 14,
+        "timestamp_offset_sec": 28.343900000035763,
+        "subtask_id": "S11",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-save",
+          "bbox": [],
+          "text": "SAVE IMAGE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 79.7,
+          "mse": 68.35,
+          "psnr": 29.78,
+          "ssim_approx": 0.4929,
+          "sharpness_ratio": 2.024
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": false,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      }
+    ]
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+    ],
+    "passed": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S10",
+      "S11"
+    ],
+    "success": false,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T175653-sem-scan-r1-57e693",
+    "guidance": "goal-only",
+    "budget_s": 180,
+    "human_interventions": 0,
+    "screen_only": true,
+    "selection": "prospective repeated trial; retain all attempts"
+  }
+}

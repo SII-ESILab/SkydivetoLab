@@ -1,0 +1,8 @@
+{
+  "schema": "skydivetolab.figure-provenance.v1",
+  "cohort": "browser-serial-cli-20261219-v2",
+  "source_sha256": "df4acaa39bf8e7a33e0e3d03f7dfc066fb2a8d50d685790b5ec788fee86a02f7",
+  "generator_sha256": "9bcec2107a5d795bbe296e71aab4a0bdc66389b4aaeaa956a7d7f43a5f71b7ef",
+  "image_sha256": "472d4aeaaa8e51a62fc9494ed4690bc91f067f07cb9e9e0ae08334262a084cb2",
+  "scope": "Reviewed actual agent attempts only; no scripted development controls; no inferred values for unfinished/infra cells."
+}

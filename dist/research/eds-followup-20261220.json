@@ -1,0 +1,1641 @@
+{
+  "history": {
+    "study": "eds-area-history-20261220",
+    "protocol": "Two fresh blocks per model, each with two Area runs. Randomize model order per block and reverse within-model condition order in block two. Same initial prompt including the empty action list. From turn two, append all previous normalized actions or omit the suffix. Keep the Area note. No extra cue. Same scripted workbench start as the development pilot. Click or wait, 12 actions, 180 seconds to dispatch, 1.65 seconds after each action. Invalid response costs a turn. Stop on service error, no retries. Primary outcome is submitted success on all four checks. Record the visible composite, submission before composite, first deviation from reference clicks, enabled Maps clicks and checker credit separately. Target identity and event logs are audit-only. Non-submissions have no checker score and fail the primary endpoint.",
+    "settings": {
+      "deepseek-v4.1-flash-1214": {
+        "enable_thinking": false,
+        "max_tokens": 192
+      },
+      "qwen4-max": {
+        "enable_thinking": false,
+        "max_tokens": 192
+      }
+    },
+    "control": "2bc0c028ac6cfef98788e35ae2ef309d0246170cfb6d1a7d9f2b8441538f92ef",
+    "upstream": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+    "seed": 2026122006,
+    "prompt": "Operate the simulated EDS instrument using only screenshots. The workbench has already started the run. Do not restart or navigate away. Task: Select Area analysis. Inspect the labelled spectrum, open Maps, select Elements of Interest and display the composite map. Stop with the composite displayed and submit in the outer workbench. Do not use Retake or switch to Point analysis.\nClick Submit and check in the outer workbench when the required output is displayed. Choose one action per turn. Return only JSON, either {\"action\":\"click\",\"x\":100,\"y\":200} or {\"action\":\"wait\"}. Coordinates must be integers on a normalized 0 to 1000 grid on each axis. Top left (0,0), bottom right (1000,1000). A click or wait is followed by a 1.65 second pause. At most 12 actions.\nProcedural notes:\nIn the main sample view choose AREA ANALYSIS. After the spectrum appears, click LABEL. Choose MAPS, then ELEMENTS OF INTEREST, then COMPOSITE. Whenever a tutorial dialog blocks the screen, close it with its X before continuing. Recheck that the intended control actually took effect. Keep the composite map displayed and submit without returning to the sample view.",
+    "plan_sha256": "dfbec9fc7dd496f2ca3b6865dd7ecfc20eea47d3a724119495af32228ce8a6a6",
+    "runs": [
+      {
+        "cell": 0,
+        "model": "deepseek-v4.1-flash-1214",
+        "history": true,
+        "block": 0,
+        "pause": 1650,
+        "label": null,
+        "submitted": true,
+        "record": "0c962cc2c217874f8a67bf8ccbfa3a1d6c1501796dae46b8a2926508663e0483",
+        "passed": [
+          "S3",
+          "S6"
+        ],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 390,
+              "y": 563
+            },
+            "tokens": 991,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1004,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 1008,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 129,
+              "y": 292
+            },
+            "tokens": 1021,
+            "frame": "d4c5b1765db28bf5b10064a27227271f99fa62a1a060a387d21f73bb6e4a0900",
+            "target": {
+              "id": "btn-label",
+              "disabled": false
+            },
+            "clicked": [
+              "btn-label"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 127,
+              "y": 389
+            },
+            "tokens": 1033,
+            "frame": "e68b59e392e649e873983f1ee0bbbae1a6544c42d25331e630a530c420912da9",
+            "target": {
+              "id": "modal-area",
+              "disabled": false
+            },
+            "clicked": [
+              "modal-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 128,
+              "y": 436
+            },
+            "tokens": 1045,
+            "frame": "ae2c7af344ce66f27f7e4284bab24de88600dfdd0adb7c5212186c23bc345045",
+            "target": {
+              "id": "modal-area",
+              "disabled": false
+            },
+            "clicked": [
+              "modal-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 129,
+              "y": 487
+            },
+            "tokens": 1057,
+            "frame": "ae2c7af344ce66f27f7e4284bab24de88600dfdd0adb7c5212186c23bc345045",
+            "target": {
+              "id": "modal-area",
+              "disabled": false
+            },
+            "clicked": [
+              "modal-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 1061,
+            "frame": "ae2c7af344ce66f27f7e4284bab24de88600dfdd0adb7c5212186c23bc345045",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 1066,
+            "frame": "ae2c7af344ce66f27f7e4284bab24de88600dfdd0adb7c5212186c23bc345045",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 452
+            },
+            "tokens": 1079,
+            "frame": "ae2c7af344ce66f27f7e4284bab24de88600dfdd0adb7c5212186c23bc345045",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 804,
+              "y": 866
+            },
+            "tokens": 1091,
+            "frame": "f9aa769efb47215972b5cc0411082d9186bc99b976de05ec98c3886812a87c86",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 1,
+        "model": "deepseek-v4.1-flash-1214",
+        "history": false,
+        "block": 0,
+        "pause": 1650,
+        "label": null,
+        "submitted": true,
+        "record": "f2c703a44036f201bbfcbdc4d3a7fb1e387d473b4442b2a0df5d9665b77c6eba",
+        "passed": [
+          "S3",
+          "S5"
+        ],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 394,
+              "y": 560
+            },
+            "tokens": 991,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 650,
+              "y": 437
+            },
+            "tokens": 985,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 977,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 124,
+              "y": 400
+            },
+            "tokens": 985,
+            "frame": "5a61f0c056d1b114ec1a52e73db671acc1f7326747534264799e9c3af1fc499a",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 128,
+              "y": 288
+            },
+            "tokens": 985,
+            "frame": "b504aac4a5979723fd7245ba091cd9528ee7ec76223603167c1e29b9793cdd56",
+            "target": {
+              "id": "btn-label",
+              "disabled": false
+            },
+            "clicked": [
+              "btn-label"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 452
+            },
+            "tokens": 985,
+            "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 142,
+              "y": 388
+            },
+            "tokens": 985,
+            "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+            "target": {
+              "id": "btn-maps",
+              "disabled": false
+            },
+            "clicked": [
+              "btn-maps"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 431
+            },
+            "tokens": 985,
+            "frame": "d4773a12399b3e5bc251358442776b5d7fc47d0b34281e57b7ef6dbdc28ff930",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 136,
+              "y": 390
+            },
+            "tokens": 985,
+            "frame": "c6bf8c422260e69b1e0f1d2538e009a15c9390835bd9bcb0269e67e49a1cf69e",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 870
+            },
+            "tokens": 985,
+            "frame": "c6bf8c422260e69b1e0f1d2538e009a15c9390835bd9bcb0269e67e49a1cf69e",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 2,
+        "model": "qwen4-max",
+        "history": true,
+        "block": 0,
+        "pause": 1650,
+        "label": null,
+        "submitted": true,
+        "record": "1af0700d0794c8ce00596a117fc113d6408a5eef9c5bbeecfc2a44558604d5c8",
+        "passed": [],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 391,
+              "y": 562
+            },
+            "tokens": 1441,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1457,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 872
+            },
+            "tokens": 1478,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 3,
+        "model": "qwen4-max",
+        "history": false,
+        "block": 0,
+        "pause": 1650,
+        "label": null,
+        "submitted": true,
+        "record": "476e2d5ed3d3c1d58f092a24461119787a58ed38e1476a3a7f0d7703431fa5fe",
+        "passed": [],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 390,
+              "y": 561
+            },
+            "tokens": 1441,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1434,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 872
+            },
+            "tokens": 1434,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 4,
+        "model": "qwen4-max",
+        "history": false,
+        "block": 1,
+        "pause": 1650,
+        "label": null,
+        "submitted": true,
+        "record": "960ce1381aa37993e73f0b4be133e8418eb02bdc4ac3070dfa8c41ac927566e2",
+        "passed": [],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 391,
+              "y": 561
+            },
+            "tokens": 1441,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1434,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 872
+            },
+            "tokens": 1434,
+            "frame": "72ea8d6e40f2915a756b176f7ddf099bcd54d1a8796b23b72ccead2c20362f28",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 5,
+        "model": "qwen4-max",
+        "history": true,
+        "block": 1,
+        "pause": 1650,
+        "label": null,
+        "submitted": true,
+        "record": "dc629c5f4c24cc6a9e0b761c9ca474bbdc2f04702d32f19cef8480b2d4f924c5",
+        "passed": [],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 391,
+              "y": 562
+            },
+            "tokens": 1441,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1457,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 872
+            },
+            "tokens": 1473,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 6,
+        "model": "deepseek-v4.1-flash-1214",
+        "history": false,
+        "block": 1,
+        "pause": 1650,
+        "label": null,
+        "submitted": false,
+        "record": null,
+        "passed": null,
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 392,
+              "y": 560
+            },
+            "tokens": 991,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 650,
+              "y": 437
+            },
+            "tokens": 985,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 977,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 977,
+            "frame": "d4c5b1765db28bf5b10064a27227271f99fa62a1a060a387d21f73bb6e4a0900",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 120,
+              "y": 293
+            },
+            "tokens": 985,
+            "frame": "9e0065c0d6b4b142a104f1d4c9bd7f1a8f3db21783a0bd256df99aac0592f9ec",
+            "target": {
+              "id": "btn-label",
+              "disabled": false
+            },
+            "clicked": [
+              "btn-label"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 655,
+              "y": 451
+            },
+            "tokens": 985,
+            "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 133,
+              "y": 393
+            },
+            "tokens": 985,
+            "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+            "target": {
+              "id": "btn-maps",
+              "disabled": false
+            },
+            "clicked": [
+              "btn-maps"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 652,
+              "y": 428
+            },
+            "tokens": 985,
+            "frame": "d4773a12399b3e5bc251358442776b5d7fc47d0b34281e57b7ef6dbdc28ff930",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 140,
+              "y": 392
+            },
+            "tokens": 985,
+            "frame": "c6bf8c422260e69b1e0f1d2538e009a15c9390835bd9bcb0269e67e49a1cf69e",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 128,
+              "y": 386
+            },
+            "tokens": 985,
+            "frame": "c6bf8c422260e69b1e0f1d2538e009a15c9390835bd9bcb0269e67e49a1cf69e",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 133,
+              "y": 380
+            },
+            "tokens": 985,
+            "frame": "c6bf8c422260e69b1e0f1d2538e009a15c9390835bd9bcb0269e67e49a1cf69e",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 128,
+              "y": 391
+            },
+            "tokens": 985,
+            "frame": "c6bf8c422260e69b1e0f1d2538e009a15c9390835bd9bcb0269e67e49a1cf69e",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 7,
+        "model": "deepseek-v4.1-flash-1214",
+        "history": true,
+        "block": 1,
+        "pause": 1650,
+        "label": null,
+        "submitted": true,
+        "record": "054e6b5508cbeb4795c474fd70ae949df8b1cfe0cc308ef88263550c02917b7f",
+        "passed": [
+          "S3",
+          "S6"
+        ],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 390,
+              "y": 560
+            },
+            "tokens": 991,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 438
+            },
+            "tokens": 1004,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 1008,
+            "frame": "72ea8d6e40f2915a756b176f7ddf099bcd54d1a8796b23b72ccead2c20362f28",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 290
+            },
+            "tokens": 1021,
+            "frame": "86b1931502a860498e9ca2a05711a52bbff6c92854486c79005498dcc783043b",
+            "target": {
+              "id": "btn-label",
+              "disabled": false
+            },
+            "clicked": [
+              "btn-label"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 390
+            },
+            "tokens": 1033,
+            "frame": "3098392a43a2f47b002e25d863e60d05c50660573102771810118cc081fa7799",
+            "target": {
+              "id": "modal-area",
+              "disabled": false
+            },
+            "clicked": [
+              "modal-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 438
+            },
+            "tokens": 1045,
+            "frame": "ae2c7af344ce66f27f7e4284bab24de88600dfdd0adb7c5212186c23bc345045",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "wait"
+            },
+            "tokens": 1049,
+            "frame": "f9aa769efb47215972b5cc0411082d9186bc99b976de05ec98c3886812a87c86",
+            "target": {
+              "id": "wait"
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 803,
+              "y": 870
+            },
+            "tokens": 1062,
+            "frame": "f9aa769efb47215972b5cc0411082d9186bc99b976de05ec98c3886812a87c86",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      }
+    ]
+  },
+  "pace": {
+    "study": "eds-pace-20261220",
+    "protocol": "Exploratory timing test after four Qwen4-Max turn-three submissions. Two paired blocks in reverse order. Full prior actions, Area procedure, identical wording omitting pause duration in both arms. Change only the fixed wait after the second action from 1.65 to 8 seconds. Keep 1.65 seconds elsewhere. No state-based trigger. Primary outcome: Label activated as the third action. Also measure visible and active Label at capture, third-action submission, composite display and submitted success. Other limits identical to the history test.",
+    "settings": {
+      "qwen4-max": {
+        "enable_thinking": false,
+        "max_tokens": 192
+      }
+    },
+    "control": "999963b49b14caff25d1fb276638af0036a8e32c12ccae02a57190089e1562ee",
+    "upstream": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+    "seed": 622,
+    "prompt": "Operate the simulated EDS instrument using only screenshots. The workbench has already started the run. Do not restart or navigate away. Task: Select Area analysis. Inspect the labelled spectrum, open Maps, select Elements of Interest and display the composite map. Stop with the composite displayed and submit in the outer workbench. Do not use Retake or switch to Point analysis.\nClick Submit and check in the outer workbench when the required output is displayed. Choose one action per turn. Return only JSON, either {\"action\":\"click\",\"x\":100,\"y\":200} or {\"action\":\"wait\"}. Coordinates must be integers on a normalized 0 to 1000 grid on each axis. Top left (0,0), bottom right (1000,1000). At most 12 actions.\nProcedural notes:\nIn the main sample view choose AREA ANALYSIS. After the spectrum appears, click LABEL. Choose MAPS, then ELEMENTS OF INTEREST, then COMPOSITE. Whenever a tutorial dialog blocks the screen, close it with its X before continuing. Recheck that the intended control actually took effect. Keep the composite map displayed and submit without returning to the sample view.",
+    "plan_sha256": "fae758206a49e1129c75b3217f1c2dde85050dd447299cfda1218c5b15e54de2",
+    "runs": [
+      {
+        "cell": 0,
+        "model": "qwen4-max",
+        "history": true,
+        "block": 0,
+        "pause": 1650,
+        "label": {
+          "visible": true,
+          "enabled": false,
+          "topmost": false
+        },
+        "submitted": true,
+        "record": "fdc1e6845de6527f4180833e8cbe6fc29eab31f3b2613f7e4e72b6e35b83ac67",
+        "passed": [
+          "S3"
+        ],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 390,
+              "y": 561
+            },
+            "tokens": 1425,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1441,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 779,
+              "y": 256
+            },
+            "tokens": 1457,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "controls-right",
+              "disabled": false
+            },
+            "clicked": [
+              "controls-right"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 389
+            },
+            "tokens": 1473,
+            "frame": "3bbd2351913b58d00060305a68e6a11652472594e954af1bbd8be04a7396fff7",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 290
+            },
+            "tokens": 1489,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-label",
+              "disabled": false
+            },
+            "clicked": [
+              "btn-label"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 454
+            },
+            "tokens": 1505,
+            "frame": "e320c114ea9c1f07cf31614ad4c9e735e6f131ad2f0a52aaaa21638fb7663a4f",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 439
+            },
+            "tokens": 1521,
+            "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+            "target": {
+              "id": "btn-elements",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 491
+            },
+            "tokens": 1537,
+            "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+            "target": {
+              "id": "btn-composite",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 872
+            },
+            "tokens": 1553,
+            "frame": "f69d37aaa8211eb4e07ad4396ee992a0ee00fa3b057da46f820f9ec86654a034",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 1,
+        "model": "qwen4-max",
+        "history": true,
+        "block": 0,
+        "pause": 8000,
+        "label": {
+          "visible": true,
+          "enabled": true,
+          "topmost": true
+        },
+        "submitted": true,
+        "record": "111ee4d2170ac1ea78ffadb509f609cd3e04f54c12ac56d1c9b1fb6d694482bf",
+        "passed": [],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 391,
+              "y": 561
+            },
+            "tokens": 1425,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1441,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 390
+            },
+            "tokens": 1457,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 340
+            },
+            "tokens": 1473,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-semiquant",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 440
+            },
+            "tokens": 1489,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-elements",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 490
+            },
+            "tokens": 1505,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-composite",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 872
+            },
+            "tokens": 1521,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 2,
+        "model": "qwen4-max",
+        "history": true,
+        "block": 1,
+        "pause": 8000,
+        "label": {
+          "visible": true,
+          "enabled": true,
+          "topmost": true
+        },
+        "submitted": false,
+        "record": null,
+        "passed": null,
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 391,
+              "y": 561
+            },
+            "tokens": 1425,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 651,
+              "y": 437
+            },
+            "tokens": 1441,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 127,
+              "y": 389
+            },
+            "tokens": 1457,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 127,
+              "y": 389
+            },
+            "tokens": 1473,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 127,
+              "y": 389
+            },
+            "tokens": 1489,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 127,
+              "y": 389
+            },
+            "tokens": 1505,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 389
+            },
+            "tokens": 1521,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 389
+            },
+            "tokens": 1537,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 389
+            },
+            "tokens": 1553,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 389
+            },
+            "tokens": 1569,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 389
+            },
+            "tokens": 1585,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 125,
+              "y": 389
+            },
+            "tokens": 1601,
+            "frame": "fcd971c5c7e1b11702c8067a71958786ca7d4a6f17f6f0113a2ff8972c3afac8",
+            "target": {
+              "id": "btn-maps",
+              "disabled": true
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      },
+      {
+        "cell": 3,
+        "model": "qwen4-max",
+        "history": true,
+        "block": 1,
+        "pause": 1650,
+        "label": {
+          "visible": true,
+          "enabled": false,
+          "topmost": false
+        },
+        "submitted": true,
+        "record": "6f72f0aa9906c18dd5d6c8ea39d9a95e8dff1de971d1574a746b442c1ef0c574",
+        "passed": [],
+        "success": false,
+        "turns": [
+          {
+            "action": {
+              "action": "click",
+              "x": 391,
+              "y": 562
+            },
+            "tokens": 1425,
+            "frame": "403e8f9aa6578265501933ee651db786694b1addb9a8f11c079a899ce13389e9",
+            "target": {
+              "id": "area-btn",
+              "disabled": false
+            },
+            "clicked": [
+              "area-btn"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 650,
+              "y": 437
+            },
+            "tokens": 1441,
+            "frame": "dbfc8eeb7350268bfb1dda0060dd2b9195793930555bb9f77091eb778c4e3709",
+            "target": {
+              "id": "close-area",
+              "disabled": false
+            },
+            "clicked": [
+              "close-area"
+            ],
+            "title": "BSE Image",
+            "image": false
+          },
+          {
+            "action": {
+              "action": "click",
+              "x": 807,
+              "y": 872
+            },
+            "tokens": 1457,
+            "frame": "0d485d3b3c2dc3d10dc9670711de3af751236ccb629f21551de764cc10ae7ff4",
+            "target": {
+              "id": "instrument-submit",
+              "disabled": false
+            },
+            "clicked": [],
+            "title": "BSE Image",
+            "image": false
+          }
+        ]
+      }
+    ]
+  }
+}

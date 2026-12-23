@@ -1,0 +1,112 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "35c64f2b2c2965169fe9d2072576523cbeae69aad0c8fae5509aee7b42ebfa3e",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "Skydive-Freefall-v0.4.2",
+    "trial_kind": "agent_trial",
+    "assistance": "original AutoBio controller and motion-planner skills",
+    "interface_level": "high-level controller skills",
+    "official_skydive": false,
+    "official_client": false,
+    "service": "OpenAI Skydive",
+    "client": "colonelpanic8/freefall",
+    "client_version": "v0.4.2",
+    "model": "not exposed by service"
+  },
+  "project": "AutoBio",
+  "task": "pipette",
+  "seed": 17,
+  "interface": "screen UI / original high-level controller skills",
+  "sim_s": 14.23,
+  "native_success": true,
+  "sealed": true,
+  "actions": 9,
+  "budget": 20,
+  "history": [
+    {
+      "action": "approach_tube",
+      "before_sim_s": 0.002,
+      "after_sim_s": 3.234,
+      "wall_s": 4.3076,
+      "native_success": false
+    },
+    {
+      "action": "grip_tube",
+      "before_sim_s": 3.234,
+      "after_sim_s": 3.834,
+      "wall_s": 0.1835,
+      "native_success": false
+    },
+    {
+      "action": "present_tube",
+      "before_sim_s": 3.834,
+      "after_sim_s": 5.48,
+      "wall_s": 0.6138,
+      "native_success": false
+    },
+    {
+      "action": "align_pipette",
+      "before_sim_s": 5.48,
+      "after_sim_s": 8.47,
+      "wall_s": 4.757,
+      "native_success": false
+    },
+    {
+      "action": "press_plunger",
+      "before_sim_s": 8.47,
+      "after_sim_s": 8.77,
+      "wall_s": 0.1071,
+      "native_success": false
+    },
+    {
+      "action": "lower_tip",
+      "before_sim_s": 8.77,
+      "after_sim_s": 9.97,
+      "wall_s": 0.4855,
+      "native_success": false
+    },
+    {
+      "action": "aspirate",
+      "before_sim_s": 9.97,
+      "after_sim_s": 13.17,
+      "wall_s": 1.1411,
+      "native_success": false
+    },
+    {
+      "action": "withdraw_tip",
+      "before_sim_s": 13.17,
+      "after_sim_s": 14.23,
+      "wall_s": 0.4751,
+      "native_success": true
+    },
+    {
+      "action": "submit",
+      "before_sim_s": 14.23,
+      "after_sim_s": 14.23,
+      "wall_s": 0.0,
+      "native_success": true
+    }
+  ],
+  "below_liquid": true,
+  "liquid_drawn": true,
+  "run_id": "c53abc0d-1a6c-4a20-9383-50123a177fbe",
+  "implementation_sha256": "74ccbffac2d8526604d185f6ebd912d35508f90ff424a51c96f5cbc9f2524f24",
+  "evaluation": {
+    "goal_prompt_file": "./prompts/skydive-autobio-pipette.txt",
+    "human_interventions_during_run": 0,
+    "input_route": "screen video and mouse clicks only",
+    "original_record_sha256": "cc48385a2232fcc0e447a852a670cd3ad5d579792ae40306c9dfca8a03bd0016",
+    "raw_trace_sha256": "a229bd300c4374f77fcdbbcde4e2dae68e16fca9c96fa60e30b242a190509964",
+    "client_session_elapsed_s": 24.266,
+    "timing_scope": "client launch through evaluator shutdown; includes stop/recording teardown; task wall time not separately recorded",
+    "task_wall_s": null,
+    "limitations": [
+      "Original high-level controller skills, not Cartesian direction control",
+      "One trial at seed 17",
+      "Simulation advances during actions; no continuous-world realtime claim",
+      "Original checker tests immersion, plunger release and withdrawal, not a specified aspirated volume"
+    ]
+  }
+}

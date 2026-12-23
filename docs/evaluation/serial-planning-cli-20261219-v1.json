@@ -1,0 +1,118 @@
+{
+  "schema": "skydivetolab.paired-planning-plan.v1",
+  "study": "serial-planning-cli-20261219-v1",
+  "frozen_at": "2026-12-19T03:29:54.413759+00:00",
+  "planned_cells": 12,
+  "cohort_plan_sha256": {
+    "browser-serial-direct-cli-20261219-v3": "0e46b726804d3ab9dcd4f420f843eeb7c052ea3e038a538173bce0e12d300e4f",
+    "browser-serial-plan-act-cli-20261219-v1": "3bfa36211d834f970a776a43803b2aaa834b6c53396a6c6a7195155ed15d65d8"
+  },
+  "cells": [
+    {
+      "cohort": "browser-serial-direct-cli-20261219-v3",
+      "task": "serial",
+      "model": "gpt-5.6-sol",
+      "seed": 601
+    },
+    {
+      "cohort": "browser-serial-plan-act-cli-20261219-v1",
+      "task": "serial",
+      "model": "gpt-5.6-sol",
+      "seed": 601
+    },
+    {
+      "cohort": "browser-serial-plan-act-cli-20261219-v1",
+      "task": "serial",
+      "model": "gpt-5.6-terra",
+      "seed": 601
+    },
+    {
+      "cohort": "browser-serial-direct-cli-20261219-v3",
+      "task": "serial",
+      "model": "gpt-5.6-terra",
+      "seed": 601
+    },
+    {
+      "cohort": "browser-serial-direct-cli-20261219-v3",
+      "task": "serial",
+      "model": "gpt-5.6-terra",
+      "seed": 602
+    },
+    {
+      "cohort": "browser-serial-plan-act-cli-20261219-v1",
+      "task": "serial",
+      "model": "gpt-5.6-terra",
+      "seed": 602
+    },
+    {
+      "cohort": "browser-serial-plan-act-cli-20261219-v1",
+      "task": "serial",
+      "model": "gpt-5.6-sol",
+      "seed": 602
+    },
+    {
+      "cohort": "browser-serial-direct-cli-20261219-v3",
+      "task": "serial",
+      "model": "gpt-5.6-sol",
+      "seed": 602
+    },
+    {
+      "cohort": "browser-serial-plan-act-cli-20261219-v1",
+      "task": "serial",
+      "model": "gpt-5.6-sol",
+      "seed": 603
+    },
+    {
+      "cohort": "browser-serial-direct-cli-20261219-v3",
+      "task": "serial",
+      "model": "gpt-5.6-sol",
+      "seed": 603
+    },
+    {
+      "cohort": "browser-serial-direct-cli-20261219-v3",
+      "task": "serial",
+      "model": "gpt-5.6-terra",
+      "seed": 603
+    },
+    {
+      "cohort": "browser-serial-plan-act-cli-20261219-v1",
+      "task": "serial",
+      "model": "gpt-5.6-terra",
+      "seed": 603
+    }
+  ],
+  "order": "Deterministic alternating model/condition order; three direct-first and three planner-first pairs overall, not randomized.",
+  "primary": "Submitted complete serial-v2 endpoint, route and freshness success; unsubmitted is scored failure, infrastructure is unknown.",
+  "secondary": [
+    "Per-seed paired submitted time where both submit",
+    "Total policy requests including planning",
+    "Planner and worker request counts",
+    "Route/freshness decomposition"
+  ],
+  "planner": "Initial screenshot plan, then one update after every eight successfully dispatched UI actions. Each call consumes one shared request. Invalid plan consumes request and keeps previous plan, no immediate retry.",
+  "development": {
+    "seed": 600,
+    "excluded_from_agent_results": true,
+    "attempts": [
+      {
+        "id": "20261219T032752-serial-r1-227e29",
+        "model_requests": 0,
+        "status": "wrong local FFmpeg path before inference"
+      },
+      {
+        "id": "20261219T032822-serial-r1-cff83f",
+        "model_requests": 3,
+        "planner_requests": 1,
+        "worker_requests": 2,
+        "status": "successful dispatch smoke check, stopped at prespecified three-request development cap"
+      }
+    ]
+  },
+  "first_planning_demo_cell": {
+    "model": "gpt-5.6-sol",
+    "seed": 601,
+    "condition": "plan-act"
+  },
+  "whole_trial_retries": 0,
+  "stop_rule": "Stop on infrastructure, duplicate, active or implementation mismatch. Preserve all outcomes. Continuation after infrastructure requires a separate evaluator audit."
+}

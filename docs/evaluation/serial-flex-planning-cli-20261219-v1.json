@@ -1,0 +1,112 @@
+{
+  "schema": "skydivetolab.paired-planning-plan.v1",
+  "study": "serial-flex-planning-cli-20261219-v1",
+  "frozen_at": "2026-12-19T05:10:28.922371+00:00",
+  "planned_cells": 12,
+  "order": "Deterministic alternating model/condition order; three direct-first and three planner-first pairs overall, not randomized.",
+  "primary": "Submitted complete adaptive-serial-v1 endpoint, route and freshness success; unsubmitted is scored failure, infrastructure is unknown.",
+  "secondary": [
+    "Per-seed paired submitted time where both submit",
+    "Total policy requests including planning",
+    "Planner and worker request counts",
+    "Route/freshness decomposition"
+  ],
+  "planner": "Initial screenshot plan, then one update after every eight successfully dispatched UI actions. Each call consumes one shared request. Invalid plan consumes request and keeps previous plan, no immediate retry.",
+  "first_planning_demo_cell": {
+    "model": "gpt-5.6-sol",
+    "seed": 701,
+    "condition": "plan-act"
+  },
+  "whole_trial_retries": 0,
+  "stop_rule": "Stop on infrastructure, duplicate, active or implementation mismatch. Preserve all outcomes. Continuation after infrastructure requires a separate evaluator audit.",
+  "cohort_plan_sha256": {
+    "browser-serial-flex-direct-cli-20261219-v1": "d61f0f08d1106f163699238712b5f2c50f9e2e4f9b319ade04b97e82191adecf",
+    "browser-serial-flex-plan-act-cli-20261219-v1": "b411ce884336f1f10f18d04e6dc68cf743695b1591cfb07bb056b3235c40a2b4"
+  },
+  "cells": [
+    {
+      "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-sol",
+      "seed": 701
+    },
+    {
+      "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-sol",
+      "seed": 701
+    },
+    {
+      "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-terra",
+      "seed": 701
+    },
+    {
+      "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-terra",
+      "seed": 701
+    },
+    {
+      "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-terra",
+      "seed": 702
+    },
+    {
+      "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-terra",
+      "seed": 702
+    },
+    {
+      "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-sol",
+      "seed": 702
+    },
+    {
+      "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-sol",
+      "seed": 702
+    },
+    {
+      "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-sol",
+      "seed": 703
+    },
+    {
+      "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-sol",
+      "seed": 703
+    },
+    {
+      "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-terra",
+      "seed": 703
+    },
+    {
+      "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+      "task": "serial-flex",
+      "model": "gpt-5.6-terra",
+      "seed": 703
+    }
+  ],
+  "development": {
+    "seed": 700,
+    "excluded_from_agent_results": true,
+    "scripted_controls": 6,
+    "webpage_control": "13 actions, 150 simulated seconds; pass; direct ordinary UI input, not an agent trial",
+    "smoke_attempt": "20261219T050756-serial-flex-r1-c046d9",
+    "smoke_requests": 3,
+    "smoke_planner_requests": 1,
+    "smoke_worker_requests": 2,
+    "smoke_status": "unsubmitted at declared cap; harness_validation only"
+  },
+  "pre_inference_metadata_correction": "Before any formal cell, corrected template-only primary task label and first-demo seed 601 to 701. Cohort definitions, settings, source hashes and ordered cells unchanged. No formal attempt existed at correction."
+}

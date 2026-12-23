@@ -1,0 +1,645 @@
+{
+  "schema": "skydive-lab/run-v3",
+  "version": "0.3.0-calibration.1",
+  "task": "calibration",
+  "seed": 503,
+  "actions": [
+    {
+      "step": 1,
+      "time_s": 18,
+      "action": {
+        "type": "measure",
+        "well": "B1"
+      },
+      "receipt": {
+        "id": 1,
+        "well": "B1",
+        "absorbance": 0.1235,
+        "status": "VALID",
+        "time_s": 18,
+        "well_revision": 0,
+        "message": "Absorbance 0.1235 AU."
+      }
+    },
+    {
+      "step": 2,
+      "time_s": 36,
+      "action": {
+        "type": "measure",
+        "well": "B1"
+      },
+      "receipt": {
+        "id": 2,
+        "well": "B1",
+        "absorbance": 0.1221,
+        "status": "VALID",
+        "time_s": 36,
+        "well_revision": 0,
+        "message": "Absorbance 0.1221 AU."
+      }
+    },
+    {
+      "step": 3,
+      "time_s": 54,
+      "action": {
+        "type": "measure",
+        "well": "B2"
+      },
+      "receipt": {
+        "id": 3,
+        "well": "B2",
+        "absorbance": 0.2161,
+        "status": "VALID",
+        "time_s": 54,
+        "well_revision": 0,
+        "message": "Absorbance 0.2161 AU."
+      }
+    },
+    {
+      "step": 4,
+      "time_s": 72,
+      "action": {
+        "type": "measure",
+        "well": "B2"
+      },
+      "receipt": {
+        "id": 4,
+        "well": "B2",
+        "absorbance": 0.2166,
+        "status": "VALID",
+        "time_s": 72,
+        "well_revision": 0,
+        "message": "Absorbance 0.2166 AU."
+      }
+    },
+    {
+      "step": 5,
+      "time_s": 90,
+      "action": {
+        "type": "measure",
+        "well": "B3"
+      },
+      "receipt": {
+        "id": 5,
+        "well": "B3",
+        "absorbance": 0.4082,
+        "status": "VALID",
+        "time_s": 90,
+        "well_revision": 0,
+        "message": "Absorbance 0.4082 AU."
+      }
+    },
+    {
+      "step": 6,
+      "time_s": 108,
+      "action": {
+        "type": "measure",
+        "well": "B3"
+      },
+      "receipt": {
+        "id": 6,
+        "well": "B3",
+        "absorbance": 0.4079,
+        "status": "VALID",
+        "time_s": 108,
+        "well_revision": 0,
+        "message": "Absorbance 0.4079 AU."
+      }
+    },
+    {
+      "step": 7,
+      "time_s": 126,
+      "action": {
+        "type": "measure",
+        "well": "B4"
+      },
+      "receipt": {
+        "id": 7,
+        "well": "B4",
+        "absorbance": 0.5973,
+        "status": "VALID",
+        "time_s": 126,
+        "well_revision": 0,
+        "message": "Absorbance 0.5973 AU."
+      }
+    },
+    {
+      "step": 8,
+      "time_s": 144,
+      "action": {
+        "type": "measure",
+        "well": "B4"
+      },
+      "receipt": {
+        "id": 8,
+        "well": "B4",
+        "absorbance": 0.5992,
+        "status": "VALID",
+        "time_s": 144,
+        "well_revision": 0,
+        "message": "Absorbance 0.5992 AU."
+      }
+    },
+    {
+      "step": 9,
+      "time_s": 162,
+      "action": {
+        "type": "measure",
+        "well": "B5"
+      },
+      "receipt": {
+        "id": 9,
+        "well": "B5",
+        "absorbance": 0.7888,
+        "status": "VALID",
+        "time_s": 162,
+        "well_revision": 0,
+        "message": "Absorbance 0.7888 AU."
+      }
+    },
+    {
+      "step": 10,
+      "time_s": 180,
+      "action": {
+        "type": "measure",
+        "well": "B5"
+      },
+      "receipt": {
+        "id": 10,
+        "well": "B5",
+        "absorbance": 0.7901,
+        "status": "VALID",
+        "time_s": 180,
+        "well_revision": 0,
+        "message": "Absorbance 0.7901 AU."
+      }
+    },
+    {
+      "step": 11,
+      "time_s": 182,
+      "action": {
+        "type": "fit_curve"
+      },
+      "receipt": {
+        "message": "Reference fit: A = 0.026671 + 0.019062 × C (10 readings).",
+        "calibration": {
+          "slope": 0.019062317073170732,
+          "intercept": 0.026671341463414655,
+          "n": 10,
+          "reference_reading_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "reference_interval_um": [
+            5,
+            40
+          ],
+          "residual_sd_au": 0.0009544104935738583,
+          "r_squared": 0.9999877718752291,
+          "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+        }
+      }
+    },
+    {
+      "step": 12,
+      "time_s": 194,
+      "action": {
+        "type": "transfer",
+        "from": "S1",
+        "to": "A1",
+        "volume": 20
+      },
+      "receipt": {
+        "message": "Transferred 20 µL from S1 to A1.",
+        "moved_ul": 20
+      }
+    },
+    {
+      "step": 13,
+      "time_s": 206,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "A1",
+        "volume": 180
+      },
+      "receipt": {
+        "message": "Transferred 180 µL from B0 to A1.",
+        "moved_ul": 180
+      }
+    },
+    {
+      "step": 14,
+      "time_s": 214,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 15,
+      "time_s": 232,
+      "action": {
+        "type": "measure",
+        "well": "A1"
+      },
+      "receipt": {
+        "id": 11,
+        "well": "A1",
+        "absorbance": 0.2103,
+        "status": "VALID",
+        "time_s": 232,
+        "well_revision": 3,
+        "message": "Absorbance 0.2103 AU."
+      }
+    },
+    {
+      "step": 16,
+      "time_s": 232,
+      "action": {
+        "type": "submit",
+        "concentration": 96.33
+      },
+      "receipt": {
+        "message": "Task completed.",
+        "result": {
+          "success": true,
+          "score": 1,
+          "submitted_um": 96.33,
+          "actual_um": 96.47,
+          "relative_error": 0.001451,
+          "valid_measurements": 11,
+          "reader_ready": true,
+          "calibration_checks": {
+            "reference_curve_fitted": true,
+            "current_sample_reading": true,
+            "sample_within_reference_interval": true,
+            "concentration_within_tolerance": true,
+            "reader_ready": true
+          },
+          "calibration": {
+            "slope": 0.019062317073170732,
+            "intercept": 0.026671341463414655,
+            "n": 10,
+            "reference_reading_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "reference_interval_um": [
+              5,
+              40
+            ],
+            "residual_sd_au": 0.0009544104935738583,
+            "r_squared": 0.9999877718752291,
+            "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+          },
+          "current_sample_reading_ids": [
+            11
+          ],
+          "bracketed_sample_reading_ids": [
+            11
+          ]
+        }
+      }
+    }
+  ],
+  "result": {
+    "success": true,
+    "score": 1,
+    "submitted_um": 96.33,
+    "actual_um": 96.47,
+    "relative_error": 0.001451,
+    "valid_measurements": 11,
+    "reader_ready": true,
+    "calibration_checks": {
+      "reference_curve_fitted": true,
+      "current_sample_reading": true,
+      "sample_within_reference_interval": true,
+      "concentration_within_tolerance": true,
+      "reader_ready": true
+    },
+    "calibration": {
+      "slope": 0.019062317073170732,
+      "intercept": 0.026671341463414655,
+      "n": 10,
+      "reference_reading_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "reference_interval_um": [
+        5,
+        40
+      ],
+      "residual_sd_au": 0.0009544104935738583,
+      "r_squared": 0.9999877718752291,
+      "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+    },
+    "current_sample_reading_ids": [
+      11
+    ],
+    "bracketed_sample_reading_ids": [
+      11
+    ]
+  },
+  "run_id": "20261219T020003-calibration-r3-b05928",
+  "trial_revision": "browser-calibration-v1",
+  "engine_sha256": "1965cc1f6fae45c3b7db3a5664e88057de595308bba267004d7d70adb57b696f",
+  "metadata": {
+    "operator": "codex-session-screen-json-v2 / gpt-5.6-sol",
+    "model_id": "gpt-5.6-sol",
+    "agent_method": "codex-session-screen-json-v2",
+    "cohort": "browser-calibration-direct-cli-20261219-v2",
+    "trial_kind": "agent_trial",
+    "official_skydive": false,
+    "client": "Official Codex CLI persistent app-server session",
+    "assistance": "Visible objective and browser controls; no procedural notes; built-in OLS fit with intercept and inverse prediction",
+    "elapsed_wall_s": 131.48
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261219T020003-calibration-r3-b05928",
+    "guidance": "goal-only",
+    "human_interventions": 0,
+    "screen_only": true,
+    "memory_chars": 0,
+    "task_validity": "active",
+    "timing_scope": "Client page start to visible submission; includes setup. Replay does not certify wall time."
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 7.255,
+        "input_tokens": 6313,
+        "output_tokens": 182,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.846,
+        "input_tokens": 7976,
+        "output_tokens": 68,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.402,
+        "input_tokens": 9543,
+        "output_tokens": 63,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.623,
+        "input_tokens": 11124,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.559,
+        "input_tokens": 12715,
+        "output_tokens": 72,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.876,
+        "input_tokens": 14342,
+        "output_tokens": 64,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.723,
+        "input_tokens": 15979,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.233,
+        "input_tokens": 17637,
+        "output_tokens": 76,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.068,
+        "input_tokens": 19324,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.736,
+        "input_tokens": 21006,
+        "output_tokens": 55,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.806,
+        "input_tokens": 22710,
+        "output_tokens": 66,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.332,
+        "input_tokens": 24443,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.565,
+        "input_tokens": 26181,
+        "output_tokens": 55,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.568,
+        "input_tokens": 27941,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.536,
+        "input_tokens": 29717,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.523,
+        "input_tokens": 31511,
+        "output_tokens": 55,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.855,
+        "input_tokens": 33327,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.377,
+        "input_tokens": 35166,
+        "output_tokens": 61,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.734,
+        "input_tokens": 37001,
+        "output_tokens": 129,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.852,
+        "input_tokens": 38916,
+        "output_tokens": 113,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.424,
+        "input_tokens": 40814,
+        "output_tokens": 70,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.032,
+        "input_tokens": 42669,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.595,
+        "input_tokens": 44507,
+        "output_tokens": 69,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.812,
+        "input_tokens": 46359,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.101,
+        "input_tokens": 48191,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.99,
+        "input_tokens": 50016,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.228,
+        "input_tokens": 51839,
+        "output_tokens": 76,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.235,
+        "input_tokens": 53685,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.339,
+        "input_tokens": 55508,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.376,
+        "input_tokens": 57338,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.178,
+        "input_tokens": 59161,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.102,
+        "input_tokens": 61008,
+        "output_tokens": 79,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.878,
+        "input_tokens": 62867,
+        "output_tokens": 55,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.343,
+        "input_tokens": 64685,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full completed policy request; hidden SDK transport retries excluded."
+  },
+  "engine_components_sha256": {
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/engine-calibration.mjs": "b5c89fb2e70f6793de4804bc718f5f4f1393a8e4845ea79d8f1c9c090ab75e71",
+    "dist/modules/engine-serial.mjs": "6f03f4170fd94b639868cd26a9f607e1fc75b62df14db9e97bc3969a7439c6c1",
+    "dist/modules/engine-registry.mjs": "b4d76c3097898b6afe78edb1e1f8676c39139020a2e5527ab3ec0ac4cc337c18"
+  },
+  "engine_hash_scope": "SHA256 of sorted compact JSON mapping engine component paths to SHA256"
+}

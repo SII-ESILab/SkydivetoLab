@@ -1,0 +1,22 @@
+{
+  "schema": "skydivetolab.figure-provenance.v1",
+  "study": "calibration-memory-cli-20261219-v2",
+  "sources": [
+    {
+      "cohort": "browser-calibration-direct-cli-20261219-v2",
+      "sha256": "9af3b4b886da94b874848b49c69eb77a792c3b97f6b2a30cd4bd106f1f317c30",
+      "review_sha256": "2b5a8bd7f81b45d97dbc5e7a4229d87ec806f1b723650c8dcef27462b63c470c",
+      "evaluated_implementation_commit": "311cef3c30feb72157774a37211efb6658ee3686"
+    },
+    {
+      "cohort": "browser-calibration-memory-cli-20261219-v2",
+      "sha256": "4bd19854638a3f2bb2ac0e6620060c27ab7a4e3b903754efd85caf6dd28f5991",
+      "review_sha256": "90a2c381e0e74801458019a82be2168450f162809c6bfdbecacd4fe61c6bab62",
+      "evaluated_implementation_commit": "311cef3c30feb72157774a37211efb6658ee3686"
+    }
+  ],
+  "master_plan_sha256": "4865fb9473f8e1ea7f55d7c10d448b45398a4d0525294c4192d3af22709b84aa",
+  "generator_sha256": "78b3f3347a0aba49ec813c321f85fe0a87ff5b078224d240839f245cd9cc9cdc",
+  "image_sha256": "e0a58ff02cd3954d3ff782027c5d7c9158818079e250246d633cb02be7235e19",
+  "scope": "Known-task exploratory matched seeds; both methods retain conversation and built-in OLS assistance. Not ScienceCUA or a model ranking."
+}

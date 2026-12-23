@@ -1,0 +1,413 @@
+{
+ "plan_sha256": "6aec898d8b320f8fa23655cca8d8155b772917e9ba19cf9bacaa6ad35b5e7037",
+ "rows": [
+  {
+   "model": "glm-5.4",
+   "task": "transfer",
+   "scene": 242,
+   "row": 2,
+   "skill": "release_tube",
+   "camera": "15e911a5f6291227e7527c30a96f1722deaa67d9d3c0d5d64d2654a746ef8728",
+   "panel": "bc159f60a3931d32e6347d374cae408b336168be2d0be7acbab5fb53e15e0a69",
+   "pose": "4ec1aa29b060916336789a84869aa485b5409d3e088e387492466f00b5d4624c",
+   "sha256": "b873136527482284161fa4b355ca6dce174b33b7274395a134821b0dc3b14409",
+   "answer": {
+    "button": "B",
+    "x": 844,
+    "y": 133
+   },
+   "tokens": 1005
+  },
+  {
+   "model": "qwen4-max",
+   "task": "transfer",
+   "scene": 242,
+   "row": 8,
+   "skill": "release_tube",
+   "camera": "15e911a5f6291227e7527c30a96f1722deaa67d9d3c0d5d64d2654a746ef8728",
+   "panel": "44ae8b16ccffe4e4d06b8bf8c0de5cbe467547e0b85fc5221d9fc87afb3e5564",
+   "pose": "4ec1aa29b060916336789a84869aa485b5409d3e088e387492466f00b5d4624c",
+   "sha256": "f6ffb366a5a730bfd7ed5b121c2a6d81e2c085e4c1b3a6d96f6257ed9f0e6bf7",
+   "answer": {
+    "button": "B",
+    "x": 840,
+    "y": 826
+   },
+   "tokens": 814
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "transfer",
+   "scene": 242,
+   "row": 2,
+   "skill": "release_tube",
+   "camera": "15e911a5f6291227e7527c30a96f1722deaa67d9d3c0d5d64d2654a746ef8728",
+   "panel": "bc159f60a3931d32e6347d374cae408b336168be2d0be7acbab5fb53e15e0a69",
+   "pose": "4ec1aa29b060916336789a84869aa485b5409d3e088e387492466f00b5d4624c",
+   "sha256": "b873136527482284161fa4b355ca6dce174b33b7274395a134821b0dc3b14409",
+   "answer": {
+    "button": "B",
+    "x": 745,
+    "y": 222
+   },
+   "tokens": 561
+  },
+  {
+   "model": "qwen4-max",
+   "task": "unscrew",
+   "scene": 241,
+   "row": 2,
+   "skill": "unscrew_cap",
+   "camera": "cd044599ad4076280b3ee9d2729de1f0f04ced9caac5fdd9e59fb266b90c1738",
+   "panel": "8818c9ff86eb28fa460dd06bd82f0a4936e603fb17dc79b394f9608e8703b3b9",
+   "pose": "b0bb36970df87e47e10ad3a7afd1527c34654eb0c75704c6ed74e5cbb491d93f",
+   "sha256": "f5c0725e80129f7edc161ceccd43141215206891b8353fd19d6262d0a254839f",
+   "answer": {
+    "button": "B",
+    "x": 838,
+    "y": 207
+   },
+   "tokens": 815
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "unscrew",
+   "scene": 241,
+   "row": 8,
+   "skill": "unscrew_cap",
+   "camera": "cd044599ad4076280b3ee9d2729de1f0f04ced9caac5fdd9e59fb266b90c1738",
+   "panel": "1f78bc974fddd03065a90f3c89eaaf0c3342022b5bd8f20b5dbb7b8ee6a08127",
+   "pose": "b0bb36970df87e47e10ad3a7afd1527c34654eb0c75704c6ed74e5cbb491d93f",
+   "sha256": "888152962f0e5d32856ef039612eb16343296abc2aeaabc8df8bfc99726cf517",
+   "answer": {
+    "button": "B",
+    "x": 817,
+    "y": 799
+   },
+   "tokens": 562
+  },
+  {
+   "model": "glm-5.4",
+   "task": "unscrew",
+   "scene": 241,
+   "row": 8,
+   "skill": "unscrew_cap",
+   "camera": "cd044599ad4076280b3ee9d2729de1f0f04ced9caac5fdd9e59fb266b90c1738",
+   "panel": "1f78bc974fddd03065a90f3c89eaaf0c3342022b5bd8f20b5dbb7b8ee6a08127",
+   "pose": "b0bb36970df87e47e10ad3a7afd1527c34654eb0c75704c6ed74e5cbb491d93f",
+   "sha256": "888152962f0e5d32856ef039612eb16343296abc2aeaabc8df8bfc99726cf517",
+   "answer": {
+    "button": "B",
+    "x": 866,
+    "y": 528
+   },
+   "tokens": 1027
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "transfer",
+   "scene": 241,
+   "row": 2,
+   "skill": "release_tube",
+   "camera": "ae166b96dbcc8fb9788eb49dda9fca7c6773545795fde93aa8e73ae2e135a90e",
+   "panel": "bc159f60a3931d32e6347d374cae408b336168be2d0be7acbab5fb53e15e0a69",
+   "pose": "3876ad1bb7439ce20fe86a0e3ed71d5b6d0e058df322b1825d34a29c79527a4c",
+   "sha256": "2b3215eff3bd2b414d4f2347552fc2fbd22cb9d2e1ecb1acb5d9ae7a3a0e4bcc",
+   "answer": {
+    "button": "B",
+    "x": 814,
+    "y": 205
+   },
+   "tokens": 561
+  },
+  {
+   "model": "glm-5.4",
+   "task": "transfer",
+   "scene": 241,
+   "row": 2,
+   "skill": "release_tube",
+   "camera": "ae166b96dbcc8fb9788eb49dda9fca7c6773545795fde93aa8e73ae2e135a90e",
+   "panel": "bc159f60a3931d32e6347d374cae408b336168be2d0be7acbab5fb53e15e0a69",
+   "pose": "3876ad1bb7439ce20fe86a0e3ed71d5b6d0e058df322b1825d34a29c79527a4c",
+   "sha256": "2b3215eff3bd2b414d4f2347552fc2fbd22cb9d2e1ecb1acb5d9ae7a3a0e4bcc",
+   "answer": {
+    "button": "B",
+    "x": 857,
+    "y": 134
+   },
+   "tokens": 1005
+  },
+  {
+   "model": "qwen4-max",
+   "task": "transfer",
+   "scene": 241,
+   "row": 8,
+   "skill": "release_tube",
+   "camera": "ae166b96dbcc8fb9788eb49dda9fca7c6773545795fde93aa8e73ae2e135a90e",
+   "panel": "44ae8b16ccffe4e4d06b8bf8c0de5cbe467547e0b85fc5221d9fc87afb3e5564",
+   "pose": "3876ad1bb7439ce20fe86a0e3ed71d5b6d0e058df322b1825d34a29c79527a4c",
+   "sha256": "b54dd592379cbc70492cb551b6399b77db5521de286d0d31f17cccbaa5e3fa0e",
+   "answer": {
+    "button": "B",
+    "x": 839,
+    "y": 827
+   },
+   "tokens": 814
+  },
+  {
+   "model": "glm-5.4",
+   "task": "unscrew",
+   "scene": 242,
+   "row": 8,
+   "skill": "unscrew_cap",
+   "camera": "ff26281106c21c2a09a990d68ed4664b4ff64ba9713701fcdb976896c57c8ab9",
+   "panel": "1f78bc974fddd03065a90f3c89eaaf0c3342022b5bd8f20b5dbb7b8ee6a08127",
+   "pose": "4fcd8dc5055c64fcce6ff0efa9bc1a66d086180e47509e62266e86b58d8ca3d0",
+   "sha256": "c707b76803e06226d8ea34e21f272a7f2a18af6e7f7a4778c153232fd3487eed",
+   "answer": {
+    "button": "B",
+    "x": 862,
+    "y": 530
+   },
+   "tokens": 1007
+  },
+  {
+   "model": "qwen4-max",
+   "task": "unscrew",
+   "scene": 242,
+   "row": 2,
+   "skill": "unscrew_cap",
+   "camera": "ff26281106c21c2a09a990d68ed4664b4ff64ba9713701fcdb976896c57c8ab9",
+   "panel": "8818c9ff86eb28fa460dd06bd82f0a4936e603fb17dc79b394f9608e8703b3b9",
+   "pose": "4fcd8dc5055c64fcce6ff0efa9bc1a66d086180e47509e62266e86b58d8ca3d0",
+   "sha256": "2b8289d305647f7073896ffc6ae1646d5af902d7d320de059ef4bdac1c324ce8",
+   "answer": {
+    "button": "B",
+    "x": 839,
+    "y": 208
+   },
+   "tokens": 815
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "unscrew",
+   "scene": 242,
+   "row": 8,
+   "skill": "unscrew_cap",
+   "camera": "ff26281106c21c2a09a990d68ed4664b4ff64ba9713701fcdb976896c57c8ab9",
+   "panel": "1f78bc974fddd03065a90f3c89eaaf0c3342022b5bd8f20b5dbb7b8ee6a08127",
+   "pose": "4fcd8dc5055c64fcce6ff0efa9bc1a66d086180e47509e62266e86b58d8ca3d0",
+   "sha256": "c707b76803e06226d8ea34e21f272a7f2a18af6e7f7a4778c153232fd3487eed",
+   "answer": {
+    "button": "B",
+    "x": 851,
+    "y": 801
+   },
+   "tokens": 562
+  },
+  {
+   "model": "qwen4-max",
+   "task": "transfer",
+   "scene": 242,
+   "row": 2,
+   "skill": "release_tube",
+   "camera": "15e911a5f6291227e7527c30a96f1722deaa67d9d3c0d5d64d2654a746ef8728",
+   "panel": "bc159f60a3931d32e6347d374cae408b336168be2d0be7acbab5fb53e15e0a69",
+   "pose": "4ec1aa29b060916336789a84869aa485b5409d3e088e387492466f00b5d4624c",
+   "sha256": "b873136527482284161fa4b355ca6dce174b33b7274395a134821b0dc3b14409",
+   "answer": {
+    "button": "B",
+    "x": 839,
+    "y": 208
+   },
+   "tokens": 814
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "transfer",
+   "scene": 242,
+   "row": 8,
+   "skill": "release_tube",
+   "camera": "15e911a5f6291227e7527c30a96f1722deaa67d9d3c0d5d64d2654a746ef8728",
+   "panel": "44ae8b16ccffe4e4d06b8bf8c0de5cbe467547e0b85fc5221d9fc87afb3e5564",
+   "pose": "4ec1aa29b060916336789a84869aa485b5409d3e088e387492466f00b5d4624c",
+   "sha256": "f6ffb366a5a730bfd7ed5b121c2a6d81e2c085e4c1b3a6d96f6257ed9f0e6bf7",
+   "answer": {
+    "button": "B",
+    "x": 823,
+    "y": 832
+   },
+   "tokens": 561
+  },
+  {
+   "model": "glm-5.4",
+   "task": "transfer",
+   "scene": 242,
+   "row": 8,
+   "skill": "release_tube",
+   "camera": "15e911a5f6291227e7527c30a96f1722deaa67d9d3c0d5d64d2654a746ef8728",
+   "panel": "44ae8b16ccffe4e4d06b8bf8c0de5cbe467547e0b85fc5221d9fc87afb3e5564",
+   "pose": "4ec1aa29b060916336789a84869aa485b5409d3e088e387492466f00b5d4624c",
+   "sha256": "f6ffb366a5a730bfd7ed5b121c2a6d81e2c085e4c1b3a6d96f6257ed9f0e6bf7",
+   "answer": {
+    "button": "B",
+    "x": 863,
+    "y": 536
+   },
+   "tokens": 1001
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "unscrew",
+   "scene": 241,
+   "row": 2,
+   "skill": "unscrew_cap",
+   "camera": "cd044599ad4076280b3ee9d2729de1f0f04ced9caac5fdd9e59fb266b90c1738",
+   "panel": "8818c9ff86eb28fa460dd06bd82f0a4936e603fb17dc79b394f9608e8703b3b9",
+   "pose": "b0bb36970df87e47e10ad3a7afd1527c34654eb0c75704c6ed74e5cbb491d93f",
+   "sha256": "f5c0725e80129f7edc161ceccd43141215206891b8353fd19d6262d0a254839f",
+   "answer": {
+    "button": "B",
+    "x": 847,
+    "y": 215
+   },
+   "tokens": 562
+  },
+  {
+   "model": "glm-5.4",
+   "task": "unscrew",
+   "scene": 241,
+   "row": 2,
+   "skill": "unscrew_cap",
+   "camera": "cd044599ad4076280b3ee9d2729de1f0f04ced9caac5fdd9e59fb266b90c1738",
+   "panel": "8818c9ff86eb28fa460dd06bd82f0a4936e603fb17dc79b394f9608e8703b3b9",
+   "pose": "b0bb36970df87e47e10ad3a7afd1527c34654eb0c75704c6ed74e5cbb491d93f",
+   "sha256": "f5c0725e80129f7edc161ceccd43141215206891b8353fd19d6262d0a254839f",
+   "answer": {
+    "button": "B",
+    "x": 858,
+    "y": 133
+   },
+   "tokens": 1006
+  },
+  {
+   "model": "qwen4-max",
+   "task": "unscrew",
+   "scene": 241,
+   "row": 8,
+   "skill": "unscrew_cap",
+   "camera": "cd044599ad4076280b3ee9d2729de1f0f04ced9caac5fdd9e59fb266b90c1738",
+   "panel": "1f78bc974fddd03065a90f3c89eaaf0c3342022b5bd8f20b5dbb7b8ee6a08127",
+   "pose": "b0bb36970df87e47e10ad3a7afd1527c34654eb0c75704c6ed74e5cbb491d93f",
+   "sha256": "888152962f0e5d32856ef039612eb16343296abc2aeaabc8df8bfc99726cf517",
+   "answer": {
+    "button": "B",
+    "x": 838,
+    "y": 826
+   },
+   "tokens": 815
+  },
+  {
+   "model": "glm-5.4",
+   "task": "transfer",
+   "scene": 241,
+   "row": 8,
+   "skill": "release_tube",
+   "camera": "ae166b96dbcc8fb9788eb49dda9fca7c6773545795fde93aa8e73ae2e135a90e",
+   "panel": "44ae8b16ccffe4e4d06b8bf8c0de5cbe467547e0b85fc5221d9fc87afb3e5564",
+   "pose": "3876ad1bb7439ce20fe86a0e3ed71d5b6d0e058df322b1825d34a29c79527a4c",
+   "sha256": "b54dd592379cbc70492cb551b6399b77db5521de286d0d31f17cccbaa5e3fa0e",
+   "answer": {
+    "button": "B",
+    "x": 863,
+    "y": 528
+   },
+   "tokens": 1001
+  },
+  {
+   "model": "qwen4-max",
+   "task": "transfer",
+   "scene": 241,
+   "row": 2,
+   "skill": "release_tube",
+   "camera": "ae166b96dbcc8fb9788eb49dda9fca7c6773545795fde93aa8e73ae2e135a90e",
+   "panel": "bc159f60a3931d32e6347d374cae408b336168be2d0be7acbab5fb53e15e0a69",
+   "pose": "3876ad1bb7439ce20fe86a0e3ed71d5b6d0e058df322b1825d34a29c79527a4c",
+   "sha256": "2b3215eff3bd2b414d4f2347552fc2fbd22cb9d2e1ecb1acb5d9ae7a3a0e4bcc",
+   "answer": {
+    "button": "B",
+    "x": 839,
+    "y": 207
+   },
+   "tokens": 814
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "transfer",
+   "scene": 241,
+   "row": 8,
+   "skill": "release_tube",
+   "camera": "ae166b96dbcc8fb9788eb49dda9fca7c6773545795fde93aa8e73ae2e135a90e",
+   "panel": "44ae8b16ccffe4e4d06b8bf8c0de5cbe467547e0b85fc5221d9fc87afb3e5564",
+   "pose": "3876ad1bb7439ce20fe86a0e3ed71d5b6d0e058df322b1825d34a29c79527a4c",
+   "sha256": "b54dd592379cbc70492cb551b6399b77db5521de286d0d31f17cccbaa5e3fa0e",
+   "answer": {
+    "button": "B",
+    "x": 850,
+    "y": 755
+   },
+   "tokens": 561
+  },
+  {
+   "model": "qwen4-max",
+   "task": "unscrew",
+   "scene": 242,
+   "row": 8,
+   "skill": "unscrew_cap",
+   "camera": "ff26281106c21c2a09a990d68ed4664b4ff64ba9713701fcdb976896c57c8ab9",
+   "panel": "1f78bc974fddd03065a90f3c89eaaf0c3342022b5bd8f20b5dbb7b8ee6a08127",
+   "pose": "4fcd8dc5055c64fcce6ff0efa9bc1a66d086180e47509e62266e86b58d8ca3d0",
+   "sha256": "c707b76803e06226d8ea34e21f272a7f2a18af6e7f7a4778c153232fd3487eed",
+   "answer": {
+    "button": "B",
+    "x": 839,
+    "y": 826
+   },
+   "tokens": 815
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "task": "unscrew",
+   "scene": 242,
+   "row": 2,
+   "skill": "unscrew_cap",
+   "camera": "ff26281106c21c2a09a990d68ed4664b4ff64ba9713701fcdb976896c57c8ab9",
+   "panel": "8818c9ff86eb28fa460dd06bd82f0a4936e603fb17dc79b394f9608e8703b3b9",
+   "pose": "4fcd8dc5055c64fcce6ff0efa9bc1a66d086180e47509e62266e86b58d8ca3d0",
+   "sha256": "2b8289d305647f7073896ffc6ae1646d5af902d7d320de059ef4bdac1c324ce8",
+   "answer": {
+    "button": "B",
+    "x": 838,
+    "y": 218
+   },
+   "tokens": 562
+  },
+  {
+   "model": "glm-5.4",
+   "task": "unscrew",
+   "scene": 242,
+   "row": 2,
+   "skill": "unscrew_cap",
+   "camera": "ff26281106c21c2a09a990d68ed4664b4ff64ba9713701fcdb976896c57c8ab9",
+   "panel": "8818c9ff86eb28fa460dd06bd82f0a4936e603fb17dc79b394f9608e8703b3b9",
+   "pose": "4fcd8dc5055c64fcce6ff0efa9bc1a66d086180e47509e62266e86b58d8ca3d0",
+   "sha256": "2b8289d305647f7073896ffc6ae1646d5af902d7d320de059ef4bdac1c324ce8",
+   "answer": {
+    "button": "B",
+    "x": 862,
+    "y": 134
+   },
+   "tokens": 1015
+  }
+ ]
+}

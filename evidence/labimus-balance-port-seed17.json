@@ -1,0 +1,447 @@
+{
+  "schema": "skydive-lab.task-port.v1",
+  "project": "Labimus",
+  "task": "labimus-balance",
+  "task_name": "Balance preparation",
+  "implementation": "mujoco-task-port",
+  "upstream_native": false,
+  "implementation_sha256": "f69730402cb704590cc62808af7786ebf8ace2d7d41bf5822fc1232a7d3758cc",
+  "task_source_revision": "caea61fd7336d79726d92340b6dc3b902051ae34",
+  "official_skydive": false,
+  "run_id": "ee0f7ef9-06a1-4bf1-8803-9368214a7dee",
+  "seed": 17,
+  "sim_s": 24.95,
+  "wall_s": 2.602,
+  "actions": 12,
+  "budget": 36,
+  "sealed": true,
+  "success": false,
+  "checks": [
+    {
+      "id": "open",
+      "label": "Balance door opened",
+      "passed": true
+    },
+    {
+      "id": "place",
+      "label": "Boat centered \u226415 mm",
+      "passed": true,
+      "value": 0.62,
+      "unit": "mm"
+    },
+    {
+      "id": "close",
+      "label": "Balance door closed",
+      "passed": false
+    },
+    {
+      "id": "tare",
+      "label": "Tare button pressed",
+      "passed": false
+    }
+  ],
+  "sample_position_m": [
+    0.19975,
+    -0.24057,
+    0.83355
+  ],
+  "grasped": false,
+  "stage": 3,
+  "history": [
+    {
+      "action": "open_door",
+      "label": "Open balance door",
+      "before_sim_s": 0.4,
+      "after_sim_s": 5.7,
+      "wall_s": 0.4687,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": false,
+          "value": 444.79,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "approach_object",
+      "label": "Approach object",
+      "before_sim_s": 5.7,
+      "after_sim_s": 9.15,
+      "wall_s": 0.2718,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": false,
+          "value": 444.79,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "descend",
+      "label": "Lower gripper",
+      "before_sim_s": 9.15,
+      "after_sim_s": 10.3,
+      "wall_s": 0.0883,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": false,
+          "value": 444.79,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "grasp",
+      "label": "Grasp object",
+      "before_sim_s": 10.3,
+      "after_sim_s": 10.8,
+      "wall_s": 0.0351,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": false,
+          "value": 444.8,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "lift",
+      "label": "Lift object",
+      "before_sim_s": 10.8,
+      "after_sim_s": 11.95,
+      "wall_s": 0.0858,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": false,
+          "value": 444.85,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "move_target",
+      "label": "Move above target",
+      "before_sim_s": 11.95,
+      "after_sim_s": 14.25,
+      "wall_s": 0.2195,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": false,
+          "value": 3.25,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "lower_target",
+      "label": "Lower onto target",
+      "before_sim_s": 14.25,
+      "after_sim_s": 15.4,
+      "wall_s": 0.1007,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": false,
+          "value": 0.38,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "release",
+      "label": "Release object",
+      "before_sim_s": 15.4,
+      "after_sim_s": 16.0,
+      "wall_s": 0.0438,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": true,
+          "value": 0.3,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "retreat",
+      "label": "Withdraw gripper",
+      "before_sim_s": 16.0,
+      "after_sim_s": 17.15,
+      "wall_s": 0.1039,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": true,
+          "value": 0.26,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "close_door",
+      "label": "Close balance door",
+      "before_sim_s": 17.15,
+      "after_sim_s": 22.45,
+      "wall_s": 0.7362,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": true,
+          "value": 0.43,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": true
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "tare",
+      "label": "Press tare",
+      "before_sim_s": 22.45,
+      "after_sim_s": 24.95,
+      "wall_s": 0.2416,
+      "error": "Motion blocked. Inspect the scene and reposition the gripper.",
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": true,
+          "value": 0.62,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "action": "submit",
+      "label": "Submit run",
+      "before_sim_s": 24.95,
+      "after_sim_s": 24.95,
+      "wall_s": 0.0,
+      "error": null,
+      "checks": [
+        {
+          "id": "open",
+          "label": "Balance door opened",
+          "passed": true
+        },
+        {
+          "id": "place",
+          "label": "Boat centered \u226415 mm",
+          "passed": true,
+          "value": 0.62,
+          "unit": "mm"
+        },
+        {
+          "id": "close",
+          "label": "Balance door closed",
+          "passed": false
+        },
+        {
+          "id": "tare",
+          "label": "Tare button pressed",
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "operator": "reference-controller",
+    "trial_kind": "development",
+    "assistance": "fixed skill sequence; proximity-gated grasp weld",
+    "official_skydive": false
+  },
+  "scene_sha256": "f9630dacd55bc371345d4e7800645fe40b9719a83f19541bfbbd4478052e27b8",
+  "mujoco_version": "3.3.0",
+  "interface_level": "high-level robot skills + 20 mm Cartesian jogs",
+  "grasp_model": "proximity-gated weld; not contact-only grasping",
+  "goal": "Open the balance door, place the weighing boat, close the door, and press tare."
+}

@@ -1,0 +1,7217 @@
+{
+  "cohort": "procedure",
+  "plan": {
+    "jobs": [
+      {
+        "model": "qwen3-vl-plus",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 12
+      },
+      {
+        "model": "qwen3-vl-plus",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 13
+      },
+      {
+        "model": "deepseek-v4.1-flash-1214",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 14
+      },
+      {
+        "model": "deepseek-v4.1-flash-1214",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 15
+      },
+      {
+        "model": "gemini-3.1-flash-lite",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 16
+      },
+      {
+        "model": "gemini-3.1-flash-lite",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 17
+      },
+      {
+        "model": "qwen4-max",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 18
+      },
+      {
+        "model": "qwen4-max",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 19
+      },
+      {
+        "model": "glm-5.4",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 20
+      },
+      {
+        "model": "glm-5.4",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 21
+      },
+      {
+        "model": "kimi-k3.1-pro",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 22
+      },
+      {
+        "model": "kimi-k3.1-pro",
+        "seed": 211,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 23
+      },
+      {
+        "model": "qwen3-vl-plus",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 36
+      },
+      {
+        "model": "qwen3-vl-plus",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 37
+      },
+      {
+        "model": "deepseek-v4.1-flash-1214",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 38
+      },
+      {
+        "model": "deepseek-v4.1-flash-1214",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 39
+      },
+      {
+        "model": "gemini-3.1-flash-lite",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 40
+      },
+      {
+        "model": "gemini-3.1-flash-lite",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 41
+      },
+      {
+        "model": "qwen4-max",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 42
+      },
+      {
+        "model": "qwen4-max",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 43
+      },
+      {
+        "model": "glm-5.4",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 44
+      },
+      {
+        "model": "glm-5.4",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 45
+      },
+      {
+        "model": "kimi-k3.1-pro",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "label",
+        "baseline": 46
+      },
+      {
+        "model": "kimi-k3.1-pro",
+        "seed": 212,
+        "task": "unscrew",
+        "method": "point",
+        "baseline": 47
+      }
+    ],
+    "request_limit": 14,
+    "wall_s": 180,
+    "timeout_s": 40,
+    "prompt": "Control the simulated robot from the current image. Choose a single visible button per turn. Include both the exact uppercase letter on that button and its center point. Return only a JSON object with keys \"button\" (single letter), \"x\" (integer), \"y\" (integer). Coordinates from 0 to 1000 on each axis, top left (0,0), bottom right (1000,1000). Both fields must indicate the same button. Feedback lists actual operations. Use Submit once finished, or to stop if stuck.\nOperating procedure for this task. Open grippers. Approach the cap and grip the cap. Lift to the workspace. Support the tube, then grip the tube. Unscrew the cap and submit. Follow these steps in order, using the feedback to continue where you left off.",
+    "settings": {
+      "qwen3-vl-plus": {
+        "enable_thinking": false,
+        "max_tokens": 192
+      },
+      "deepseek-v4.1-flash-1214": {
+        "enable_thinking": false,
+        "max_tokens": 192
+      },
+      "gemini-3.1-flash-lite": {
+        "reasoning_effort": "minimal",
+        "max_tokens": 192,
+        "response_format": {
+          "type": "json_schema",
+          "json_schema": {
+            "name": "screen_action",
+            "strict": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "button": {
+                  "type": "string"
+                },
+                "x": {
+                  "type": "integer"
+                },
+                "y": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "button",
+                "x",
+                "y"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "qwen4-max": {
+        "enable_thinking": false,
+        "max_tokens": 192
+      },
+      "glm-5.4": {
+        "reasoning_effort": "low",
+        "max_tokens": 768
+      },
+      "kimi-k3.1-pro": {
+        "enable_thinking": false,
+        "max_tokens": 192
+      }
+    },
+    "revision": "v2 throughout",
+    "protocol": "Exploratory follow-up after interim inspection. Ordered skills given in text without coordinates or letters. Same task, seed, menu, budget and binding as the matched baseline. Run only after all eight baseline cells for this model.",
+    "quota": "Across instruments, robots and procedure. No start at 460 Gemini calls or 825000 estimated tokens per other provider.",
+    "sha256": {
+      "robot_binding.py": "c06509c1300ff33a19cf122db647f2b22691610388fb26834a72470286c02e03",
+      "screen_matrix.py": "8a36c23b40e2684f352f92e84ce7d2ab428538321b0a1ff0bf5d8f05ea631b14",
+      "autobio_transfer.py": "e307b3a033191837f0f4230eea014f76f4d55fe1f4799ccf8f0cfff7552a553f",
+      "autobio_unscrew.py": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+      "autobio_bridge.py": "87d296aa4d6bb650f2aa65218545f922c0a2cf72e317db1e4e84358b10c2d594",
+      "eval_model_api.py": "407c3ec2a7c7586f733460bfc6ac4be2ab14070ef9965334e51262838f3aef9a",
+      "cap_procedure.py": "9ce20ac4352a2e0e67d988effa09136d11eccdf1d2c18afa58aa768f2e10dc88"
+    },
+    "procedure": "\nOperating procedure for this task. Open grippers. Approach the cap and grip the cap. Lift to the workspace. Support the tube, then grip the tube. Unscrew the cap and submit. Follow these steps in order, using the feedback to continue where you left off."
+  },
+  "counts": {
+    "unsubmitted": 4,
+    "submitted": 20
+  },
+  "attempts": [
+    {
+      "cell": 0,
+      "model": "qwen3-vl-plus",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 12,
+      "status": "unsubmitted",
+      "success": false,
+      "requests": 14,
+      "decision_wall_s": 23.27,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "1b619134b525a198dbcc9c1d6d0fa0fb9e50bbd34784a2f2e6bc67311f931bec",
+        "trace.jsonl": "1fefd2c8c97df4389598af0830e281f27d33bbe28c1e826c5af4ecfa006abc9b",
+        "record.json": "efb246e023da16441e304558cf021efdd290289b20649bfff71c563591405b14"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 13.396,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 1.6,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 2.4,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 3.2,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 4.0,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 4.8,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 5.6,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 6.4,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 10.126,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 10.526,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 12.062,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 12.996,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 13.396,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 0.984,
+          "returned": "qwen3-vl-plus",
+          "tokens": 873,
+          "input_tokens": 850,
+          "output_tokens": 23,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.074,
+          "returned": "qwen3-vl-plus",
+          "tokens": 878,
+          "input_tokens": 855,
+          "output_tokens": 23,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 517
+        },
+        {
+          "turn": 3,
+          "latency_s": 0.977,
+          "returned": "qwen3-vl-plus",
+          "tokens": 884,
+          "input_tokens": 861,
+          "output_tokens": 23,
+          "frame_sha256": "1f1935dcd3d6c9c0397446d3b6dc7738611d7600025020c8bf86a0895e352523",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 4,
+          "latency_s": 2.993,
+          "returned": "qwen3-vl-plus",
+          "tokens": 890,
+          "input_tokens": 867,
+          "output_tokens": 23,
+          "frame_sha256": "55f846a2b2e43f4fd750dba014d8b6a9fb75b4a9f2ddf09a3e86491a343ad7ed",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 517
+        },
+        {
+          "turn": 5,
+          "latency_s": 0.894,
+          "returned": "qwen3-vl-plus",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "002584477ba0b16b94046f35e503d20c5f9750469826a97471aed69eda67061a",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 725,
+          "y": 518
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.385,
+          "returned": "qwen3-vl-plus",
+          "tokens": 902,
+          "input_tokens": 879,
+          "output_tokens": 23,
+          "frame_sha256": "44b63ff5d5e68c5b06535a824671134a36e06aa316e8cff9116db003a5a21bcb",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 517
+        },
+        {
+          "turn": 7,
+          "latency_s": 0.972,
+          "returned": "qwen3-vl-plus",
+          "tokens": 908,
+          "input_tokens": 885,
+          "output_tokens": 23,
+          "frame_sha256": "dd19e9e73ee069852e9a2f3ca7d41bfadbdc540d2ec686ba2fba04b3db8763c0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 517
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.906,
+          "returned": "qwen3-vl-plus",
+          "tokens": 914,
+          "input_tokens": 891,
+          "output_tokens": 23,
+          "frame_sha256": "c51481ac49d3fcd47a4aca2b109e184495e1d766020aeb9b26aa47a8976bf9b6",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 9,
+          "latency_s": 0.954,
+          "returned": "qwen3-vl-plus",
+          "tokens": 920,
+          "input_tokens": 897,
+          "output_tokens": 23,
+          "frame_sha256": "1af6425141ebfdf92f79a8e59bf6a1eb317d3f3602acd742c50221dab7aa7e9c",
+          "label": "F",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 841,
+          "y": 325
+        },
+        {
+          "turn": 10,
+          "latency_s": 0.909,
+          "returned": "qwen3-vl-plus",
+          "tokens": 926,
+          "input_tokens": 903,
+          "output_tokens": 23,
+          "frame_sha256": "c36522407ac9a546481dde237d18810f6f166cab5e907f26d0357d0a15123512",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 805,
+          "y": 416
+        },
+        {
+          "turn": 11,
+          "latency_s": 0.988,
+          "returned": "qwen3-vl-plus",
+          "tokens": 931,
+          "input_tokens": 908,
+          "output_tokens": 23,
+          "frame_sha256": "1c01c070e69e5404f86bcf9564856b6fcfc255c4683db84515d0622caf3365ec",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 841,
+          "y": 309
+        },
+        {
+          "turn": 12,
+          "latency_s": 0.948,
+          "returned": "qwen3-vl-plus",
+          "tokens": 936,
+          "input_tokens": 913,
+          "output_tokens": 23,
+          "frame_sha256": "2d1ead89bc433b79ff47f24ff7b04909298d3d70d5f4d5d2a723c207daf2d223",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 800,
+          "y": 100
+        },
+        {
+          "turn": 13,
+          "latency_s": 0.909,
+          "returned": "qwen3-vl-plus",
+          "tokens": 941,
+          "input_tokens": 918,
+          "output_tokens": 23,
+          "frame_sha256": "896efcadd21b251c647d1c39e3637645c441404e101bcba973011d6b694caa17",
+          "label": "H",
+          "hit": "H",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 805,
+          "y": 829
+        },
+        {
+          "turn": 14,
+          "latency_s": 0.911,
+          "returned": "qwen3-vl-plus",
+          "tokens": 944,
+          "input_tokens": 924,
+          "output_tokens": 20,
+          "frame_sha256": "7d8b8221d013f558a10739eae66d5a58bfbf300e8dd642d859b51aaab5ec3703",
+          "label": null,
+          "hit": null,
+          "skill": null,
+          "feedback": "invalid JSON or fields",
+          "controller_error": null
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 1,
+      "model": "qwen3-vl-plus",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 13,
+      "status": "unsubmitted",
+      "success": false,
+      "requests": 14,
+      "decision_wall_s": 19.294,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "56615fa0d892f2a33eb8904c1c48e47508a6da5211ac1683d484def61b148b97",
+        "trace.jsonl": "434d333b0259ea570012410bd44815d7619cf03082f6614ee2b89a6f1f460c74",
+        "record.json": "4283796fc9714b38ee508b5aba345a2368464cbecf42984bd352caea70e524c5"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 11.2,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 1.6,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 2.4,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 3.2,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 4.0,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 4.8,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 5.6,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 6.4,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 7.2,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 8.0,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 8.8,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 9.6,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 10.4,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 11.2,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 0.861,
+          "returned": "qwen3-vl-plus",
+          "tokens": 873,
+          "input_tokens": 850,
+          "output_tokens": 23,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 832,
+          "y": 518
+        },
+        {
+          "turn": 2,
+          "latency_s": 0.928,
+          "returned": "qwen3-vl-plus",
+          "tokens": 878,
+          "input_tokens": 855,
+          "output_tokens": 23,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.044,
+          "returned": "qwen3-vl-plus",
+          "tokens": 884,
+          "input_tokens": 861,
+          "output_tokens": 23,
+          "frame_sha256": "1f1935dcd3d6c9c0397446d3b6dc7738611d7600025020c8bf86a0895e352523",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.054,
+          "returned": "qwen3-vl-plus",
+          "tokens": 890,
+          "input_tokens": 867,
+          "output_tokens": 23,
+          "frame_sha256": "55f846a2b2e43f4fd750dba014d8b6a9fb75b4a9f2ddf09a3e86491a343ad7ed",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.039,
+          "returned": "qwen3-vl-plus",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "002584477ba0b16b94046f35e503d20c5f9750469826a97471aed69eda67061a",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 725,
+          "y": 518
+        },
+        {
+          "turn": 6,
+          "latency_s": 0.902,
+          "returned": "qwen3-vl-plus",
+          "tokens": 902,
+          "input_tokens": 879,
+          "output_tokens": 23,
+          "frame_sha256": "44b63ff5d5e68c5b06535a824671134a36e06aa316e8cff9116db003a5a21bcb",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 7,
+          "latency_s": 0.902,
+          "returned": "qwen3-vl-plus",
+          "tokens": 908,
+          "input_tokens": 885,
+          "output_tokens": 23,
+          "frame_sha256": "dd19e9e73ee069852e9a2f3ca7d41bfadbdc540d2ec686ba2fba04b3db8763c0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.898,
+          "returned": "qwen3-vl-plus",
+          "tokens": 914,
+          "input_tokens": 891,
+          "output_tokens": 23,
+          "frame_sha256": "c51481ac49d3fcd47a4aca2b109e184495e1d766020aeb9b26aa47a8976bf9b6",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 9,
+          "latency_s": 0.889,
+          "returned": "qwen3-vl-plus",
+          "tokens": 920,
+          "input_tokens": 897,
+          "output_tokens": 23,
+          "frame_sha256": "1af6425141ebfdf92f79a8e59bf6a1eb317d3f3602acd742c50221dab7aa7e9c",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 10,
+          "latency_s": 0.942,
+          "returned": "qwen3-vl-plus",
+          "tokens": 927,
+          "input_tokens": 904,
+          "output_tokens": 23,
+          "frame_sha256": "2019ef6dde45d4d056f96d3bd11fa202484c18c3f224e8dbd0f4e620e547f0da",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 11,
+          "latency_s": 0.924,
+          "returned": "qwen3-vl-plus",
+          "tokens": 933,
+          "input_tokens": 910,
+          "output_tokens": 23,
+          "frame_sha256": "aed0d59fe3868584b0c2fd3b16961f4636bd35f67c95761ee3c10be28ce6b3bf",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 724,
+          "y": 518
+        },
+        {
+          "turn": 12,
+          "latency_s": 0.942,
+          "returned": "qwen3-vl-plus",
+          "tokens": 939,
+          "input_tokens": 916,
+          "output_tokens": 23,
+          "frame_sha256": "e871707b15c0681ee08c7422472b0a3a252380fd2352e3e6d421fba481a99595",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 13,
+          "latency_s": 1.236,
+          "returned": "qwen3-vl-plus",
+          "tokens": 945,
+          "input_tokens": 922,
+          "output_tokens": 23,
+          "frame_sha256": "9b87a523f73c5a43a54831bb244a72643853d8332dadc5600802eb8032098a4e",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 518
+        },
+        {
+          "turn": 14,
+          "latency_s": 0.961,
+          "returned": "qwen3-vl-plus",
+          "tokens": 951,
+          "input_tokens": 928,
+          "output_tokens": 23,
+          "frame_sha256": "b8f141c1427c3252215839c1415b1f9ad0e74b9ab99e8e5be67acaec834a6f90",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 725,
+          "y": 518
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 2,
+      "model": "deepseek-v4.1-flash-1214",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 14,
+      "status": "submitted",
+      "success": false,
+      "requests": 8,
+      "decision_wall_s": 23.526,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "d1ee4da18e22a3198e3ec3ac8f3e88f9e8f9652b46720fdf1e67873bf1c6d274",
+        "trace.jsonl": "03f0240fde2940f64a5d6e30b537075460adc3fce4e3dc4125016ff3e5749efe",
+        "record.json": "24826c9dcd8c5986d6df87ee5ee41acb0096a8ada594c2c17a9b8db12a1e8e03"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 32.332,
+      "executed": [
+        {
+          "skill": "approach_cap",
+          "sim_s": 7.75,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 9.316,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 9.716,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 11.556,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 31.098,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 32.032,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 32.332,
+          "passed": false
+        },
+        {
+          "skill": "submit",
+          "sim_s": 32.332,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 0.868,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 635,
+          "input_tokens": 616,
+          "output_tokens": 19,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 840,
+          "y": 615
+        },
+        {
+          "turn": 2,
+          "latency_s": 0.861,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 639,
+          "input_tokens": 620,
+          "output_tokens": 19,
+          "frame_sha256": "556876e946c7027962ebd55652c73de2535f75c8825e28fde1f3448c11624823",
+          "label": "D",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 921,
+          "y": 335
+        },
+        {
+          "turn": 3,
+          "latency_s": 0.961,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 646,
+          "input_tokens": 627,
+          "output_tokens": 19,
+          "frame_sha256": "0b310c9899870db25e1ba9d62bfa246fb64ab04dee91fb1675e58d5e6ed6833b",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 905,
+          "y": 419
+        },
+        {
+          "turn": 4,
+          "latency_s": 0.872,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 652,
+          "input_tokens": 633,
+          "output_tokens": 19,
+          "frame_sha256": "59cbd87248c543214daf675615da10fd37429168b83c29f51140e799c4aa7e42",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 795,
+          "y": 310
+        },
+        {
+          "turn": 5,
+          "latency_s": 0.881,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 659,
+          "input_tokens": 640,
+          "output_tokens": 19,
+          "frame_sha256": "8f87ba355a456006643ccb251fcf7a3f24dd3f862c72ed220cd1bc6f8e73c5da",
+          "label": "E",
+          "hit": "B",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 855,
+          "y": 240
+        },
+        {
+          "turn": 6,
+          "latency_s": 0.936,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 665,
+          "input_tokens": 646,
+          "output_tokens": 19,
+          "frame_sha256": "2b0250f96f1aa20c7d99b5c09d0be04d708f20b3f3f5e44b660ffefc1ac81327",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 836,
+          "y": 110
+        },
+        {
+          "turn": 7,
+          "latency_s": 0.93,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 670,
+          "input_tokens": 651,
+          "output_tokens": 19,
+          "frame_sha256": "0e38fceaa82a46cb35df803ef05f06e925c864217282f523a17e40bced666ed1",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 865,
+          "y": 100
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.856,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 675,
+          "input_tokens": 656,
+          "output_tokens": 19,
+          "frame_sha256": "e4e165b444884794fd1fcd82fb48f2be9c833850d49a1bcf8b739e8921feb1bd",
+          "label": "H",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 842,
+          "y": 733
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 3,
+      "model": "deepseek-v4.1-flash-1214",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 15,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 26.087,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "27ef14a7f59acd6b3c49481417fe7136acc06ac9ccd4b164d9994666868eff31",
+        "trace.jsonl": "f72cc674d4ef809a6879ff29be3c1460bf1932d73217306e0928b97f3ce089f0",
+        "record.json": "1ad15c0150a22acde5266f111a918c6cb564e8432c7d79af9748fc4731f0b843"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 0.79,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 635,
+          "input_tokens": 616,
+          "output_tokens": 19,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 779,
+          "y": 480
+        },
+        {
+          "turn": 2,
+          "latency_s": 0.936,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 640,
+          "input_tokens": 621,
+          "output_tokens": 19,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 845,
+          "y": 615
+        },
+        {
+          "turn": 3,
+          "latency_s": 0.926,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 645,
+          "input_tokens": 626,
+          "output_tokens": 19,
+          "frame_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59",
+          "label": "D",
+          "hit": "C",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 866,
+          "y": 357
+        },
+        {
+          "turn": 4,
+          "latency_s": 0.964,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 651,
+          "input_tokens": 632,
+          "output_tokens": 19,
+          "frame_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 811,
+          "y": 297
+        },
+        {
+          "turn": 5,
+          "latency_s": 0.897,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 658,
+          "input_tokens": 639,
+          "output_tokens": 19,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 895,
+          "y": 105
+        },
+        {
+          "turn": 6,
+          "latency_s": 2.477,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 663,
+          "input_tokens": 644,
+          "output_tokens": 19,
+          "frame_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1",
+          "label": "H",
+          "hit": null,
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 930,
+          "y": 898
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.048,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 669,
+          "input_tokens": 650,
+          "output_tokens": 19,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "B",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 853,
+          "y": 210
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.915,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 675,
+          "input_tokens": 656,
+          "output_tokens": 19,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 834,
+          "y": 735
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 4,
+      "model": "gemini-3.1-flash-lite",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 16,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 45.119,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "751922b1193a3569ea8eb70cf0397429c61f3d091c70cbf4ffe33f40ffd2e30f",
+        "trace.jsonl": "f36b7cb1feafa4311abbe068918388b6ffc0ab8785c501183c13a3ca50f0054b",
+        "record.json": "76f6b96c5c8ddd2904c35e1c37958d69e67dc18d6abf18b60f5e2f58d1d2787b"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 2.557,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1318,
+          "input_tokens": 1296,
+          "output_tokens": 22,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 839,
+          "y": 519
+        },
+        {
+          "turn": 2,
+          "latency_s": 3.662,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1331,
+          "input_tokens": 1301,
+          "output_tokens": 30,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 622
+        },
+        {
+          "turn": 3,
+          "latency_s": 3.418,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1336,
+          "input_tokens": 1306,
+          "output_tokens": 30,
+          "frame_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 414
+        },
+        {
+          "turn": 4,
+          "latency_s": 3.048,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1341,
+          "input_tokens": 1311,
+          "output_tokens": 30,
+          "frame_sha256": "9bd1c0c53879a0ad3bd01b92aa81ed860f7c9f258b647cd3704d7069a8239fd5",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 839,
+          "y": 313
+        },
+        {
+          "turn": 5,
+          "latency_s": 3.127,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1340,
+          "input_tokens": 1318,
+          "output_tokens": 22,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 107
+        },
+        {
+          "turn": 6,
+          "latency_s": 3.229,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1345,
+          "input_tokens": 1323,
+          "output_tokens": 22,
+          "frame_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1",
+          "label": "H",
+          "hit": "H",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 830
+        },
+        {
+          "turn": 7,
+          "latency_s": 3.027,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1358,
+          "input_tokens": 1328,
+          "output_tokens": 30,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "B",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 211
+        },
+        {
+          "turn": 8,
+          "latency_s": 2.952,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1364,
+          "input_tokens": 1334,
+          "output_tokens": 30,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 839,
+          "y": 720
+        }
+      ],
+      "max_initial_pixel_delta": 1
+    },
+    {
+      "cell": 5,
+      "model": "gemini-3.1-flash-lite",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 17,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 43.86,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "e672160a27540df7710ed46e1b8754c8dcbb83a2d8709fcff76a4fec7525f67e",
+        "trace.jsonl": "8615015a88bee8cc414f0285a7a4197769db1ee300f5be3deb8af067d11557b7",
+        "record.json": "f969f7d00a35af68e46ec0b06e0be4f9026e104bf2a13b5aaf7120d3f8b696dc"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 2.574,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1318,
+          "input_tokens": 1296,
+          "output_tokens": 22,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 839,
+          "y": 520
+        },
+        {
+          "turn": 2,
+          "latency_s": 2.664,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1331,
+          "input_tokens": 1301,
+          "output_tokens": 30,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 622
+        },
+        {
+          "turn": 3,
+          "latency_s": 2.602,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1336,
+          "input_tokens": 1306,
+          "output_tokens": 30,
+          "frame_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 414
+        },
+        {
+          "turn": 4,
+          "latency_s": 2.967,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1333,
+          "input_tokens": 1311,
+          "output_tokens": 22,
+          "frame_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 839,
+          "y": 313
+        },
+        {
+          "turn": 5,
+          "latency_s": 2.896,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1340,
+          "input_tokens": 1318,
+          "output_tokens": 22,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 107
+        },
+        {
+          "turn": 6,
+          "latency_s": 3.112,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1345,
+          "input_tokens": 1323,
+          "output_tokens": 22,
+          "frame_sha256": "ae8de807421c1aa9d41f684e171639fc23beb363db076beea6d51f0b13374770",
+          "label": "H",
+          "hit": "H",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 827
+        },
+        {
+          "turn": 7,
+          "latency_s": 3.008,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1350,
+          "input_tokens": 1328,
+          "output_tokens": 22,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "B",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 211
+        },
+        {
+          "turn": 8,
+          "latency_s": 2.571,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1356,
+          "input_tokens": 1334,
+          "output_tokens": 22,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 839,
+          "y": 720
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 6,
+      "model": "qwen4-max",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 18,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 30.627,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "7747a81e5217e964de0dab82955acdc5ca7f922360322b06bf76285bfae8e712",
+        "trace.jsonl": "4bef9403ad1509a015d73699fe4d8f8a3fd256d2818a40397e1fedd7ecf4a0ef",
+        "record.json": "d40f804b9dbf2a392d7b811066aa3a61d853fdefbb68fec0cddbabe13ab9f80c"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.566,
+          "returned": "qwen4-max",
+          "tokens": 891,
+          "input_tokens": 868,
+          "output_tokens": 23,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 839,
+          "y": 517
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.717,
+          "returned": "qwen4-max",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 621
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.603,
+          "returned": "qwen4-max",
+          "tokens": 901,
+          "input_tokens": 878,
+          "output_tokens": 23,
+          "frame_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 840,
+          "y": 414
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.793,
+          "returned": "qwen4-max",
+          "tokens": 906,
+          "input_tokens": 883,
+          "output_tokens": 23,
+          "frame_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 840,
+          "y": 312
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.739,
+          "returned": "qwen4-max",
+          "tokens": 911,
+          "input_tokens": 888,
+          "output_tokens": 23,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 840,
+          "y": 106
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.69,
+          "returned": "qwen4-max",
+          "tokens": 916,
+          "input_tokens": 893,
+          "output_tokens": 23,
+          "frame_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1",
+          "label": "H",
+          "hit": "H",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 840,
+          "y": 826
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.699,
+          "returned": "qwen4-max",
+          "tokens": 922,
+          "input_tokens": 899,
+          "output_tokens": 23,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "B",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 209
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.695,
+          "returned": "qwen4-max",
+          "tokens": 927,
+          "input_tokens": 904,
+          "output_tokens": 23,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 839,
+          "y": 724
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 7,
+      "model": "qwen4-max",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 19,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 29.546,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "6d178cc0f4e86c3b71fa97b8aebfa53da40a8d73ec5d75bbf1873c30abbea2a9",
+        "trace.jsonl": "4fe61d2b17d1f9fd744577aa15b5d23548d3e14bbca9626eaeaedd957829fc4f",
+        "record.json": "6802977c8263342badc0a0b2a766ff1aeed030a7c6b697803cd642a13ce5e1a7"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.509,
+          "returned": "qwen4-max",
+          "tokens": 891,
+          "input_tokens": 868,
+          "output_tokens": 23,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 839,
+          "y": 517
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.535,
+          "returned": "qwen4-max",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 621
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.724,
+          "returned": "qwen4-max",
+          "tokens": 901,
+          "input_tokens": 878,
+          "output_tokens": 23,
+          "frame_sha256": "5b4d7c2b3c66a7dc5a94d5909af21a5a45f200692716420ea36f5c0ed771136b",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 416
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.38,
+          "returned": "qwen4-max",
+          "tokens": 906,
+          "input_tokens": 883,
+          "output_tokens": 23,
+          "frame_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 840,
+          "y": 312
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.675,
+          "returned": "qwen4-max",
+          "tokens": 911,
+          "input_tokens": 888,
+          "output_tokens": 23,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 106
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.406,
+          "returned": "qwen4-max",
+          "tokens": 916,
+          "input_tokens": 893,
+          "output_tokens": 23,
+          "frame_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1",
+          "label": "H",
+          "hit": "H",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 840,
+          "y": 826
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.399,
+          "returned": "qwen4-max",
+          "tokens": 934,
+          "input_tokens": 899,
+          "output_tokens": 35,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "B",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 208
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.604,
+          "returned": "qwen4-max",
+          "tokens": 927,
+          "input_tokens": 904,
+          "output_tokens": 23,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 839,
+          "y": 724
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 8,
+      "model": "glm-5.4",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 20,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 27.97,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "8edb76d637804d3ace8e31b1864d689e6f628b435f00e405825ec3a364ca21df",
+        "trace.jsonl": "116f403b97f628c4a8642ce28b459b814a091e71d6e441b5a777aab7b822e060",
+        "record.json": "214a5e8aab565c7396d5a802f02982b298410c69f119cc5232f508f5b0ec34f6"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.673,
+          "returned": "glm-5.4",
+          "tokens": 1080,
+          "input_tokens": 1058,
+          "output_tokens": 22,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "C",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 858,
+          "y": 331
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.407,
+          "returned": "glm-5.4",
+          "tokens": 1085,
+          "input_tokens": 1063,
+          "output_tokens": 22,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "D",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 861,
+          "y": 397
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.363,
+          "returned": "glm-5.4",
+          "tokens": 1090,
+          "input_tokens": 1068,
+          "output_tokens": 22,
+          "frame_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59",
+          "label": "D",
+          "hit": null,
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 860,
+          "y": 267
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.621,
+          "returned": "glm-5.4",
+          "tokens": 1103,
+          "input_tokens": 1073,
+          "output_tokens": 30,
+          "frame_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203",
+          "label": "C",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 856,
+          "y": 199
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.127,
+          "returned": "glm-5.4",
+          "tokens": 1099,
+          "input_tokens": 1078,
+          "output_tokens": 21,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 863,
+          "y": 68
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.135,
+          "returned": "glm-5.4",
+          "tokens": 1105,
+          "input_tokens": 1083,
+          "output_tokens": 22,
+          "frame_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1",
+          "label": "H",
+          "hit": "E",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 873,
+          "y": 529
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.172,
+          "returned": "glm-5.4",
+          "tokens": 1111,
+          "input_tokens": 1089,
+          "output_tokens": 22,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "A",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 845,
+          "y": 132
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.105,
+          "returned": "glm-5.4",
+          "tokens": 1119,
+          "input_tokens": 1094,
+          "output_tokens": 25,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": null,
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 846,
+          "y": 464
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 9,
+      "model": "glm-5.4",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 21,
+      "status": "unsubmitted",
+      "success": false,
+      "requests": 14,
+      "decision_wall_s": 28.876,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "70ad555e047bd8e100ca8aa07e9a6f1fe7178588e821bd57df2f5ca770fd24e5",
+        "trace.jsonl": "62c438ff5598f1d849f8b3c0b0e5ec0817df519f887b514baabeb9ac9091fed5",
+        "record.json": "a78cd9485218f240201c05bf1efcb332f513924c44e421a3c590fb0bfa45770a"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 14.188,
+      "executed": [
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 4.034,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 5.788,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 6.588,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 7.388,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 8.188,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 8.988,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 9.788,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 10.588,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 11.388,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 11.788,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 12.588,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 13.388,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 14.188,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.139,
+          "returned": "glm-5.4",
+          "tokens": 1079,
+          "input_tokens": 1058,
+          "output_tokens": 21,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 857,
+          "y": 330
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.04,
+          "returned": "glm-5.4",
+          "tokens": 1083,
+          "input_tokens": 1062,
+          "output_tokens": 21,
+          "frame_sha256": "b1de8c720d582cb6e957957ae6876f153dab727b0500afec07cd26f500aff7ee",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 860,
+          "y": 68
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.2,
+          "returned": "glm-5.4",
+          "tokens": 1094,
+          "input_tokens": 1067,
+          "output_tokens": 27,
+          "frame_sha256": "522bedc732e45b8220157e8fd9db35fd0c4e91bbda443e01e3f8f4dc434d0b7c",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 860,
+          "y": 529
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.451,
+          "returned": "glm-5.4",
+          "tokens": 1090,
+          "input_tokens": 1073,
+          "output_tokens": 17,
+          "frame_sha256": "11c95a21060cbfa2dd21a2f2a9dccd968988d2621438bf41e0274c2b6330d86c",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 845,
+          "y": 530
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.105,
+          "returned": "glm-5.4",
+          "tokens": 1101,
+          "input_tokens": 1079,
+          "output_tokens": 22,
+          "frame_sha256": "3aeed3ffd222b2f24113db3ebbb5024c91ff2fa8a591c27d263fb66ee7a991f0",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 844,
+          "y": 530
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.254,
+          "returned": "glm-5.4",
+          "tokens": 1115,
+          "input_tokens": 1085,
+          "output_tokens": 30,
+          "frame_sha256": "6503c0f3e7fd169d080c0d4a84ee8d8c46c2bc4e20d476c3350e162dd2cc0b1f",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 862,
+          "y": 530
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.666,
+          "returned": "glm-5.4",
+          "tokens": 1143,
+          "input_tokens": 1091,
+          "output_tokens": 52,
+          "frame_sha256": "de17708a579ee97e034394faccc46ad84b6ccb96d241361fc768b5dbb0a9eeba",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 856,
+          "y": 529
+        },
+        {
+          "turn": 8,
+          "latency_s": 2.136,
+          "returned": "glm-5.4",
+          "tokens": 1188,
+          "input_tokens": 1097,
+          "output_tokens": 91,
+          "frame_sha256": "80d3cf12435849aeb9d3114c968954e94178deeac36ef7abab5c34b4b61ba910",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 875,
+          "y": 531
+        },
+        {
+          "turn": 9,
+          "latency_s": 1.406,
+          "returned": "glm-5.4",
+          "tokens": 1132,
+          "input_tokens": 1103,
+          "output_tokens": 29,
+          "frame_sha256": "ef0ae5e5370ba30d1ce92c4724c4e1b4c6dce4f1cc72e1faf080f87d1909fb26",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 886,
+          "y": 528
+        },
+        {
+          "turn": 10,
+          "latency_s": 2.326,
+          "returned": "glm-5.4",
+          "tokens": 1185,
+          "input_tokens": 1109,
+          "output_tokens": 76,
+          "frame_sha256": "fa6afd7839057ade16fcdc78525371fbaeabc918f342dc00f7f3851be743af70",
+          "label": "F",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 860,
+          "y": 397
+        },
+        {
+          "turn": 11,
+          "latency_s": 1.675,
+          "returned": "glm-5.4",
+          "tokens": 1181,
+          "input_tokens": 1114,
+          "output_tokens": 67,
+          "frame_sha256": "7199d5dad004e7494b111e6dfd9431b04e32268a2477f828b8a6cacac6962899",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 859,
+          "y": 530
+        },
+        {
+          "turn": 12,
+          "latency_s": 1.638,
+          "returned": "glm-5.4",
+          "tokens": 1179,
+          "input_tokens": 1120,
+          "output_tokens": 59,
+          "frame_sha256": "26da7374b10864adbc5862b1c5c917f48421c05bbfc822ddcbd60bd4d22cd386",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 873,
+          "y": 533
+        },
+        {
+          "turn": 13,
+          "latency_s": 2.216,
+          "returned": "glm-5.4",
+          "tokens": 1214,
+          "input_tokens": 1126,
+          "output_tokens": 88,
+          "frame_sha256": "ab0212ae63f8d5b64b81d7f014ac32bc758e564058a463bd36b22f5183d8eb02",
+          "label": "H",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 858,
+          "y": 528
+        },
+        {
+          "turn": 14,
+          "latency_s": 1.129,
+          "returned": "glm-5.4",
+          "tokens": 1154,
+          "input_tokens": 1132,
+          "output_tokens": 22,
+          "frame_sha256": "ef3da9f00936457181b20a643c268bd765a7caa8ba30098af06c84fef026539e",
+          "label": "G",
+          "hit": null,
+          "skill": null,
+          "feedback": "missed all buttons",
+          "controller_error": null,
+          "x": 859,
+          "y": 463
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 10,
+      "model": "kimi-k3.1-pro",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 22,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 31.427,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "dc114b3f9e6561b621037319606bc18f16d8e6ca0dbce5b5d4dc47d1b15b747c",
+        "trace.jsonl": "6bf23085ec15386dc8cc26ff2fe30e5bb94697a47982b660cb39cf86c3e12327",
+        "record.json": "da831594a7d704181f7d8ba47455c700c6e6ec9bbf75f4cac8caf9d26ceda4cb"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.463,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1092,
+          "input_tokens": 1073,
+          "output_tokens": 19,
+          "frame_sha256": "ec064160673b80567db217a6f337ca74fe070a74e513786de66c87442475d5d0",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 859,
+          "y": 520
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.68,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1102,
+          "input_tokens": 1078,
+          "output_tokens": 24,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 859,
+          "y": 622
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.245,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1107,
+          "input_tokens": 1083,
+          "output_tokens": 24,
+          "frame_sha256": "a79d3cea592874f903b12ef7a65fe4826d9805f8f3c20bc658030a7bde6e9872",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 858,
+          "y": 415
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.875,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1107,
+          "input_tokens": 1088,
+          "output_tokens": 19,
+          "frame_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 859,
+          "y": 313
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.562,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1117,
+          "input_tokens": 1093,
+          "output_tokens": 24,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 838,
+          "y": 110
+        },
+        {
+          "turn": 6,
+          "latency_s": 2.119,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1122,
+          "input_tokens": 1098,
+          "output_tokens": 24,
+          "frame_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1",
+          "label": "H",
+          "hit": "H",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 732,
+          "y": 828
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.646,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1123,
+          "input_tokens": 1104,
+          "output_tokens": 19,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "B",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 858,
+          "y": 206
+        },
+        {
+          "turn": 8,
+          "latency_s": 2.616,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1134,
+          "input_tokens": 1110,
+          "output_tokens": 24,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 819,
+          "y": 726
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 11,
+      "model": "kimi-k3.1-pro",
+      "seed": 211,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 23,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 29.276,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "a7fe029ac567b3afe9c7ddb969a5def6c9897f997e5c15855c09d2cabc2daa91",
+        "trace.jsonl": "2bbee4350d44475ddd48c4cde36b098a55eac272d686d47c93f0d394ab3f2495",
+        "record.json": "104b590c8ad32df6dc557121c0919ea28c5402779810ad5f3867e08b8e23fcf5"
+      },
+      "layout": {
+        "A": [
+          "support_tube",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "unscrew_cap",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "lift_to_workspace",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_cap",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "open_grippers",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "approach_cap",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "submit",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "grip_tube",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.36,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.526,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.926,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.462,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.396,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.796,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.36,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.36,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.835,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1092,
+          "input_tokens": 1073,
+          "output_tokens": 19,
+          "frame_sha256": "8f8b405655b5f7700e5c72cdb402365e94cf484b864565b1f655798c0f65a425",
+          "label": "E",
+          "hit": "E",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 823,
+          "y": 521
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.143,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1097,
+          "input_tokens": 1078,
+          "output_tokens": 19,
+          "frame_sha256": "b3fe9032395d824bb4fee379afa7e7b108b5c199d1bba589a197eb063712aa9b",
+          "label": "F",
+          "hit": "F",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 832,
+          "y": 621
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.862,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1107,
+          "input_tokens": 1083,
+          "output_tokens": 24,
+          "frame_sha256": "aa097bc1a6bfc8109a80e8c52f9fe18ead0d33676f4e77fd51a2b33e5de89d59",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 860,
+          "y": 416
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.4,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1107,
+          "input_tokens": 1088,
+          "output_tokens": 19,
+          "frame_sha256": "fa4b4c2a256880748fbdfd7da7ecd9df0b2f8c9d8f08842dfc40726b3dabe203",
+          "label": "C",
+          "hit": "C",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 833,
+          "y": 312
+        },
+        {
+          "turn": 5,
+          "latency_s": 2.489,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1117,
+          "input_tokens": 1093,
+          "output_tokens": 24,
+          "frame_sha256": "085e1ce2e283c5318fd2da7b7c1830b301f829c8da8dcfd1a08a0956049f46cd",
+          "label": "A",
+          "hit": "A",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 733,
+          "y": 68
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.154,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1117,
+          "input_tokens": 1098,
+          "output_tokens": 19,
+          "frame_sha256": "430869c7285f240e8e455f6c6b168bb8bd08ef004a856dce0f87d5827fe54ce1",
+          "label": "H",
+          "hit": "H",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 858,
+          "y": 827
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.051,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1124,
+          "input_tokens": 1104,
+          "output_tokens": 20,
+          "frame_sha256": "15471c3b5c64f57ef329ac6d8b322385f8dcb7cbe6a71a7f7e607a676f0e48ca",
+          "label": "B",
+          "hit": "A",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 859,
+          "y": 133
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.994,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1129,
+          "input_tokens": 1110,
+          "output_tokens": 19,
+          "frame_sha256": "33b73f0f9cadac2e39706df04a1abdfd101f1706f020bc8f8172c877ca38d046",
+          "label": "G",
+          "hit": "G",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 859,
+          "y": 725
+        }
+      ],
+      "max_initial_pixel_delta": 1
+    },
+    {
+      "cell": 12,
+      "model": "qwen3-vl-plus",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 36,
+      "status": "submitted",
+      "success": true,
+      "requests": 11,
+      "decision_wall_s": 29.79,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "d85f20ca1a8c2cf3d6fd2d8ed255156f33a758e08a3137fa43a42915eade3ff7",
+        "trace.jsonl": "25bcfdc3dd8156eb821e0c5862ab5b4127f488e731a5792fab5b6abdb6b20f6d",
+        "record.json": "319542a72443ad2ee57dda333c79dea1aadd5b7d13e0e94c4c842b9ee6d648a6"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 29.54,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 1.6,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 2.4,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 3.2,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 6.92,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 7.32,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 8.57,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 9.536,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 9.936,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 29.54,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 29.54,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 0.948,
+          "returned": "qwen3-vl-plus",
+          "tokens": 873,
+          "input_tokens": 850,
+          "output_tokens": 23,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 832,
+          "y": 619
+        },
+        {
+          "turn": 2,
+          "latency_s": 0.965,
+          "returned": "qwen3-vl-plus",
+          "tokens": 878,
+          "input_tokens": 855,
+          "output_tokens": 23,
+          "frame_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 620
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.101,
+          "returned": "qwen3-vl-plus",
+          "tokens": 884,
+          "input_tokens": 861,
+          "output_tokens": 23,
+          "frame_sha256": "e9b1d02565fc3404fcf6085cf00c230d24a6a0cfdd9ea987b9be192167adbf7d",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 616
+        },
+        {
+          "turn": 4,
+          "latency_s": 0.917,
+          "returned": "qwen3-vl-plus",
+          "tokens": 890,
+          "input_tokens": 867,
+          "output_tokens": 23,
+          "frame_sha256": "4ccb73c325c8ce560d0468e0a7300e114bb531815a86be8ff74ba270265d2b2d",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 616
+        },
+        {
+          "turn": 5,
+          "latency_s": 0.929,
+          "returned": "qwen3-vl-plus",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "5a6b05a0fbb19fc4dd544dcfc24f9f035257a3509fa4eb08858c9bb7a616e64a",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 800,
+          "y": 300
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.369,
+          "returned": "qwen3-vl-plus",
+          "tokens": 901,
+          "input_tokens": 878,
+          "output_tokens": 23,
+          "frame_sha256": "78f77f0bd93a14a2a36f9f57abedc355f34361a2029c14f520c4a0cef0624e1c",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 725,
+          "y": 104
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.054,
+          "returned": "qwen3-vl-plus",
+          "tokens": 906,
+          "input_tokens": 883,
+          "output_tokens": 23,
+          "frame_sha256": "4bd7b7a81d73c831c762685768779bdb41065db3102d23d5a9ae962a97491b23",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 800,
+          "y": 194
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.915,
+          "returned": "qwen3-vl-plus",
+          "tokens": 911,
+          "input_tokens": 888,
+          "output_tokens": 23,
+          "frame_sha256": "bba8b5de0163b2e45667ef68978a37409375a65787873525761e496e3211f7ee",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 832,
+          "y": 725
+        },
+        {
+          "turn": 9,
+          "latency_s": 0.966,
+          "returned": "qwen3-vl-plus",
+          "tokens": 916,
+          "input_tokens": 893,
+          "output_tokens": 23,
+          "frame_sha256": "15db75c2c7004589efeacebee8bc8d89f7cab75897446f421a4e455096f74ba4",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 800,
+          "y": 394
+        },
+        {
+          "turn": 10,
+          "latency_s": 1.068,
+          "returned": "qwen3-vl-plus",
+          "tokens": 923,
+          "input_tokens": 900,
+          "output_tokens": 23,
+          "frame_sha256": "378dfa576b9f70705cba45a77f6ce46a56519a83d5a9b58fe9a5720cddaac686",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 842,
+          "y": 837
+        },
+        {
+          "turn": 11,
+          "latency_s": 0.91,
+          "returned": "qwen3-vl-plus",
+          "tokens": 928,
+          "input_tokens": 905,
+          "output_tokens": 23,
+          "frame_sha256": "7008f9ba5eb1589c9e41f880c1bac2c9925ad0143d510656126a610913d9cbab",
+          "label": "E",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 841,
+          "y": 520
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 13,
+      "model": "qwen3-vl-plus",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 37,
+      "status": "submitted",
+      "success": true,
+      "requests": 11,
+      "decision_wall_s": 30.639,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "dff850e170ffda6ee2a7ab9085d3d78aa015270c7ec71a256a9bd4cde076e5ec",
+        "trace.jsonl": "52f78ed5f29ba53acd270c8d056bd2e74d249c908947fe0f6a62d0de37152b93",
+        "record.json": "75f8147e7e14ba617b2810ba0142d3ab4779e2766076cab9f6de0321f9abaa6e"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 29.54,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 1.6,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 2.4,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 3.2,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 6.92,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 7.32,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 8.57,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 9.536,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 9.936,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 29.54,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 29.54,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 0.916,
+          "returned": "qwen3-vl-plus",
+          "tokens": 873,
+          "input_tokens": 850,
+          "output_tokens": 23,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 620
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.379,
+          "returned": "qwen3-vl-plus",
+          "tokens": 878,
+          "input_tokens": 855,
+          "output_tokens": 23,
+          "frame_sha256": "d0b5a78df34e8bf110ad36d6e104bf3db35dd4898575e40c9f988a9d35237960",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 620
+        },
+        {
+          "turn": 3,
+          "latency_s": 0.991,
+          "returned": "qwen3-vl-plus",
+          "tokens": 884,
+          "input_tokens": 861,
+          "output_tokens": 23,
+          "frame_sha256": "e9b1d02565fc3404fcf6085cf00c230d24a6a0cfdd9ea987b9be192167adbf7d",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 616
+        },
+        {
+          "turn": 4,
+          "latency_s": 0.845,
+          "returned": "qwen3-vl-plus",
+          "tokens": 890,
+          "input_tokens": 867,
+          "output_tokens": 23,
+          "frame_sha256": "414f05dceaa269febad857ecd993a16d9ce6dea540f2e2958e0ac4be197865ae",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 841,
+          "y": 616
+        },
+        {
+          "turn": 5,
+          "latency_s": 0.962,
+          "returned": "qwen3-vl-plus",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "7bfb5a82e4a9ae6bfc11ebaa9eccc453598fd3b21d1e6293709d71dd423b185d",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 800,
+          "y": 300
+        },
+        {
+          "turn": 6,
+          "latency_s": 0.86,
+          "returned": "qwen3-vl-plus",
+          "tokens": 901,
+          "input_tokens": 878,
+          "output_tokens": 23,
+          "frame_sha256": "78f77f0bd93a14a2a36f9f57abedc355f34361a2029c14f520c4a0cef0624e1c",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 800,
+          "y": 100
+        },
+        {
+          "turn": 7,
+          "latency_s": 0.969,
+          "returned": "qwen3-vl-plus",
+          "tokens": 906,
+          "input_tokens": 883,
+          "output_tokens": 23,
+          "frame_sha256": "4bd7b7a81d73c831c762685768779bdb41065db3102d23d5a9ae962a97491b23",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 800,
+          "y": 195
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.869,
+          "returned": "qwen3-vl-plus",
+          "tokens": 911,
+          "input_tokens": 888,
+          "output_tokens": 23,
+          "frame_sha256": "bba8b5de0163b2e45667ef68978a37409375a65787873525761e496e3211f7ee",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 832,
+          "y": 725
+        },
+        {
+          "turn": 9,
+          "latency_s": 2.283,
+          "returned": "qwen3-vl-plus",
+          "tokens": 916,
+          "input_tokens": 893,
+          "output_tokens": 23,
+          "frame_sha256": "15db75c2c7004589efeacebee8bc8d89f7cab75897446f421a4e455096f74ba4",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 805,
+          "y": 394
+        },
+        {
+          "turn": 10,
+          "latency_s": 0.948,
+          "returned": "qwen3-vl-plus",
+          "tokens": 923,
+          "input_tokens": 900,
+          "output_tokens": 23,
+          "frame_sha256": "378dfa576b9f70705cba45a77f6ce46a56519a83d5a9b58fe9a5720cddaac686",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 842,
+          "y": 837
+        },
+        {
+          "turn": 11,
+          "latency_s": 0.94,
+          "returned": "qwen3-vl-plus",
+          "tokens": 928,
+          "input_tokens": 905,
+          "output_tokens": 23,
+          "frame_sha256": "7008f9ba5eb1589c9e41f880c1bac2c9925ad0143d510656126a610913d9cbab",
+          "label": "E",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 725,
+          "y": 518
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 14,
+      "model": "deepseek-v4.1-flash-1214",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 38,
+      "status": "submitted",
+      "success": false,
+      "requests": 10,
+      "decision_wall_s": 49.548,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "436be8ab744af1c8954adae8927378af3468b3c4cc9bcc04fd6f7b189289b25e",
+        "trace.jsonl": "7ec916b464acd03801b537757c7b30d4d50846bee3c0050fd36ad9907d6af9d0",
+        "record.json": "658b22097e9febdcd5f3926f00984b6878eb36cfade05701daf77b65d1e73e21"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 83.428,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 6.57,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.536,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.006,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 83.428,
+          "passed": false
+        },
+        {
+          "skill": "submit",
+          "sim_s": 83.428,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.009,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 635,
+          "input_tokens": 616,
+          "output_tokens": 19,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 830,
+          "y": 626
+        },
+        {
+          "turn": 2,
+          "latency_s": 0.979,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 640,
+          "input_tokens": 621,
+          "output_tokens": 19,
+          "frame_sha256": "d0b5a78df34e8bf110ad36d6e104bf3db35dd4898575e40c9f988a9d35237960",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 817,
+          "y": 310
+        },
+        {
+          "turn": 3,
+          "latency_s": 0.843,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 645,
+          "input_tokens": 626,
+          "output_tokens": 19,
+          "frame_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 817,
+          "y": 105
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.47,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 651,
+          "input_tokens": 632,
+          "output_tokens": 19,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 830,
+          "y": 200
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.157,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 658,
+          "input_tokens": 639,
+          "output_tokens": 19,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "D",
+          "hit": "C",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 850,
+          "y": 350
+        },
+        {
+          "turn": 6,
+          "latency_s": 0.924,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 664,
+          "input_tokens": 645,
+          "output_tokens": 19,
+          "frame_sha256": "8857b2275e35f3b0b7223da3248c59d1b59c483a061eef6dd44a4d7b62eec4a3",
+          "label": "G",
+          "hit": null,
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 811,
+          "y": 675
+        },
+        {
+          "turn": 7,
+          "latency_s": 0.986,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 669,
+          "input_tokens": 650,
+          "output_tokens": 19,
+          "frame_sha256": "1da0d4f36282badea19239335ceba2fe75681cd7d57b2eadb8b2ece51eb80e37",
+          "label": "H",
+          "hit": "G",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 930,
+          "y": 714
+        },
+        {
+          "turn": 8,
+          "latency_s": 0.895,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 675,
+          "input_tokens": 656,
+          "output_tokens": 19,
+          "frame_sha256": "38f16b2b85482994775a4640dc8cf1161f5c6e6ebf53d55d0df9940f1181f18a",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "rejected unscrew_cap",
+          "controller_error": "AttributeError",
+          "x": 850,
+          "y": 861
+        },
+        {
+          "turn": 9,
+          "latency_s": 0.968,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 687,
+          "input_tokens": 664,
+          "output_tokens": 23,
+          "frame_sha256": "69b535e2d34856c8ebf76211399460ba25ad4da90955236e187954ec2bef31bf",
+          "label": "H",
+          "hit": "G",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 860,
+          "y": 722
+        },
+        {
+          "turn": 10,
+          "latency_s": 0.998,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 689,
+          "input_tokens": 670,
+          "output_tokens": 19,
+          "frame_sha256": "a4e68ec9e52f1941264b80bd19e14c4e2c75e30ba9b449306dc4126517cf03cf",
+          "label": "E",
+          "hit": "B",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 856,
+          "y": 243
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 15,
+      "model": "deepseek-v4.1-flash-1214",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 39,
+      "status": "unsubmitted",
+      "success": false,
+      "requests": 14,
+      "decision_wall_s": 28.929,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "f68a0316331d1056d740af5eddc390ce866f829053f3033b0c42a5e019616c85",
+        "trace.jsonl": "a47a2bc11a8906f728f6489d2f810d3c76f77daab489e4871948a3450a11cc33",
+        "record.json": "ca2b56b68ded16156f337f3273963162c93fca6c8565aa0e5d0b7cc094e64430"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 32.642,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.136,
+          "passed": false
+        },
+        {
+          "skill": "open_grippers",
+          "sim_s": 7.936,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 8.336,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 8.736,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 28.308,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 30.502,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 32.642,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 0.788,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 635,
+          "input_tokens": 616,
+          "output_tokens": 19,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 837,
+          "y": 646
+        },
+        {
+          "turn": 2,
+          "latency_s": 0.727,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 640,
+          "input_tokens": 621,
+          "output_tokens": 19,
+          "frame_sha256": "d0b5a78df34e8bf110ad36d6e104bf3db35dd4898575e40c9f988a9d35237960",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 849,
+          "y": 306
+        },
+        {
+          "turn": 3,
+          "latency_s": 0.703,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 645,
+          "input_tokens": 626,
+          "output_tokens": 19,
+          "frame_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 846,
+          "y": 103
+        },
+        {
+          "turn": 4,
+          "latency_s": 0.828,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 651,
+          "input_tokens": 632,
+          "output_tokens": 19,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 850,
+          "y": 222
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.019,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 658,
+          "input_tokens": 639,
+          "output_tokens": 19,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 838,
+          "y": 729
+        },
+        {
+          "turn": 6,
+          "latency_s": 0.91,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 663,
+          "input_tokens": 644,
+          "output_tokens": 19,
+          "frame_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3",
+          "label": "D",
+          "hit": null,
+          "skill": null,
+          "feedback": "missed all buttons",
+          "controller_error": null,
+          "x": 900,
+          "y": 469
+        },
+        {
+          "turn": 7,
+          "latency_s": 0.869,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 669,
+          "input_tokens": 650,
+          "output_tokens": 19,
+          "frame_sha256": "8ad0f633d7087f4d2821ca3decd06f14c109c801f95670595adb3fa7f9c0f198",
+          "label": "D",
+          "hit": null,
+          "skill": null,
+          "feedback": "missed all buttons",
+          "controller_error": null,
+          "x": 887,
+          "y": 370
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.191,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 675,
+          "input_tokens": 656,
+          "output_tokens": 19,
+          "frame_sha256": "8ad0f633d7087f4d2821ca3decd06f14c109c801f95670595adb3fa7f9c0f198",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 886,
+          "y": 603
+        },
+        {
+          "turn": 9,
+          "latency_s": 0.94,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 681,
+          "input_tokens": 662,
+          "output_tokens": 19,
+          "frame_sha256": "4bc20d503b8f2b9af4f10297c01846f00621e2f0646aef059902b26d5fd1b161",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 832,
+          "y": 104
+        },
+        {
+          "turn": 10,
+          "latency_s": 0.948,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 687,
+          "input_tokens": 668,
+          "output_tokens": 19,
+          "frame_sha256": "7b87fe65573c8ee5429ed1eb640733f6737cd20ac29b655ac27f364e062d70c2",
+          "label": "H",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "rejected support_tube",
+          "controller_error": "AttributeError",
+          "x": 855,
+          "y": 751
+        },
+        {
+          "turn": 11,
+          "latency_s": 0.919,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 694,
+          "input_tokens": 675,
+          "output_tokens": 19,
+          "frame_sha256": "07deabe9e135edb2af4099aff4b41ca60bc45cc416b10e8c2d10dd6ccc88a2f3",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 824,
+          "y": 418
+        },
+        {
+          "turn": 12,
+          "latency_s": 0.969,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 700,
+          "input_tokens": 681,
+          "output_tokens": 19,
+          "frame_sha256": "86e3a6df8618ce44778780493876abb25d655bcaf56bf06625b9b400a3e4f561",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 841,
+          "y": 800
+        },
+        {
+          "turn": 13,
+          "latency_s": 1.011,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 706,
+          "input_tokens": 687,
+          "output_tokens": 19,
+          "frame_sha256": "56309fd7777d95ceea609c8c3e65f3815cf05dfadb657e29e0f008a2be636cce",
+          "label": "E",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 841,
+          "y": 277
+        },
+        {
+          "turn": 14,
+          "latency_s": 0.872,
+          "returned": "deepseek-v4.1-flash-1214",
+          "tokens": 711,
+          "input_tokens": 692,
+          "output_tokens": 19,
+          "frame_sha256": "2319f0c87241598adada06ef31536197cf837300fd4daa2422a4a6b37dc9fb4e",
+          "label": "E",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 859,
+          "y": 236
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 16,
+      "model": "gemini-3.1-flash-lite",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 40,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 45.736,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "b61753bc9023158d62d9897323c598be01e5ccbd1b5db89f904d0c3d442e6075",
+        "trace.jsonl": "3e131e296091cdab6d50755a713e69428cdf98a8fdb6aedfe6fa5adf0a67d49a",
+        "record.json": "0a5d2dc28b3128abccd0d31ae4365b62a1a9d78ed9b2cd9ead65937e3be9e3c0"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.146,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.136,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.536,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.146,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.146,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 2.843,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1326,
+          "input_tokens": 1296,
+          "output_tokens": 30,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 839,
+          "y": 622
+        },
+        {
+          "turn": 2,
+          "latency_s": 3.001,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1323,
+          "input_tokens": 1301,
+          "output_tokens": 22,
+          "frame_sha256": "d0b5a78df34e8bf110ad36d6e104bf3db35dd4898575e40c9f988a9d35237960",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 313
+        },
+        {
+          "turn": 3,
+          "latency_s": 2.688,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1336,
+          "input_tokens": 1306,
+          "output_tokens": 30,
+          "frame_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 107
+        },
+        {
+          "turn": 4,
+          "latency_s": 3.046,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1341,
+          "input_tokens": 1311,
+          "output_tokens": 30,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 839,
+          "y": 211
+        },
+        {
+          "turn": 5,
+          "latency_s": 2.886,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1340,
+          "input_tokens": 1318,
+          "output_tokens": 22,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 725
+        },
+        {
+          "turn": 6,
+          "latency_s": 2.977,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1345,
+          "input_tokens": 1323,
+          "output_tokens": 22,
+          "frame_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 415
+        },
+        {
+          "turn": 7,
+          "latency_s": 3.036,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1358,
+          "input_tokens": 1328,
+          "output_tokens": 30,
+          "frame_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 830
+        },
+        {
+          "turn": 8,
+          "latency_s": 3.804,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1364,
+          "input_tokens": 1334,
+          "output_tokens": 30,
+          "frame_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86",
+          "label": "E",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 839,
+          "y": 519
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 17,
+      "model": "gemini-3.1-flash-lite",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 41,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 45.281,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "0edd51269eafb3bfd5a66f7241f36746054459bf39042947ed5dc955485bf025",
+        "trace.jsonl": "c3e9a85926069be94e0d40725e675f1008b3479a4556c4e860d8375189748f73",
+        "record.json": "c6cbea9331fb2c1ee16f8aae15c198299bc8a0c587b86de4c9d79370774df06a"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.146,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.136,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.536,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.146,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.146,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 3.023,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1318,
+          "input_tokens": 1296,
+          "output_tokens": 22,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 839,
+          "y": 622
+        },
+        {
+          "turn": 2,
+          "latency_s": 4.027,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1323,
+          "input_tokens": 1301,
+          "output_tokens": 22,
+          "frame_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 313
+        },
+        {
+          "turn": 3,
+          "latency_s": 2.483,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1336,
+          "input_tokens": 1306,
+          "output_tokens": 30,
+          "frame_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 107
+        },
+        {
+          "turn": 4,
+          "latency_s": 2.431,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1341,
+          "input_tokens": 1311,
+          "output_tokens": 30,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 839,
+          "y": 211
+        },
+        {
+          "turn": 5,
+          "latency_s": 2.493,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1340,
+          "input_tokens": 1318,
+          "output_tokens": 22,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 725
+        },
+        {
+          "turn": 6,
+          "latency_s": 2.713,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1345,
+          "input_tokens": 1323,
+          "output_tokens": 22,
+          "frame_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 839,
+          "y": 417
+        },
+        {
+          "turn": 7,
+          "latency_s": 2.893,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1350,
+          "input_tokens": 1328,
+          "output_tokens": 22,
+          "frame_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 831
+        },
+        {
+          "turn": 8,
+          "latency_s": 2.468,
+          "returned": "gemini-3.1-flash-lite",
+          "tokens": 1356,
+          "input_tokens": 1334,
+          "output_tokens": 22,
+          "frame_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86",
+          "label": "E",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 839,
+          "y": 519
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 18,
+      "model": "qwen4-max",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 42,
+      "status": "submitted",
+      "success": true,
+      "requests": 9,
+      "decision_wall_s": 33.265,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "19403a5e1491ea74b542dfbd4151510eee349a1b6bcd0c376e8a44bb594e85e0",
+        "trace.jsonl": "ee42b2808bc4a012eba4ddc51be375f98877b8ed4021da938fbd1b1ab01ff1ee",
+        "record.json": "fb3951b96b695ca2e3129a84e082dac3cb8e487184f1d476b3cb7e769f8950c3"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.146,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.136,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.536,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.146,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.146,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.572,
+          "returned": "qwen4-max",
+          "tokens": 891,
+          "input_tokens": 868,
+          "output_tokens": 23,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 839,
+          "y": 620
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.67,
+          "returned": "qwen4-max",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 840,
+          "y": 312
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.794,
+          "returned": "qwen4-max",
+          "tokens": 901,
+          "input_tokens": 878,
+          "output_tokens": 23,
+          "frame_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 107
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.716,
+          "returned": "qwen4-max",
+          "tokens": 906,
+          "input_tokens": 883,
+          "output_tokens": 23,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 840,
+          "y": 208
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.766,
+          "returned": "qwen4-max",
+          "tokens": 911,
+          "input_tokens": 888,
+          "output_tokens": 23,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 840,
+          "y": 723
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.717,
+          "returned": "qwen4-max",
+          "tokens": 916,
+          "input_tokens": 893,
+          "output_tokens": 23,
+          "frame_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 840,
+          "y": 413
+        },
+        {
+          "turn": 7,
+          "latency_s": 2.024,
+          "returned": "qwen4-max",
+          "tokens": 921,
+          "input_tokens": 899,
+          "output_tokens": 22,
+          "frame_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+          "label": null,
+          "hit": null,
+          "skill": null,
+          "feedback": "invalid JSON or fields",
+          "controller_error": null
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.623,
+          "returned": "qwen4-max",
+          "tokens": 928,
+          "input_tokens": 905,
+          "output_tokens": 23,
+          "frame_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 717,
+          "y": 826
+        },
+        {
+          "turn": 9,
+          "latency_s": 1.816,
+          "returned": "qwen4-max",
+          "tokens": 933,
+          "input_tokens": 910,
+          "output_tokens": 23,
+          "frame_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86",
+          "label": "E",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 840,
+          "y": 517
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 19,
+      "model": "qwen4-max",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 43,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 28.961,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "b027c6eb36126313baa79f189ece82277418045b8a852b59918a1e6e78c75072",
+        "trace.jsonl": "52cc31a99a49a7bf9215bb6986c44dae420cb7f1026269fa45d5fbe5c8d5d488",
+        "record.json": "c5a0cb3e4cd13e18f5f3fd15c1196b2e4246732fb37988061e99c6641bde544f"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.146,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.136,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.536,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.146,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.146,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.163,
+          "returned": "qwen4-max",
+          "tokens": 891,
+          "input_tokens": 868,
+          "output_tokens": 23,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "F",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 716,
+          "y": 620
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.355,
+          "returned": "qwen4-max",
+          "tokens": 896,
+          "input_tokens": 873,
+          "output_tokens": 23,
+          "frame_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 840,
+          "y": 312
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.679,
+          "returned": "qwen4-max",
+          "tokens": 901,
+          "input_tokens": 878,
+          "output_tokens": 23,
+          "frame_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 839,
+          "y": 106
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.421,
+          "returned": "qwen4-max",
+          "tokens": 918,
+          "input_tokens": 883,
+          "output_tokens": 35,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "B",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 840,
+          "y": 211
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.637,
+          "returned": "qwen4-max",
+          "tokens": 923,
+          "input_tokens": 888,
+          "output_tokens": 35,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 840,
+          "y": 725
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.464,
+          "returned": "qwen4-max",
+          "tokens": 929,
+          "input_tokens": 893,
+          "output_tokens": 36,
+          "frame_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 840,
+          "y": 416
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.316,
+          "returned": "qwen4-max",
+          "tokens": 922,
+          "input_tokens": 899,
+          "output_tokens": 23,
+          "frame_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 840,
+          "y": 826
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.609,
+          "returned": "qwen4-max",
+          "tokens": 927,
+          "input_tokens": 904,
+          "output_tokens": 23,
+          "frame_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86",
+          "label": "E",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 840,
+          "y": 519
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 20,
+      "model": "glm-5.4",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 44,
+      "status": "submitted",
+      "success": false,
+      "requests": 3,
+      "decision_wall_s": 7.582,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "e655b09fc3a9a2faaa436988da0d95d9ef8b7ee75e2d7cc3b2d26c0c9f260085",
+        "trace.jsonl": "306a4a04a217baa8b74d2c00d9d74f4f1cf6265a7c1068e37b104622ec9abdc5",
+        "record.json": "37b1b183c9ee0405f8743c77170c3af5e0326f9d5dac70776f44c2e9c6b3c993"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 0.8,
+      "executed": [
+        {
+          "skill": "grip_tube",
+          "sim_s": 0.4,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "submit",
+          "sim_s": 0.8,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.02,
+          "returned": "glm-5.4",
+          "tokens": 1080,
+          "input_tokens": 1058,
+          "output_tokens": 22,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 860,
+          "y": 399
+        },
+        {
+          "turn": 2,
+          "latency_s": 2.858,
+          "returned": "glm-5.4",
+          "tokens": 1177,
+          "input_tokens": 1063,
+          "output_tokens": 114,
+          "frame_sha256": "89a97cb584a41cc9040e7b2a4ec00e238ab47d66d1bf8196888923965f89d2d1",
+          "label": "F",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 858,
+          "y": 397
+        },
+        {
+          "turn": 3,
+          "latency_s": 2.926,
+          "returned": "glm-5.4",
+          "tokens": 1221,
+          "input_tokens": 1069,
+          "output_tokens": 152,
+          "frame_sha256": "d006e7033490ea6af3fdcf3a14b942a6db4eea6517954e37466b0e8d3ee4d1cf",
+          "label": "H",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 861,
+          "y": 531
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 21,
+      "model": "glm-5.4",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 45,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 28.098,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "e10c1248e22f72d5de5918baea5246559d1e7589d612dbfac49c2cace116906c",
+        "trace.jsonl": "b279876b7caf3d26bf5f0b701857b61b7f31004c226f48d923d75c89108e56eb",
+        "record.json": "8c20289a86f56be2095877106a542dc5873552a9d5034e5b6397bf918056b3b2"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.146,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.136,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.536,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.146,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.146,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.514,
+          "returned": "glm-5.4",
+          "tokens": 1079,
+          "input_tokens": 1058,
+          "output_tokens": 21,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "D",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 863,
+          "y": 400
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.103,
+          "returned": "glm-5.4",
+          "tokens": 1079,
+          "input_tokens": 1063,
+          "output_tokens": 16,
+          "frame_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a",
+          "label": "C",
+          "hit": "B",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 855,
+          "y": 200
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.297,
+          "returned": "glm-5.4",
+          "tokens": 1089,
+          "input_tokens": 1068,
+          "output_tokens": 21,
+          "frame_sha256": "2b827d225416ab51c2f02ac98299a118b389f5f07544422e5d843618ef6cc890",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 857,
+          "y": 68
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.093,
+          "returned": "glm-5.4",
+          "tokens": 1089,
+          "input_tokens": 1073,
+          "output_tokens": 16,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "A",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 858,
+          "y": 132
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.529,
+          "returned": "glm-5.4",
+          "tokens": 1107,
+          "input_tokens": 1078,
+          "output_tokens": 29,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "G",
+          "hit": null,
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 867,
+          "y": 464
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.369,
+          "returned": "glm-5.4",
+          "tokens": 1100,
+          "input_tokens": 1083,
+          "output_tokens": 17,
+          "frame_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3",
+          "label": "D",
+          "hit": null,
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 860,
+          "y": 266
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.247,
+          "returned": "glm-5.4",
+          "tokens": 1119,
+          "input_tokens": 1089,
+          "output_tokens": 30,
+          "frame_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+          "label": "H",
+          "hit": "E",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 866,
+          "y": 530
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.612,
+          "returned": "glm-5.4",
+          "tokens": 1111,
+          "input_tokens": 1094,
+          "output_tokens": 17,
+          "frame_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86",
+          "label": "E",
+          "hit": "C",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 860,
+          "y": 331
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 22,
+      "model": "kimi-k3.1-pro",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "label",
+      "baseline": 46,
+      "status": "submitted",
+      "success": true,
+      "requests": 8,
+      "decision_wall_s": 30.745,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "f34e79267b98d4b41ae753d2a2f2d5e3e05f6100c8ed46d8d24badb022f62860",
+        "trace.jsonl": "adfcc61766a87e1b643e2b69483d290fe41194e66015bec45eba2b9682764832",
+        "record.json": "b00eeca78472f81f81cfa2f58b4e5958a5b9ca15a88692b05c3d313995875204"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.146,
+      "executed": [
+        {
+          "skill": "open_grippers",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "approach_cap",
+          "sim_s": 4.52,
+          "passed": false
+        },
+        {
+          "skill": "grip_cap",
+          "sim_s": 4.92,
+          "passed": false
+        },
+        {
+          "skill": "lift_to_workspace",
+          "sim_s": 6.17,
+          "passed": false
+        },
+        {
+          "skill": "support_tube",
+          "sim_s": 7.136,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 7.536,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.146,
+          "passed": true
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.146,
+          "passed": true
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.597,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1097,
+          "input_tokens": 1073,
+          "output_tokens": 24,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "D",
+          "skill": "open_grippers",
+          "feedback": "open_grippers",
+          "controller_error": null,
+          "x": 828,
+          "y": 397
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.732,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1097,
+          "input_tokens": 1078,
+          "output_tokens": 19,
+          "frame_sha256": "d38cc0739d240549080362bd2f0eda5491d66c2b09aa4617ca77d9de5aeb833a",
+          "label": "C",
+          "hit": "C",
+          "skill": "approach_cap",
+          "feedback": "approach_cap",
+          "controller_error": null,
+          "x": 859,
+          "y": 313
+        },
+        {
+          "turn": 3,
+          "latency_s": 1.668,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1107,
+          "input_tokens": 1083,
+          "output_tokens": 24,
+          "frame_sha256": "5a6413c456a479354cf69ed0e3ce23e258db85fc626668b98ba267c96aa2a11f",
+          "label": "A",
+          "hit": "A",
+          "skill": "grip_cap",
+          "feedback": "grip_cap",
+          "controller_error": null,
+          "x": 860,
+          "y": 109
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.667,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1112,
+          "input_tokens": 1088,
+          "output_tokens": 24,
+          "frame_sha256": "7a13d15f36ee24dc53f8dac8ab90d7806fb8f14716390f516699130d9062b559",
+          "label": "B",
+          "hit": "A",
+          "skill": "lift_to_workspace",
+          "feedback": "lift_to_workspace",
+          "controller_error": null,
+          "x": 859,
+          "y": 133
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.636,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1117,
+          "input_tokens": 1093,
+          "output_tokens": 24,
+          "frame_sha256": "7195b2657e848af69904b0ed9a39a72618ea72019d2e7c624af8f38c4538d3e8",
+          "label": "G",
+          "hit": "G",
+          "skill": "support_tube",
+          "feedback": "support_tube",
+          "controller_error": null,
+          "x": 732,
+          "y": 724
+        },
+        {
+          "turn": 6,
+          "latency_s": 1.773,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1117,
+          "input_tokens": 1098,
+          "output_tokens": 19,
+          "frame_sha256": "e4fe463d40488963485b349c9185e03e28bcbe27bed75bfaf5104ab837e349f3",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 857,
+          "y": 416
+        },
+        {
+          "turn": 7,
+          "latency_s": 1.657,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1128,
+          "input_tokens": 1104,
+          "output_tokens": 24,
+          "frame_sha256": "798b8a116b32b233233bc6f589ecc34187c7efaf7c80b6baa004e994602aa48d",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 858,
+          "y": 828
+        },
+        {
+          "turn": 8,
+          "latency_s": 1.602,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1129,
+          "input_tokens": 1110,
+          "output_tokens": 19,
+          "frame_sha256": "156cd60cd35cc7a07b4a307f31d284153ae8d6da9b5ae65f9062e6682a405d86",
+          "label": "E",
+          "hit": "C",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 859,
+          "y": 330
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    },
+    {
+      "cell": 23,
+      "model": "kimi-k3.1-pro",
+      "seed": 212,
+      "task": "unscrew",
+      "method": "point",
+      "baseline": 47,
+      "status": "submitted",
+      "success": false,
+      "requests": 5,
+      "decision_wall_s": 22.178,
+      "stop": null,
+      "http": null,
+      "hashes": {
+        "attempt.json": "811fb96e982e319d429bc79141cbb712a744528c31b4da778715d5fd44913676",
+        "trace.jsonl": "8d7eef9668bd2081c708772e7b6b618396b9eb73439071d621e7800b1648068e",
+        "record.json": "fb3edf3f2f92b671ce337067105564e936df6f9ac657532d8a5c0734f138a9bb"
+      },
+      "layout": {
+        "A": [
+          "grip_cap",
+          [
+            711,
+            40,
+            1007,
+            97
+          ]
+        ],
+        "B": [
+          "lift_to_workspace",
+          [
+            711,
+            106,
+            1007,
+            163
+          ]
+        ],
+        "C": [
+          "approach_cap",
+          [
+            711,
+            172,
+            1007,
+            229
+          ]
+        ],
+        "D": [
+          "grip_tube",
+          [
+            711,
+            238,
+            1007,
+            295
+          ]
+        ],
+        "E": [
+          "submit",
+          [
+            711,
+            304,
+            1007,
+            361
+          ]
+        ],
+        "F": [
+          "open_grippers",
+          [
+            711,
+            370,
+            1007,
+            427
+          ]
+        ],
+        "G": [
+          "support_tube",
+          [
+            711,
+            436,
+            1007,
+            493
+          ]
+        ],
+        "H": [
+          "unscrew_cap",
+          [
+            711,
+            502,
+            1007,
+            559
+          ]
+        ]
+      },
+      "revision": 2,
+      "initial_success": false,
+      "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+      "sim_s": 27.412,
+      "executed": [
+        {
+          "skill": "grip_tube",
+          "sim_s": 0.4,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 0.8,
+          "passed": false
+        },
+        {
+          "skill": "grip_tube",
+          "sim_s": 1.2,
+          "passed": false
+        },
+        {
+          "skill": "unscrew_cap",
+          "sim_s": 27.412,
+          "passed": false
+        },
+        {
+          "skill": "submit",
+          "sim_s": 27.412,
+          "passed": false
+        }
+      ],
+      "turns": [
+        {
+          "turn": 1,
+          "latency_s": 1.125,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1097,
+          "input_tokens": 1073,
+          "output_tokens": 24,
+          "frame_sha256": "f30faa1058033e46a8c62494dfbd8fb2e3694ae53d84429dbbfe3edef03c6cb7",
+          "label": "F",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 823,
+          "y": 398
+        },
+        {
+          "turn": 2,
+          "latency_s": 1.79,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1102,
+          "input_tokens": 1078,
+          "output_tokens": 24,
+          "frame_sha256": "89a97cb584a41cc9040e7b2a4ec00e238ab47d66d1bf8196888923965f89d2d1",
+          "label": "G",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 823,
+          "y": 461
+        },
+        {
+          "turn": 3,
+          "latency_s": 2.033,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1103,
+          "input_tokens": 1084,
+          "output_tokens": 19,
+          "frame_sha256": "d006e7033490ea6af3fdcf3a14b942a6db4eea6517954e37466b0e8d3ee4d1cf",
+          "label": "D",
+          "hit": "D",
+          "skill": "grip_tube",
+          "feedback": "grip_tube",
+          "controller_error": null,
+          "x": 814,
+          "y": 416
+        },
+        {
+          "turn": 4,
+          "latency_s": 1.59,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1114,
+          "input_tokens": 1090,
+          "output_tokens": 24,
+          "frame_sha256": "24afc8b279f519e323be2421f8bb913e286bbdbe6d34d40072e721b5280593b2",
+          "label": "H",
+          "hit": "H",
+          "skill": "unscrew_cap",
+          "feedback": "unscrew_cap",
+          "controller_error": null,
+          "x": 821,
+          "y": 828
+        },
+        {
+          "turn": 5,
+          "latency_s": 1.913,
+          "returned": "kimi-k3.1-pro",
+          "tokens": 1115,
+          "input_tokens": 1096,
+          "output_tokens": 19,
+          "frame_sha256": "0abc3e39ec56a12f45ee4eb0443eadfddbc54c3002554f1a4d45e62ddd1d85ee",
+          "label": "E",
+          "hit": "E",
+          "skill": "submit",
+          "feedback": "submit",
+          "controller_error": null,
+          "x": 862,
+          "y": 514
+        }
+      ],
+      "max_initial_pixel_delta": 0
+    }
+  ]
+}

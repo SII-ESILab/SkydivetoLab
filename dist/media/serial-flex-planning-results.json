@@ -1,0 +1,50 @@
+{
+  "schema": "skydivetolab.figure-provenance.v1",
+  "study": "serial-flex-planning-cli-20261219-v1",
+  "master_plan_sha256": "7ae39397d47989501118fd345a4144e28164b45d96c69abaf1a89a52720dfdac",
+  "sources": [
+    {
+      "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+      "sha256": "df831b42e56adb3de0547baf01b3c587c0bad577c907580ce1d5ad577b75beaa",
+      "plan_sha256": "d61f0f08d1106f163699238712b5f2c50f9e2e4f9b319ade04b97e82191adecf",
+      "review_sha256": "c27e1bc0408fd96733c0f713392fe93d4e634b533dc688b42bd4cd42478d015b",
+      "evaluated_implementation_commit": "8ab1d749c88a0592522d329786263f2c28d5645d"
+    },
+    {
+      "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+      "sha256": "d54d40d6e44e5c13bcf213f989bc4496e89d273e866d6993de6f3b72c7bceee8",
+      "plan_sha256": "b411ce884336f1f10f18d04e6dc68cf743695b1591cfb07bb056b3235c40a2b4",
+      "review_sha256": "d85ca911035c3d29d0293e094905665c5b4f9ac9309f9f6d9a4f4c0f8c3df87d",
+      "evaluated_implementation_commit": "8ab1d749c88a0592522d329786263f2c28d5645d"
+    }
+  ],
+  "continuation_audits": [
+    {
+      "path": "docs/evaluation/serial-flex-planning-continuation-20261219-1.json",
+      "sha256": "8b7aa2270acd0ca28997ebbeacd9d206413f9ef416487aecb3b217df358b8d87",
+      "decision": "Preserve Terra/planner/701 as an unknown infrastructure outcome without retry. Continue only the nine untouched master cells in their original order and unchanged settings; stop again on infrastructure.",
+      "continuation_script_sha256": "67add34ec1c0423591ab40ce70db615229f1034eb144dad0e1abf9401e748eef"
+    },
+    {
+      "path": "docs/evaluation/serial-flex-planning-continuation-20261219-2.json",
+      "sha256": "f313925b918bacb9f8efc32674f840fe8113e8c1b11faad93abb7989e41a2db0",
+      "decision": "Retain both Terra/701 planner and Terra/702 direct infrastructure outcomes as unknown, without retries. Continue only seven untouched cells in original order under unchanged source, model, task, timeout and common budgets. Stop again on infrastructure.",
+      "continuation_script_sha256": "45e00d3a780b4306e94313c014f07f71538730c801e71aee0534459e45c3a55a"
+    },
+    {
+      "path": "docs/evaluation/serial-flex-planning-continuation-20261219-3.json",
+      "sha256": "c6e4ce56236911cac02a21fe66a50fc23f4bd05978a43de5f81f9e0934bb0d7b",
+      "decision": "Retain all three request-timeout infrastructure outcomes as unknown without retries. Continue only the five untouched cells in original order with unchanged settings/source and the same stop rule. No whole-trial retry or timeout increase.",
+      "continuation_script_sha256": "f3280d086c83573dc72baf5a9fb4928a7d2354ef6c5693d76b4b1738ccfd071d"
+    },
+    {
+      "path": "docs/evaluation/serial-flex-planning-continuation-20261219-4.json",
+      "sha256": "1aca28a6f5936119a8194b05e526f950521e14bf1fba634b7738772d76978faf",
+      "decision": "Retain all four request-timeout infrastructure outcomes, including both seed702 Sol conditions, as unknown without retries. Continue only four untouched seed703 cells in original order under unchanged settings/source and the same stop rule. No outcome replacement or timeout increase.",
+      "continuation_script_sha256": "5e14a52112efd96642727d204922bf521efc0a8d9fc8166e5c10d6b35410e37f"
+    }
+  ],
+  "generator_sha256": "2e6a5077be98c4b0bf46a9764788df2f6944c6090aafb0612973fef6e53327af",
+  "image_sha256": "de82354f6133b41127075cf5df1c738de7bc8315c3516af63a714efe3b3d9d58",
+  "scope": "Exploratory variable-initialization adaptive-serial-v1 comparison; shared planner/worker budget, persistent worker in both conditions. Not ScienceCUA, randomized/held-out evidence or a model ranking."
+}

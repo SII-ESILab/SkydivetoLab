@@ -1,0 +1,1 @@
+Complete the thermal cycler task using only the visible robot skill buttons on this page. Close and secure the thermal cycler lid, then Submit for evaluation. Observe the camera after actions. Stop after submitting and reading the original task grader. Do not start a new run or navigate away. Do not open developer tools, terminals, source code, DOM or APIs.

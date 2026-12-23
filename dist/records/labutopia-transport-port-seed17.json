@@ -1,0 +1,391 @@
+{
+  "schema": "skydive-lab.task-port.v1",
+  "project": "LabUtopia",
+  "task": "labutopia-transport",
+  "task_name": "Beaker transport",
+  "implementation": "mujoco-task-port",
+  "upstream_native": false,
+  "implementation_sha256": "f69730402cb704590cc62808af7786ebf8ace2d7d41bf5822fc1232a7d3758cc",
+  "task_source_revision": "8df72784265c375a327ffa3f0a0cf8c676f229a7",
+  "official_skydive": false,
+  "run_id": "67a64fcf-f5d0-4ce3-82bb-cf2d36bba358",
+  "seed": 17,
+  "sim_s": 8.4,
+  "wall_s": 0.862,
+  "actions": 9,
+  "budget": 30,
+  "sealed": true,
+  "success": true,
+  "checks": [
+    {
+      "id": "pickup",
+      "label": "Pickup completed",
+      "passed": true
+    },
+    {
+      "id": "position",
+      "label": "Target error <50 mm",
+      "passed": true,
+      "value": 0.23,
+      "unit": "mm"
+    },
+    {
+      "id": "height",
+      "label": "Height error <20 mm",
+      "passed": true,
+      "value": 15.11,
+      "unit": "mm"
+    },
+    {
+      "id": "release",
+      "label": "Gripper clear >50 mm",
+      "passed": true,
+      "value": 194.4,
+      "unit": "mm"
+    }
+  ],
+  "sample_position_m": [
+    0.1999,
+    -0.23979,
+    0.79735
+  ],
+  "grasped": false,
+  "stage": 0,
+  "history": [
+    {
+      "action": "approach_object",
+      "label": "Approach object",
+      "before_sim_s": 0.4,
+      "after_sim_s": 1.55,
+      "wall_s": 0.0804,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": false
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": false,
+          "value": 374.91,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": true,
+          "value": 0.01,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": true,
+          "value": 174.96,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "descend",
+      "label": "Lower gripper",
+      "before_sim_s": 1.55,
+      "after_sim_s": 2.7,
+      "wall_s": 0.1214,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": false
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": false,
+          "value": 374.9,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": true,
+          "value": 0.01,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": false,
+          "value": 14.27,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "grasp",
+      "label": "Grasp object",
+      "before_sim_s": 2.7,
+      "after_sim_s": 3.2,
+      "wall_s": 0.0438,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": false
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": false,
+          "value": 374.95,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": true,
+          "value": 0.11,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": false,
+          "value": 13.13,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "lift",
+      "label": "Lift object",
+      "before_sim_s": 3.2,
+      "after_sim_s": 4.35,
+      "wall_s": 0.0908,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": true
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": false,
+          "value": 374.97,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": false,
+          "value": 168.68,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": false,
+          "value": 13.19,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "move_target",
+      "label": "Move above target",
+      "before_sim_s": 4.35,
+      "after_sim_s": 5.5,
+      "wall_s": 0.0961,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": true
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": true,
+          "value": 2.87,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": false,
+          "value": 194.27,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": false,
+          "value": 13.19,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "lower_target",
+      "label": "Lower onto target",
+      "before_sim_s": 5.5,
+      "after_sim_s": 6.65,
+      "wall_s": 0.0869,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": true
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": true,
+          "value": 0.34,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": true,
+          "value": 18.9,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": false,
+          "value": 13.19,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "release",
+      "label": "Release object",
+      "before_sim_s": 6.65,
+      "after_sim_s": 7.25,
+      "wall_s": 0.0444,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": true
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": true,
+          "value": 0.36,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": true,
+          "value": 15.03,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": false,
+          "value": 15.87,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "retreat",
+      "label": "Withdraw gripper",
+      "before_sim_s": 7.25,
+      "after_sim_s": 8.4,
+      "wall_s": 0.0837,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": true
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": true,
+          "value": 0.23,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": true,
+          "value": 15.11,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": true,
+          "value": 194.4,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "action": "submit",
+      "label": "Submit run",
+      "before_sim_s": 8.4,
+      "after_sim_s": 8.4,
+      "wall_s": 0.0,
+      "error": null,
+      "checks": [
+        {
+          "id": "pickup",
+          "label": "Pickup completed",
+          "passed": true
+        },
+        {
+          "id": "position",
+          "label": "Target error <50 mm",
+          "passed": true,
+          "value": 0.23,
+          "unit": "mm"
+        },
+        {
+          "id": "height",
+          "label": "Height error <20 mm",
+          "passed": true,
+          "value": 15.11,
+          "unit": "mm"
+        },
+        {
+          "id": "release",
+          "label": "Gripper clear >50 mm",
+          "passed": true,
+          "value": 194.4,
+          "unit": "mm"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "operator": "reference-controller",
+    "trial_kind": "development",
+    "assistance": "fixed skill sequence; proximity-gated grasp weld",
+    "official_skydive": false
+  },
+  "scene_sha256": "6170fc6ef8885d5d0cfb0604c8ad7c8d7cde80c7425180497feef92d9f6f9eeb",
+  "mujoco_version": "3.3.0",
+  "interface_level": "high-level robot skills + 20 mm Cartesian jogs",
+  "grasp_model": "proximity-gated weld; not contact-only grasping",
+  "goal": "Pick up the beaker and place it on the marked platform, then withdraw the gripper."
+}

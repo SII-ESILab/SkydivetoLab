@@ -1,0 +1,391 @@
+{
+  "schema": "skydive-lab/run-v1",
+  "version": "0.1.0",
+  "task": "recovery",
+  "seed": 303,
+  "actions": [
+    {
+      "step": 1,
+      "time_s": 1,
+      "action": {
+        "type": "inspect"
+      },
+      "receipt": {
+        "message": "The lid is open. Close the lid, then clear the fault.",
+        "reader": {
+          "lid": "open",
+          "calibrated": true,
+          "fault": "LID_INTERLOCK"
+        }
+      }
+    },
+    {
+      "step": 2,
+      "time_s": 3,
+      "action": {
+        "type": "close_lid"
+      },
+      "receipt": {
+        "message": "Reader lid closed."
+      }
+    },
+    {
+      "step": 3,
+      "time_s": 5,
+      "action": {
+        "type": "clear_fault"
+      },
+      "receipt": {
+        "message": "Fault cleared. Reader ready."
+      }
+    },
+    {
+      "step": 4,
+      "time_s": 17,
+      "action": {
+        "type": "transfer",
+        "from": "S1",
+        "to": "A1",
+        "volume": 20
+      },
+      "receipt": {
+        "message": "Transferred 20 µL from S1 to A1.",
+        "moved_ul": 20
+      }
+    },
+    {
+      "step": 5,
+      "time_s": 25,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 6,
+      "time_s": 37,
+      "action": {
+        "type": "transfer",
+        "from": "S1",
+        "to": "A1",
+        "volume": 30
+      },
+      "receipt": {
+        "message": "Transferred 30 µL from S1 to A1.",
+        "moved_ul": 30
+      }
+    },
+    {
+      "step": 7,
+      "time_s": 45,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 8,
+      "time_s": 63,
+      "action": {
+        "type": "measure",
+        "well": "A1"
+      },
+      "receipt": {
+        "id": 1,
+        "well": "A1",
+        "absorbance": null,
+        "status": "OVER_RANGE",
+        "time_s": 63,
+        "message": "Signal exceeds 0.95 AU. Dilute the sample and measure again."
+      }
+    },
+    {
+      "step": 9,
+      "time_s": 75,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "A1",
+        "volume": 250
+      },
+      "receipt": {
+        "message": "Transferred 250 µL from B0 to A1.",
+        "moved_ul": 250
+      }
+    },
+    {
+      "step": 10,
+      "time_s": 83,
+      "action": {
+        "type": "mix",
+        "well": "A1"
+      },
+      "receipt": {
+        "message": "A1 mixed.",
+        "well": "A1"
+      }
+    },
+    {
+      "step": 11,
+      "time_s": 101,
+      "action": {
+        "type": "measure",
+        "well": "A1"
+      },
+      "receipt": {
+        "id": 2,
+        "well": "A1",
+        "absorbance": 0.5745,
+        "status": "VALID",
+        "time_s": 101,
+        "message": "Absorbance 0.5745 AU."
+      }
+    },
+    {
+      "step": 12,
+      "time_s": 101,
+      "action": {
+        "type": "submit",
+        "concentration": 172.35
+      },
+      "receipt": {
+        "message": "Task completed.",
+        "result": {
+          "success": true,
+          "score": 1,
+          "submitted_um": 172.35,
+          "actual_um": 172.48,
+          "relative_error": 0.00075,
+          "valid_measurements": 1,
+          "reader_ready": true
+        }
+      }
+    }
+  ],
+  "result": {
+    "success": true,
+    "score": 1,
+    "submitted_um": 172.35,
+    "actual_um": 172.48,
+    "relative_error": 0.00075,
+    "valid_measurements": 1,
+    "reader_ready": true
+  },
+  "run_id": "20261218T223740-recovery-r3-115e58",
+  "trial_revision": "browser-experiments-v1",
+  "engine_sha256": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+  "metadata": {
+    "operator": "codex-session-screen-json-v2 / gpt-5.6-terra",
+    "model_id": "gpt-5.6-terra",
+    "agent_method": "codex-session-screen-json-v2",
+    "cohort": "browser-chemistry-cli-20261219-v1",
+    "trial_kind": "agent_trial",
+    "official_skydive": false,
+    "client": "Official Codex CLI persistent app-server session",
+    "assistance": "Visible objective and browser controls; no procedural notes",
+    "elapsed_wall_s": 124.02
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T223740-recovery-r3-115e58",
+    "guidance": "goal-only",
+    "human_interventions": 0,
+    "screen_only": true,
+    "task_validity": "active",
+    "timing_scope": "Client page start to visible submission; includes setup. Replay does not certify wall time."
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 5.51,
+        "input_tokens": 6314,
+        "output_tokens": 72,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.632,
+        "input_tokens": 7858,
+        "output_tokens": 80,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.208,
+        "input_tokens": 9428,
+        "output_tokens": 68,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.525,
+        "input_tokens": 11017,
+        "output_tokens": 82,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.745,
+        "input_tokens": 12639,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.312,
+        "input_tokens": 14252,
+        "output_tokens": 159,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.314,
+        "input_tokens": 15989,
+        "output_tokens": 63,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.627,
+        "input_tokens": 17648,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.301,
+        "input_tokens": 19317,
+        "output_tokens": 120,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.268,
+        "input_tokens": 21070,
+        "output_tokens": 67,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.012,
+        "input_tokens": 22783,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.314,
+        "input_tokens": 24494,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.411,
+        "input_tokens": 26232,
+        "output_tokens": 69,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.024,
+        "input_tokens": 27995,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.711,
+        "input_tokens": 29762,
+        "output_tokens": 160,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.77,
+        "input_tokens": 31653,
+        "output_tokens": 68,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.823,
+        "input_tokens": 33470,
+        "output_tokens": 79,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 7.191,
+        "input_tokens": 35304,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.251,
+        "input_tokens": 37108,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.326,
+        "input_tokens": 38892,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.12,
+        "input_tokens": 40684,
+        "output_tokens": 70,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.461,
+        "input_tokens": 42483,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.017,
+        "input_tokens": 44274,
+        "output_tokens": 80,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.725,
+        "input_tokens": 46095,
+        "output_tokens": 112,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.326,
+        "input_tokens": 47947,
+        "output_tokens": 55,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.623,
+        "input_tokens": 49738,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full completed policy request; hidden SDK transport retries excluded."
+  }
+}

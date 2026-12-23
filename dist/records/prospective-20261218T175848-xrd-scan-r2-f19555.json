@@ -1,0 +1,711 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "xrd-scan",
+  "instrument": "xrd",
+  "run_id": "f6b333ef-6da3-467b-9b63-df2521c8e348",
+  "started_at": "2026-12-18T17:58:55.239Z",
+  "wall_s": 27.34,
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective)",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "model_id": null,
+    "cohort": "comparison-20261219-screen-v1"
+  },
+  "task_revision": "original-scope-v1",
+  "adapter_version": null,
+  "adapter_checks": [],
+  "logging_version": "cross-document-v2",
+  "document_sessions": [
+    {
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "ready_at_wall_s": 1.15
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 1.55,
+      "target": "SPAN",
+      "x": 276,
+      "y": 160,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 1.92
+    },
+    {
+      "type": "click",
+      "at_s": 1.55,
+      "target": "SPAN",
+      "x": 276,
+      "y": 160,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 1.92
+    },
+    {
+      "type": "pointerup",
+      "at_s": 2.22,
+      "target": "SPAN",
+      "x": 330,
+      "y": 160,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 2.58
+    },
+    {
+      "type": "click",
+      "at_s": 2.22,
+      "target": "SPAN",
+      "x": 330,
+      "y": 160,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 2.58
+    },
+    {
+      "type": "pointerup",
+      "at_s": 2.4,
+      "target": "controls-left",
+      "x": 247,
+      "y": 256,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 2.76
+    },
+    {
+      "type": "click",
+      "at_s": 2.4,
+      "target": "controls-left",
+      "x": 247,
+      "y": 256,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 2.76
+    },
+    {
+      "type": "pointerup",
+      "at_s": 3.52,
+      "target": "SPAN",
+      "x": 330,
+      "y": 160,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 3.87
+    },
+    {
+      "type": "click",
+      "at_s": 3.52,
+      "target": "SPAN",
+      "x": 330,
+      "y": 160,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 3.87
+    },
+    {
+      "type": "pointerup",
+      "at_s": 4.27,
+      "target": "ui-id-4",
+      "x": 248,
+      "y": 256,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 4.64
+    },
+    {
+      "type": "click",
+      "at_s": 4.27,
+      "target": "ui-id-4",
+      "x": 248,
+      "y": 256,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 4.64
+    },
+    {
+      "type": "pointerup",
+      "at_s": 4.94,
+      "target": "btn-doors",
+      "x": 278,
+      "y": 213,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 5.3
+    },
+    {
+      "type": "click",
+      "at_s": 4.94,
+      "target": "btn-doors",
+      "x": 278,
+      "y": 213,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 5.3
+    },
+    {
+      "type": "pointerup",
+      "at_s": 8.09,
+      "target": "btn-doors",
+      "x": 278,
+      "y": 213,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 8.44
+    },
+    {
+      "type": "click",
+      "at_s": 8.09,
+      "target": "btn-doors",
+      "x": 278,
+      "y": 213,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 8.44
+    },
+    {
+      "type": "pointerup",
+      "at_s": 9.83,
+      "target": "btn-standby",
+      "x": 148,
+      "y": 323,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 10.19
+    },
+    {
+      "type": "click",
+      "at_s": 9.83,
+      "target": "btn-standby",
+      "x": 148,
+      "y": 323,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 10.19
+    },
+    {
+      "type": "pointerup",
+      "at_s": 16.55,
+      "target": "SPAN",
+      "x": 222,
+      "y": 536,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 16.91
+    },
+    {
+      "type": "click",
+      "at_s": 16.55,
+      "target": "SPAN",
+      "x": 222,
+      "y": 536,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 16.91
+    },
+    {
+      "type": "pointerup",
+      "at_s": 18.38,
+      "target": "ui-id-24",
+      "x": 153,
+      "y": 531,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 18.73
+    },
+    {
+      "type": "click",
+      "at_s": 18.38,
+      "target": "ui-id-24",
+      "x": 153,
+      "y": 531,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 18.73
+    },
+    {
+      "type": "pointerup",
+      "at_s": 18.94,
+      "target": "SPAN",
+      "x": 410,
+      "y": 463,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 19.29
+    },
+    {
+      "type": "click",
+      "at_s": 18.94,
+      "target": "SPAN",
+      "x": 410,
+      "y": 463,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 19.29
+    },
+    {
+      "type": "pointerup",
+      "at_s": 19.68,
+      "target": "ui-id-27",
+      "x": 355,
+      "y": 512,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 20.04
+    },
+    {
+      "type": "click",
+      "at_s": 19.68,
+      "target": "ui-id-27",
+      "x": 355,
+      "y": 512,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 20.04
+    },
+    {
+      "type": "pointerup",
+      "at_s": 21.06,
+      "target": "btn-start-scan",
+      "x": 180,
+      "y": 574,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 21.41
+    },
+    {
+      "type": "click",
+      "at_s": 21.06,
+      "target": "btn-start-scan",
+      "x": 180,
+      "y": 574,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 21.41
+    },
+    {
+      "type": "pointerup",
+      "at_s": 26.4,
+      "target": "btn-save-dff",
+      "x": 350,
+      "y": 574,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 26.75
+    },
+    {
+      "type": "click",
+      "at_s": 26.4,
+      "target": "btn-save-dff",
+      "x": 350,
+      "y": 574,
+      "document_id": "c32100e7-20ad-4f01-af4c-9b947a769ddd",
+      "at_run_s": 26.75
+    }
+  ],
+  "upstream": {
+    "task_id": "XRD-Scan-And-Save-01",
+    "episode_id": "xrd_ep_mxtala9k_35v9",
+    "env": "XRD_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T17:58:55.544Z",
+      "end_time": "2026-12-18T17:59:22.577Z",
+      "duration_sec": 27.033100000023843
+    },
+    "summary": {
+      "optimal_steps": 12,
+      "actual_steps": 8,
+      "step_efficiency": 1.5
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 1,
+      "text_grounding_accuracy": 1,
+      "state_grounding_accuracy": 0.7142857142857143
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectSpecimen",
+        "success": true,
+        "attempts": 2,
+        "phase": "setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Specimen dropdown is set to a non-empty valid sample."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "OpenDoors",
+        "success": true,
+        "attempts": 2,
+        "phase": "chamber_transition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber door opens and the sample-loading transition begins."
+      },
+      {
+        "subtask_id": "S2a",
+        "name": "CloseDoors",
+        "success": true,
+        "attempts": 2,
+        "phase": "chamber_transition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber door closes after loading and the system returns to a closed state."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "PowerUp",
+        "success": true,
+        "attempts": 2,
+        "phase": "power_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Standby is engaged and power reaches the ready state."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "SetAngles",
+        "success": false,
+        "attempts": 0,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Start/end angles remain within bounds and satisfy start_angle < end_angle - 5."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "SetStepSize",
+        "success": true,
+        "attempts": 2,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A legal non-empty STEP SIZE option is selected."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "SetScanRate",
+        "success": true,
+        "attempts": 2,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A legal non-empty SCAN RATE option is selected."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "RunScan",
+        "success": true,
+        "attempts": 2,
+        "phase": "execution",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Scan starts only after parameters are ready and completes until Save becomes available."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "SaveResult",
+        "success": true,
+        "attempts": 2,
+        "phase": "finalization",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The diffraction result is exported only after scan completion."
+      }
+    ],
+    "steps": [
+      {
+        "index": 0,
+        "timestamp_offset_sec": 4.306900000035763,
+        "subtask_id": "S1",
+        "action_type": "select",
+        "target": {
+          "dom_selector": "#specimen",
+          "bbox": [],
+          "text": "Aluminium"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "Aluminium",
+        "state_snapshot": {
+          "specimen_selected": null,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 1,
+        "timestamp_offset_sec": 4.9821999999880795,
+        "subtask_id": "S2",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-doors",
+          "bbox": [],
+          "text": "OPEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 2,
+        "timestamp_offset_sec": 8.127600000023842,
+        "subtask_id": "S2a",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-doors",
+          "bbox": [],
+          "text": "CLOSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": true,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 3,
+        "timestamp_offset_sec": 9.869400000035762,
+        "subtask_id": "S3",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-standby",
+          "bbox": [],
+          "text": "off"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 4,
+        "timestamp_offset_sec": 18.416100000023842,
+        "subtask_id": "S5",
+        "action_type": "select",
+        "target": {
+          "dom_selector": "#step",
+          "bbox": [],
+          "text": "0.01°"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "0.01°",
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 5,
+        "timestamp_offset_sec": 19.719600000023842,
+        "subtask_id": "S6",
+        "action_type": "select",
+        "target": {
+          "dom_selector": "#time-step",
+          "bbox": [],
+          "text": "0.2 deg/sec"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "0.2 deg/sec",
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 6,
+        "timestamp_offset_sec": 21.097100000023843,
+        "subtask_id": "S7",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-start-scan",
+          "bbox": [],
+          "text": "START SCAN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0.2,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": true,
+          "scan_ready": true,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 7,
+        "timestamp_offset_sec": 26.43360000002384,
+        "subtask_id": "S8",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-save-dff",
+          "bbox": [],
+          "text": "SAVE DIFFRACTOGRAM"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0.2,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": true,
+          "scan_ready": true,
+          "save_enabled": true
+        },
+        "reward": null,
+        "agent_comment": null
+      }
+    ]
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "passed": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "success": false,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T175848-xrd-scan-r2-f19555",
+    "guidance": "goal-only",
+    "budget_s": 180,
+    "human_interventions": 0,
+    "screen_only": true,
+    "selection": "prospective repeated trial; retain all attempts"
+  }
+}

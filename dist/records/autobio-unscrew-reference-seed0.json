@@ -1,0 +1,95 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "AutoBio expert-derived reference",
+    "trial_kind": "development",
+    "assistance": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller.",
+    "interface_level": "high-level controller skills"
+  },
+  "project": "AutoBio",
+  "task": "screw_loosen",
+  "seed": 0,
+  "run_id": "f30aaa7f-3361-4e13-9768-7a96b404ce5f",
+  "interface": "screen UI / high-level controller skills",
+  "sim_s": 27.298,
+  "native_success": true,
+  "sealed": true,
+  "actions": 8,
+  "budget": 24,
+  "history": [
+    {
+      "action": "open_grippers",
+      "before_sim_s": 0.0,
+      "after_sim_s": 0.8,
+      "at_wall_s": 0.0292,
+      "wall_s": 0.8028,
+      "native_success": false
+    },
+    {
+      "action": "approach_cap",
+      "before_sim_s": 0.8,
+      "after_sim_s": 4.494,
+      "at_wall_s": 0.8323,
+      "wall_s": 2.3354,
+      "native_success": false
+    },
+    {
+      "action": "grip_cap",
+      "before_sim_s": 4.494,
+      "after_sim_s": 4.894,
+      "at_wall_s": 3.1678,
+      "wall_s": 0.3174,
+      "native_success": false
+    },
+    {
+      "action": "lift_to_workspace",
+      "before_sim_s": 4.894,
+      "after_sim_s": 6.368,
+      "at_wall_s": 3.4854,
+      "wall_s": 1.6026,
+      "native_success": false
+    },
+    {
+      "action": "support_tube",
+      "before_sim_s": 6.368,
+      "after_sim_s": 7.314,
+      "at_wall_s": 5.0883,
+      "wall_s": 0.9857,
+      "native_success": false
+    },
+    {
+      "action": "grip_tube",
+      "before_sim_s": 7.314,
+      "after_sim_s": 7.714,
+      "at_wall_s": 6.0742,
+      "wall_s": 0.4994,
+      "native_success": false
+    },
+    {
+      "action": "unscrew_cap",
+      "before_sim_s": 7.714,
+      "after_sim_s": 27.298,
+      "at_wall_s": 6.5739,
+      "wall_s": 23.2071,
+      "native_success": true
+    },
+    {
+      "action": "submit",
+      "before_sim_s": 27.298,
+      "after_sim_s": 27.298,
+      "at_wall_s": 29.7813,
+      "wall_s": 0.0,
+      "native_success": true
+    }
+  ],
+  "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+  "cap_body_height_m": 0.152456,
+  "wall_s": 29.781,
+  "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+  "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+  "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller.",
+  "negative_control_initial_success": false
+}

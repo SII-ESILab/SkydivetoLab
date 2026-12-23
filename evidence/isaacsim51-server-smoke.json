@@ -1,0 +1,18 @@
+{
+  "schema": "skydive-lab.environment-probe.v1",
+  "checked_at": "2026-12-16",
+  "package": "isaacsim",
+  "version": "5.1.0",
+  "gpu": "RTX 4090",
+  "driver": "550.163.01",
+  "installation": "completed in isolated Python environment on node temporary storage",
+  "simulation_app_started": true,
+  "physics_steps_completed": 20,
+  "renderer_verified": false,
+  "native_labutopia_task_tested": false,
+  "remaining_issues": [
+    "missing libGL.so.1 reported by optional renderer plugin",
+    "CUDA GPU not available to PhysX / rendering not yet verified"
+  ],
+  "priority": "keep working local MuJoCo tasks; native visual integration deferred unless quick to resolve"
+}

@@ -1,0 +1,22 @@
+{
+  "cohort": "autobio-cap-removal-20261219-v1",
+  "frozen_before_trials": true,
+  "task": "screw_loosen",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "budget_s": 180,
+  "max_skill_actions": 24,
+  "agent": "Skydive via Freefall 0.4.2",
+  "guidance": "goal-only, no action sequence",
+  "interface": "screen-only selection of expert-derived object-aware skills",
+  "grader": "Unchanged upstream cap separation/contact predicate; not torque or sterility validation",
+  "primary_outcome": "submitted and native_success; unsubmitted counts as failure",
+  "infrastructure_failures": "Retain separately; no automatic retry",
+  "all_attempts_retained": true
+}

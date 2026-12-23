@@ -1,0 +1,23 @@
+#decoder-transfer{scroll-margin-top:80px;--dt:#086a69}
+#decoder-transfer .dt-controls{display:flex;gap:6px;flex-wrap:wrap}
+#decoder-transfer :is(button,select){background:white;color:#17344b;border:1px solid #bfd0d7;border-radius:7px;font:inherit;font-size:14px;font-weight:600;padding:9px 12px;cursor:pointer}
+#decoder-transfer button[aria-pressed=true]{background:var(--dt);color:white;border-color:var(--dt)}
+#decoder-transfer .dt-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4%}
+#decoder-transfer h3{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:17px;margin:14px 0 6px;min-height:42px;gap:6px}
+#decoder-transfer table{font-size:15px;width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+#decoder-transfer :is(th,td){text-align:right;padding:11px 5px;border-bottom:1px solid #dae4e7}
+#decoder-transfer th:first-child{text-align:left}
+#decoder-transfer thead{font-size:13px;color:#567081}
+#decoder-transfer :is(b,span,strong){color:var(--dt)}
+#decoder-transfer [aria-live] p{font-size:15px;line-height:1.6;color:#496172;margin:14px 0}
+#decoder-transfer a{color:var(--dt);font-weight:600}
+#decoder-transfer .dt-scores{display:grid;grid-template-columns:repeat(3,1fr);background:#ecf6f5;padding:18px;border-radius:8px;gap:12px}
+#decoder-transfer strong{display:block;font-size:clamp(19px,2vw,25px);margin-top:5px}
+@media(max-width:850px){
+ #decoder-transfer .dt-split,#decoder-transfer .dt-scores{grid-template-columns:1fr;gap:8px}
+ #decoder-transfer .dt-scores div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px}
+ #decoder-transfer table{font-size:13px}
+ #decoder-transfer :is(th,td){padding:9px 2px}
+ #decoder-transfer strong{font-size:17px}
+}
+#decoder-transfer #dt-skill{appearance:auto;width:auto;min-width:145px;padding:7px 12px}

@@ -1,0 +1,171 @@
+{
+  "schema": "skydivetolab.resource-comparison-continuation.v1",
+  "created_at": "2026-12-19T08:43:31.521039+00:00",
+  "reviewed_by": "Codex evaluator",
+  "master_plan": "docs/evaluation/xrd-resource-comparison-20261219-v1.json",
+  "master_plan_sha256": "b5dbe1e477fe88b0c05d07ab096285be68195e8d71af182f4211cb605412a040",
+  "preserved_prefix": [
+    {
+      "cell": {
+        "cohort": "xrd-resource-goal-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-sol",
+        "repeat": 1
+      },
+      "attempt_id": "20261219T080812-xrd-scan-r1-3565c8",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "52929089303f3c6e43fe994e6cd2a52f68b8af3d203bb33b179d231e5596ad58",
+      "review_sha256": "ad2306a46da4407ffd01badcdee56936cc5fe4c4094bfb7c9997001a62425871"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-library-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-sol",
+        "repeat": 1
+      },
+      "attempt_id": "20261219T080952-xrd-scan-r1-500947",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "cd4cce8df29848780128d148f6c5ee0697f252c47872a5722eb7340868e55e7c",
+      "review_sha256": "faf71c2993f47def080e6f58bd326c64046c270cc9c7143e8c53e4e3632b5601"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-library-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-terra",
+        "repeat": 1
+      },
+      "attempt_id": "20261219T081138-xrd-scan-r1-b01294",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "ce3e78fd1591f42b081686046ae3f51e3133fcf975d852bb449134c57ac758b5",
+      "review_sha256": "d02b7e0ba1bcef819b1445b2ed1e134dc327685890f697b0ce1951c0ba80a3d4"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-goal-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-terra",
+        "repeat": 1
+      },
+      "attempt_id": "20261219T081404-xrd-scan-r1-334ee6",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "7c6d0898b11abbb5fdc982867d2c0276eae4b2bb1adbabe140dd0066a6bed5b0",
+      "review_sha256": "d3ee6694d409ccdacf368c083f2be7d17bd6b7641246cdc00b6bf9e3f5a71005"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-goal-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-terra",
+        "repeat": 2
+      },
+      "attempt_id": "20261219T081611-xrd-scan-r2-bdc872",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "02fe9a39a67e076f9e3f792963d6aceedb28db26b351d40efd476155efc495f6",
+      "review_sha256": "e21cef85148d21be41c3ffb5e204522788d0fe2b810e26f129de0bc77bb257e2"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-library-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-terra",
+        "repeat": 2
+      },
+      "attempt_id": "20261219T081816-xrd-scan-r2-3da319",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "9656594df5981b0a3383f29633d7f221a8c4bd3a4b1e82a45f0857ddca7e79f0",
+      "review_sha256": "3a905d0ab73449785d4a050224806ced40498ca36dd77a3908c972192e3cab87"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-library-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-sol",
+        "repeat": 2
+      },
+      "attempt_id": "20261219T082028-xrd-scan-r2-a592e2",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "6a971476b7523440f47b5ab9726d20a1036fd55a41c8c8d684c39f2e072f7d78",
+      "review_sha256": "1678e52ae6adb7ce2cdf57222a72fc6686190e127a13f636522f8f8c6a86f72a"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-goal-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-sol",
+        "repeat": 2
+      },
+      "attempt_id": "20261219T082303-xrd-scan-r2-dfb780",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "e6c906c6cb67ee4d605479e3d6a1569eb2204245982c44481d52fc8522471e64",
+      "review_sha256": "4962d40c63394b9a81b592d03116e1ea7203f279c6822d12a1d96038ce48517c"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-goal-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-sol",
+        "repeat": 3
+      },
+      "attempt_id": "20261219T082443-xrd-scan-r3-988f15",
+      "status": "submitted",
+      "outcome": false,
+      "manifest_sha256": "4b4257bb7d443225269a59d4001eb46be139d886e3b1588cf7145ccaf7c1809c",
+      "review_sha256": "019b69c6b2e23206a0321d274a8151c2cc17e344059c8b60555681914a7fe7d2"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-library-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-sol",
+        "repeat": 3
+      },
+      "attempt_id": "20261219T082634-xrd-scan-r3-b86396",
+      "status": "infrastructure_error",
+      "outcome": null,
+      "manifest_sha256": "c401fead7ea9956e07e23d7c79f4107a468254234db3b5e48418eb892991ab45",
+      "review_sha256": "8f92657764f027c4a97f0f9dd2e2c7b4be39e84c0a5388fb243dd66e7c255f35"
+    },
+    {
+      "cell": {
+        "cohort": "xrd-resource-library-cli-20261219-v1",
+        "task": "xrd-scan",
+        "model": "gpt-5.6-terra",
+        "repeat": 3
+      },
+      "attempt_id": "20261219T083736-xrd-scan-r3-800125",
+      "status": "infrastructure_error",
+      "outcome": null,
+      "manifest_sha256": "a132403e7461633941030d46e49b2961139a34dd3e4bef757cfe5050acbb6b05",
+      "review_sha256": "12a247e3e0e55f4ae562c61e640fc9309a87fe998d093890928d1b94dac643b1"
+    }
+  ],
+  "remaining_cells": [
+    {
+      "cohort": "xrd-resource-goal-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-terra",
+      "repeat": 3
+    }
+  ],
+  "reason": "The eleventh original cell also stopped on its unchanged first-request 40-second timeout, with zero completed replies and no task actions. Native metadata records responseStreamDisconnected/reconnecting events, with no established root cause or quota/authentication finding. Preserve both unknown attempts and continue only the final never-started goal-only Terra/repetition3 cell under its original settings.",
+  "settings_unchanged": true,
+  "models_library_task_grader_and_interface_unchanged": true,
+  "whole_trial_retry": false,
+  "retry_failed_cell": false,
+  "timeout_or_budget_increase": false,
+  "evaluation_feedback_supplied": false,
+  "approved_scope": "Only original cell 12. No replacement of either failed library cell, no library/task/model/interface/budget/timeout change, and no additional cell after this one.",
+  "continuation_runner_sha256": "ad72ce8a467dc5156d1222dc08b4884bb479664567fe45ba2ea43e618e1ba234",
+  "limits": "Post-hoc audited continuation with an explicit timing gap; not randomized or a causal ranking. No attempt replacement or new trial conditions.",
+  "previous_continuation_sha256": "729d8a6d5dc58d685cb1c995d30e8d026efd2f0e988e19866a0c5f6302a3c6a4"
+}

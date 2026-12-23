@@ -1,0 +1,984 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "xrd-scan",
+  "instrument": "xrd",
+  "run_id": "819cba8d-72df-49b5-abb0-838ca259305b",
+  "started_at": "2026-12-18T20:59:20.574Z",
+  "wall_s": 100.54,
+  "metadata": {
+    "operator": "codex-session-screen-json-v2 / gpt-5.6-sol / static-notes",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints; static procedural notes",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "model_id": "gpt-5.6-sol",
+    "provider": "ChatGPT-Codex-CLI",
+    "agent_method": "codex-session-screen-json-v2",
+    "cohort": "codex-session-static-notes-20261219-v1"
+  },
+  "task_revision": "original-scope-v1",
+  "adapter_version": null,
+  "adapter_checks": [],
+  "logging_version": "cross-document-v2",
+  "document_sessions": [
+    {
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "ready_at_wall_s": 1.41
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 8.23,
+      "target": "SPAN",
+      "x": 279,
+      "y": 160,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 9.4
+    },
+    {
+      "type": "click",
+      "at_s": 8.23,
+      "target": "SPAN",
+      "x": 279,
+      "y": 160,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 9.4
+    },
+    {
+      "type": "pointerup",
+      "at_s": 11.59,
+      "target": "ui-id-4",
+      "x": 240,
+      "y": 256,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 12.78
+    },
+    {
+      "type": "click",
+      "at_s": 11.59,
+      "target": "ui-id-4",
+      "x": 240,
+      "y": 256,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 12.78
+    },
+    {
+      "type": "pointerup",
+      "at_s": 14.78,
+      "target": "btn-doors",
+      "x": 279,
+      "y": 214,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 15.94
+    },
+    {
+      "type": "click",
+      "at_s": 14.78,
+      "target": "btn-doors",
+      "x": 279,
+      "y": 214,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 15.94
+    },
+    {
+      "type": "pointerup",
+      "at_s": 26.72,
+      "target": "btn-doors",
+      "x": 279,
+      "y": 214,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 27.89
+    },
+    {
+      "type": "click",
+      "at_s": 26.72,
+      "target": "btn-doors",
+      "x": 279,
+      "y": 214,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 27.89
+    },
+    {
+      "type": "pointerup",
+      "at_s": 39.07,
+      "target": "btn-standby",
+      "x": 148,
+      "y": 324,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 40.24
+    },
+    {
+      "type": "click",
+      "at_s": 39.07,
+      "target": "btn-standby",
+      "x": 148,
+      "y": 324,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 40.24
+    },
+    {
+      "type": "pointerup",
+      "at_s": 50.38,
+      "target": "btn-start-up",
+      "x": 197,
+      "y": 476,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 51.56
+    },
+    {
+      "type": "click",
+      "at_s": 50.38,
+      "target": "btn-start-up",
+      "x": 197,
+      "y": 476,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 51.56
+    },
+    {
+      "type": "pointerup",
+      "at_s": 53.78,
+      "target": "SPAN",
+      "x": 187,
+      "y": 536,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 54.96
+    },
+    {
+      "type": "click",
+      "at_s": 53.78,
+      "target": "SPAN",
+      "x": 187,
+      "y": 536,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 54.96
+    },
+    {
+      "type": "pointerup",
+      "at_s": 61.67,
+      "target": "ui-id-24",
+      "x": 151,
+      "y": 530,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 62.84
+    },
+    {
+      "type": "click",
+      "at_s": 61.67,
+      "target": "ui-id-24",
+      "x": 151,
+      "y": 530,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 62.84
+    },
+    {
+      "type": "pointerup",
+      "at_s": 66.8,
+      "target": "SPAN",
+      "x": 372,
+      "y": 463,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 67.97
+    },
+    {
+      "type": "click",
+      "at_s": 66.8,
+      "target": "SPAN",
+      "x": 372,
+      "y": 463,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 67.97
+    },
+    {
+      "type": "pointerup",
+      "at_s": 72.83,
+      "target": "ui-id-27",
+      "x": 351,
+      "y": 514,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 74
+    },
+    {
+      "type": "click",
+      "at_s": 72.83,
+      "target": "ui-id-27",
+      "x": 351,
+      "y": 514,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 74
+    },
+    {
+      "type": "pointerup",
+      "at_s": 81.65,
+      "target": "btn-start-scan",
+      "x": 178,
+      "y": 573,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 82.82
+    },
+    {
+      "type": "click",
+      "at_s": 81.65,
+      "target": "btn-start-scan",
+      "x": 178,
+      "y": 573,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 82.82
+    },
+    {
+      "type": "pointerup",
+      "at_s": 94.7,
+      "target": "btn-save-dff",
+      "x": 349,
+      "y": 573,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 95.87
+    },
+    {
+      "type": "click",
+      "at_s": 94.7,
+      "target": "btn-save-dff",
+      "x": 349,
+      "y": 573,
+      "document_id": "98ee4b98-165c-4473-b69a-0a9b6ffa7f0f",
+      "at_run_s": 95.87
+    }
+  ],
+  "upstream": {
+    "task_id": "XRD-Scan-And-Save-01",
+    "episode_id": "xrd_ep_mxth1brc_7i11",
+    "env": "XRD_Simulator",
+    "agent_name": null,
+    "success": true,
+    "timestamps": {
+      "start_time": "2026-12-18T20:59:21.672Z",
+      "end_time": "2026-12-18T21:01:01.108Z",
+      "duration_sec": 99.436
+    },
+    "summary": {
+      "optimal_steps": 12,
+      "actual_steps": 9,
+      "step_efficiency": 1.3333333333333333
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 1,
+      "text_grounding_accuracy": 1,
+      "state_grounding_accuracy": 0.75
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectSpecimen",
+        "success": true,
+        "attempts": 2,
+        "phase": "setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Specimen dropdown is set to a non-empty valid sample."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "OpenDoors",
+        "success": true,
+        "attempts": 2,
+        "phase": "chamber_transition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber door opens and the sample-loading transition begins."
+      },
+      {
+        "subtask_id": "S2a",
+        "name": "CloseDoors",
+        "success": true,
+        "attempts": 2,
+        "phase": "chamber_transition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber door closes after loading and the system returns to a closed state."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "PowerUp",
+        "success": true,
+        "attempts": 2,
+        "phase": "power_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Standby is engaged and power reaches the ready state."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "SetAngles",
+        "success": true,
+        "attempts": 2,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Start/end angles remain within bounds and satisfy start_angle < end_angle - 5."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "SetStepSize",
+        "success": true,
+        "attempts": 2,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A legal non-empty STEP SIZE option is selected."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "SetScanRate",
+        "success": true,
+        "attempts": 2,
+        "phase": "parameter_setup",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A legal non-empty SCAN RATE option is selected."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "RunScan",
+        "success": true,
+        "attempts": 2,
+        "phase": "execution",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "Scan starts only after parameters are ready and completes until Save becomes available."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "SaveResult",
+        "success": true,
+        "attempts": 2,
+        "phase": "finalization",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The diffraction result is exported only after scan completion."
+      }
+    ],
+    "steps": [
+      {
+        "index": 0,
+        "timestamp_offset_sec": 11.650800000011921,
+        "subtask_id": "S1",
+        "action_type": "select",
+        "target": {
+          "dom_selector": "#specimen",
+          "bbox": [],
+          "text": "Aluminium"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "Aluminium",
+        "state_snapshot": {
+          "specimen_selected": null,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 1,
+        "timestamp_offset_sec": 14.832900000035762,
+        "subtask_id": "S2",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-doors",
+          "bbox": [],
+          "text": "OPEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 2,
+        "timestamp_offset_sec": 26.778400000035763,
+        "subtask_id": "S2a",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-doors",
+          "bbox": [],
+          "text": "CLOSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": true,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 3,
+        "timestamp_offset_sec": 39.1275,
+        "subtask_id": "S3",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-standby",
+          "bbox": [],
+          "text": "off"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": false,
+          "power_ready": false,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 4,
+        "timestamp_offset_sec": 50.439200000047684,
+        "subtask_id": "S4",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-start-up",
+          "bbox": [],
+          "text": "on"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 5,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 5,
+        "timestamp_offset_sec": 61.72940000003576,
+        "subtask_id": "S5",
+        "action_type": "select",
+        "target": {
+          "dom_selector": "#step",
+          "bbox": [],
+          "text": "0.01°"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "0.01°",
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 10,
+          "end_angle": 80,
+          "step_val": 0,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": false,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 6,
+        "timestamp_offset_sec": 72.89010000002384,
+        "subtask_id": "S6",
+        "action_type": "select",
+        "target": {
+          "dom_selector": "#time-step",
+          "bbox": [],
+          "text": "0.2 deg/sec"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "0.2 deg/sec",
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 10,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": false,
+          "scan_ready": false,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 7,
+        "timestamp_offset_sec": 81.71090000003576,
+        "subtask_id": "S7",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-start-scan",
+          "bbox": [],
+          "text": "START SCAN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 10,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0.2,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": true,
+          "scan_ready": true,
+          "save_enabled": false
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 8,
+        "timestamp_offset_sec": 94.754,
+        "subtask_id": "S8",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-save-dff",
+          "bbox": [],
+          "text": "SAVE DIFFRACTOGRAM"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "state_snapshot": {
+          "specimen_selected": true,
+          "doors_open": false,
+          "standby_on": true,
+          "power_ready": true,
+          "start_angle": 10,
+          "end_angle": 80,
+          "step_val": 0.01,
+          "steptime_val": 0.2,
+          "scanning": false,
+          "angle_range_valid": true,
+          "step_configured": true,
+          "scan_rate_configured": true,
+          "scan_ready": true,
+          "save_enabled": true
+        },
+        "reward": null,
+        "agent_comment": null
+      }
+    ]
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "passed": [
+      "S1",
+      "S2",
+      "S2a",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "success": true,
+    "upstream_scope_success": true,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T205911-xrd-scan-r3-28e39f",
+    "budget_s": 180,
+    "guidance": "static-notes",
+    "human_interventions": 0,
+    "screen_only": true
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 6.657,
+        "input_tokens": 6533,
+        "output_tokens": 54,
+        "usage_reported": {
+          "input_tokens": 6533,
+          "output_tokens": 54,
+          "cached_input_tokens": 2944,
+          "reasoning_output_tokens": 0
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.033,
+        "input_tokens": 8287,
+        "output_tokens": 63,
+        "usage_reported": {
+          "input_tokens": 8287,
+          "output_tokens": 63,
+          "cached_input_tokens": 6530,
+          "reasoning_output_tokens": 8
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.463,
+        "input_tokens": 10062,
+        "output_tokens": 64,
+        "usage_reported": {
+          "input_tokens": 10062,
+          "output_tokens": 64,
+          "cached_input_tokens": 8284,
+          "reasoning_output_tokens": 9
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.841,
+        "input_tokens": 11856,
+        "output_tokens": 62,
+        "usage_reported": {
+          "input_tokens": 11856,
+          "output_tokens": 62,
+          "cached_input_tokens": 10059,
+          "reasoning_output_tokens": 7
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.664,
+        "input_tokens": 13666,
+        "output_tokens": 61,
+        "usage_reported": {
+          "input_tokens": 13666,
+          "output_tokens": 61,
+          "cached_input_tokens": 11853,
+          "reasoning_output_tokens": 6
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.339,
+        "input_tokens": 15493,
+        "output_tokens": 63,
+        "usage_reported": {
+          "input_tokens": 15493,
+          "output_tokens": 63,
+          "cached_input_tokens": 13663,
+          "reasoning_output_tokens": 8
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.679,
+        "input_tokens": 17334,
+        "output_tokens": 61,
+        "usage_reported": {
+          "input_tokens": 17334,
+          "output_tokens": 61,
+          "cached_input_tokens": 15490,
+          "reasoning_output_tokens": 6
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.967,
+        "input_tokens": 19191,
+        "output_tokens": 61,
+        "usage_reported": {
+          "input_tokens": 19191,
+          "output_tokens": 61,
+          "cached_input_tokens": 17331,
+          "reasoning_output_tokens": 6
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.451,
+        "input_tokens": 21060,
+        "output_tokens": 63,
+        "usage_reported": {
+          "input_tokens": 21060,
+          "output_tokens": 63,
+          "cached_input_tokens": 19188,
+          "reasoning_output_tokens": 8
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.652,
+        "input_tokens": 22949,
+        "output_tokens": 62,
+        "usage_reported": {
+          "input_tokens": 22949,
+          "output_tokens": 62,
+          "cached_input_tokens": 21057,
+          "reasoning_output_tokens": 7
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.738,
+        "input_tokens": 24849,
+        "output_tokens": 86,
+        "usage_reported": {
+          "input_tokens": 24849,
+          "output_tokens": 86,
+          "cached_input_tokens": 22946,
+          "reasoning_output_tokens": 31
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.879,
+        "input_tokens": 26791,
+        "output_tokens": 68,
+        "usage_reported": {
+          "input_tokens": 26791,
+          "output_tokens": 68,
+          "cached_input_tokens": 24846,
+          "reasoning_output_tokens": 13
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.234,
+        "input_tokens": 28733,
+        "output_tokens": 76,
+        "usage_reported": {
+          "input_tokens": 28733,
+          "output_tokens": 76,
+          "cached_input_tokens": 26788,
+          "reasoning_output_tokens": 20
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.456,
+        "input_tokens": 30714,
+        "output_tokens": 76,
+        "usage_reported": {
+          "input_tokens": 30714,
+          "output_tokens": 76,
+          "cached_input_tokens": 28730,
+          "reasoning_output_tokens": 21
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.615,
+        "input_tokens": 32713,
+        "output_tokens": 64,
+        "usage_reported": {
+          "input_tokens": 32713,
+          "output_tokens": 64,
+          "cached_input_tokens": 30711,
+          "reasoning_output_tokens": 9
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.508,
+        "input_tokens": 34718,
+        "output_tokens": 68,
+        "usage_reported": {
+          "input_tokens": 34718,
+          "output_tokens": 68,
+          "cached_input_tokens": 32710,
+          "reasoning_output_tokens": 13
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.156,
+        "input_tokens": 36745,
+        "output_tokens": 75,
+        "usage_reported": {
+          "input_tokens": 36745,
+          "output_tokens": 75,
+          "cached_input_tokens": 34715,
+          "reasoning_output_tokens": 19
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.213,
+        "input_tokens": 38791,
+        "output_tokens": 62,
+        "usage_reported": {
+          "input_tokens": 38791,
+          "output_tokens": 62,
+          "cached_input_tokens": 36742,
+          "reasoning_output_tokens": 7
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.683,
+        "input_tokens": 40830,
+        "output_tokens": 67,
+        "usage_reported": {
+          "input_tokens": 40830,
+          "output_tokens": 67,
+          "cached_input_tokens": 38788,
+          "reasoning_output_tokens": 12
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.446,
+        "input_tokens": 42868,
+        "output_tokens": 61,
+        "usage_reported": {
+          "input_tokens": 42868,
+          "output_tokens": 61,
+          "cached_input_tokens": 40827,
+          "reasoning_output_tokens": 6
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.145,
+        "input_tokens": 44900,
+        "output_tokens": 64,
+        "usage_reported": {
+          "input_tokens": 44900,
+          "output_tokens": 64,
+          "cached_input_tokens": 42865,
+          "reasoning_output_tokens": 8
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full request including CLI startup when applicable"
+  }
+}

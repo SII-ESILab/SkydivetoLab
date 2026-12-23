@@ -1,0 +1,1 @@
+Transfer the centrifuge tube to the requested slot in the other rack. Read the visible goal, use the on-screen robot skills, release the tube and withdraw. Submit for evaluation. Do not reset or use developer tools, files, DOM, APIs or hidden state. Stop after the result appears.

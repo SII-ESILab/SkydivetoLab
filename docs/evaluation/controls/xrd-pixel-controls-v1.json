@@ -1,0 +1,210 @@
+{
+  "schema": "skydivetolab.xrd-control-inputs.v1",
+  "created_before_control_runs": "2026-12-19",
+  "provenance": {
+    "source_attempt": "20261218T195918-xrd-scan-r1-5f1537",
+    "description": "Deterministic replay of recorded agent pixel actions and timing, with one declared angle-button insertion; controller development reference, not an agent policy or human trial",
+    "source_trace_sha256": "c56248edca92cfa55f102de93b860f12ff38ec81dc910a88934fd77c7f9217cb"
+  },
+  "angle_insertion": {
+    "after_action_index": 16,
+    "change_angle": {
+      "x": 230,
+      "y": 529
+    },
+    "lower_bound_noop": {
+      "x": 230,
+      "y": 540
+    },
+    "omit_angle": null
+  },
+  "expected": {
+    "change-angle": {
+      "declared_completion": true,
+      "S4": true,
+      "angle_changed": true
+    },
+    "omit-angle": {
+      "declared_completion": false,
+      "S4": false,
+      "missing": [
+        "S4"
+      ]
+    },
+    "lower-bound-noop": {
+      "declared_completion": true,
+      "S4": true,
+      "angle_changed": false,
+      "interpretation": "Expected source-level overpermissive interaction latch; verify with submitted snapshots"
+    }
+  },
+  "actions": [
+    {
+      "delay_before_s": 4.867,
+      "action": {
+        "x": 1147,
+        "y": 177,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 2.843,
+      "action": {
+        "seconds": 2,
+        "action": "wait"
+      }
+    },
+    {
+      "delay_before_s": 5.659,
+      "action": {
+        "x": 312,
+        "y": 503,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 3.466,
+      "action": {
+        "x": 274,
+        "y": 875,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 3.436,
+      "action": {
+        "x": 311,
+        "y": 557,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 4.444,
+      "action": {
+        "seconds": 1,
+        "action": "wait"
+      }
+    },
+    {
+      "delay_before_s": 4.248,
+      "action": {
+        "x": 313,
+        "y": 557,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 3.185,
+      "action": {
+        "seconds": 1,
+        "action": "wait"
+      }
+    },
+    {
+      "delay_before_s": 4.318,
+      "action": {
+        "x": 181,
+        "y": 666,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 4.22,
+      "action": {
+        "x": 242,
+        "y": 713,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 5.121,
+      "action": {
+        "seconds": 2,
+        "action": "wait"
+      }
+    },
+    {
+      "delay_before_s": 6.089,
+      "action": {
+        "x": 218,
+        "y": 879,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 3.503,
+      "action": {
+        "x": 474,
+        "y": 841,
+        "direction": "down",
+        "steps": 4,
+        "action": "scroll"
+      }
+    },
+    {
+      "delay_before_s": 6.81,
+      "action": {
+        "x": 184,
+        "y": 873,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 3.937,
+      "action": {
+        "x": 404,
+        "y": 807,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 4.022,
+      "action": {
+        "x": 384,
+        "y": 856,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 4.65,
+      "action": {
+        "x": 480,
+        "y": 844,
+        "direction": "down",
+        "steps": 5,
+        "action": "scroll"
+      }
+    },
+    {
+      "delay_before_s": 4.777,
+      "action": {
+        "x": 213,
+        "y": 702,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 3.879,
+      "action": {
+        "seconds": 3,
+        "action": "wait"
+      }
+    },
+    {
+      "delay_before_s": 6.878,
+      "action": {
+        "x": 383,
+        "y": 702,
+        "action": "click"
+      }
+    },
+    {
+      "delay_before_s": 3.596,
+      "action": {
+        "x": 1014,
+        "y": 784,
+        "action": "click"
+      }
+    }
+  ]
+}

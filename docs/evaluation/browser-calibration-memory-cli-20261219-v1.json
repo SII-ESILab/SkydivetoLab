@@ -1,0 +1,76 @@
+{
+  "schema": "skydivetolab.browser-comparison-plan.v1",
+  "cohort": "browser-calibration-memory-cli-20261219-v1",
+  "frozen_at": "2026-12-19T01:31:29.845759+00:00",
+  "tasks": [
+    "calibration"
+  ],
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-5.6-terra"
+  ],
+  "seeds": [
+    501,
+    502,
+    503
+  ],
+  "budget_s": 480,
+  "max_requests": 100,
+  "per_request_timeout_s": 40,
+  "max_output_tokens": null,
+  "reasoning_effort": "low",
+  "viewport": [
+    1280,
+    900
+  ],
+  "backend": "codex-session",
+  "agent_method": "codex-session-screen-memory-json-v1",
+  "memory_chars": 1200,
+  "task_revision": "browser-calibration-v1",
+  "engine_version": "0.3.0-calibration.1",
+  "guidance": "goal-only",
+  "planned_cells": 6,
+  "whole_trial_retries": 0,
+  "laboratory_action_budget": 30,
+  "built_in_assistance": "OLS reference fit with intercept and inverse prediction; both conditions have persistent ephemeral conversation",
+  "engine_components": [
+    "dist/modules/engine.mjs",
+    "dist/modules/engine-calibration.mjs",
+    "dist/modules/engine-serial.mjs",
+    "dist/modules/engine-registry.mjs"
+  ],
+  "implementation_sha256": {
+    "scripts/run_browser_trial.py": "c0b472ab587c982e4e03e5795cef575d0caaacf113fc27ab251fa8a64d79de64",
+    "scripts/browser_eval_server.mjs": "de678e194d5c91082a762dcaf00e85953fb837846dfadab60f3a810e943e469d",
+    "scripts/eval_codex_session.py": "d142d8174305999335cc3bcb1fe84cd32ef8b587428eddd8740d59b044629984",
+    "scripts/eval_model_api.py": "407c3ec2a7c7586f733460bfc6ac4be2ab14070ef9965334e51262838f3aef9a",
+    "scripts/run_instrument_trial.py": "1cdbcf360f6f05e436d87e8f8775a5c7b5bdcd8c2909127e7bdace65aabdc85f",
+    "scripts/configure_eval_api.py": "77c526db06f20b5e9da2f422e78096eaa56540d8b04c0478ffc17424d3bca808",
+    "scripts/screen_memory_policy.py": "85fe349a3e07543d2ed21ca0b486695ea8669668d5f0aa7964f27a9c52d91ba7",
+    "scripts/run_calibration_comparison.py": "c85f782916fc7cef2a448d435628a6c868d1bda5527e34aa502910fcfe802443",
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/engine-calibration.mjs": "b5c89fb2e70f6793de4804bc718f5f4f1393a8e4845ea79d8f1c9c090ab75e71",
+    "dist/modules/engine-serial.mjs": "6f03f4170fd94b639868cd26a9f607e1fc75b62df14db9e97bc3969a7439c6c1",
+    "dist/modules/engine-registry.mjs": "b4d76c3097898b6afe78edb1e1f8676c39139020a2e5527ab3ec0ac4cc337c18",
+    "dist/modules/calibration-app.mjs": "09ae36bb5289871a3f748637953b2fdf876f1ccf1d4119f77119d0387f7aedd4",
+    "dist/modules/bench.mjs": "18e2e6ca85bc6dc374e9526c71436f13419fd36b16d992e186c1c80ef8a9ac06",
+    "dist/modules/site.mjs": "f9944c0fec130cf5dcfa851c9b7522aa52e9fb97a9082c1277fa0969e64fe458",
+    "dist/modules/i18n.mjs": "e73737fb03997232e7b89e03af356d6da519475b73c0c854e2609251e8be3b9f",
+    "dist/modules/zh.mjs": "6ca60f03303988c3a7bbf5bdbeab742b60debc6717edd19d47c7ab22583328c9",
+    "dist/calibration.html": "e114aa3f8ac37a7de6a90c8435ec7e4a6df30cef32d532c09eaca880a2a59bad",
+    "dist/style.css": "e8abacf8c259548d737725b5475b9205bfdcc8879b129fe61aa4c931c63ba8ba"
+  },
+  "master_plan": "calibration-memory-cli-20261219-v1.json",
+  "stop_rule": "Stop on infrastructure error or duplicate/active cell, retain unknown outcomes, no whole-trial retry. Any continuation of other cells requires a new explicit evaluator audit.",
+  "protocol_url": "https://github.com/HaochengWang23/SkydivetoLab/blob/main/docs/evaluation/CALIBRATION_MEMORY_COMPARISON.md",
+  "limits": [
+    "Exploratory known-task study, deterministic balanced order, no randomized or held-out task claim",
+    "Seed changes unknown concentration, response slope/intercept and optical noise",
+    "Requested CLI model names are not independently verified internal identities",
+    "Built-in OLS arithmetic and inverse prediction are interface assistance, not agent-derived mathematics",
+    "Memory condition changes both prompting and output schema; baseline also retains conversation history",
+    "No ScienceCUA, constructed skills, evolution or external procedural notes",
+    "No dollar or exact output-token cap; requested policy calls exclude hidden transport retries",
+    "Idealized exact-volume linear model, not physical assay or uncertainty validation"
+  ]
+}

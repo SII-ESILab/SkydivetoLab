@@ -1,0 +1,739 @@
+{
+  "schema": "skydive-lab/run-v4",
+  "version": "0.4.0-serial-flex.1",
+  "task": "serial-flex",
+  "seed": 701,
+  "actions": [
+    {
+      "step": 1,
+      "time_s": 12,
+      "action": {
+        "type": "transfer",
+        "from": "S1",
+        "to": "B6",
+        "volume": 100
+      },
+      "receipt": {
+        "message": "Transferred 100 µL from S1 to B6.",
+        "moved_ul": 100
+      }
+    },
+    {
+      "step": 2,
+      "time_s": 24,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "B6",
+        "volume": 100
+      },
+      "receipt": {
+        "message": "Transferred 100 µL from B0 to B6.",
+        "moved_ul": 100
+      }
+    },
+    {
+      "step": 3,
+      "time_s": 32,
+      "action": {
+        "type": "mix",
+        "well": "B6"
+      },
+      "receipt": {
+        "message": "B6 mixed.",
+        "well": "B6"
+      }
+    },
+    {
+      "step": 4,
+      "time_s": 44,
+      "action": {
+        "type": "transfer",
+        "from": "B6",
+        "to": "A4",
+        "volume": 80
+      },
+      "receipt": {
+        "message": "Transferred 80 µL from B6 to A4.",
+        "moved_ul": 80
+      }
+    },
+    {
+      "step": 5,
+      "time_s": 56,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "A4",
+        "volume": 160
+      },
+      "receipt": {
+        "message": "Transferred 160 µL from B0 to A4.",
+        "moved_ul": 160
+      }
+    },
+    {
+      "step": 6,
+      "time_s": 64,
+      "action": {
+        "type": "mix",
+        "well": "A4"
+      },
+      "receipt": {
+        "message": "A4 mixed.",
+        "well": "A4"
+      }
+    },
+    {
+      "step": 7,
+      "time_s": 76,
+      "action": {
+        "type": "transfer",
+        "from": "A4",
+        "to": "B1",
+        "volume": 48
+      },
+      "receipt": {
+        "message": "Transferred 48 µL from A4 to B1.",
+        "moved_ul": 48
+      }
+    },
+    {
+      "step": 8,
+      "time_s": 88,
+      "action": {
+        "type": "transfer",
+        "from": "B0",
+        "to": "B1",
+        "volume": 72
+      },
+      "receipt": {
+        "message": "Transferred 72 µL from B0 to B1.",
+        "moved_ul": 72
+      }
+    },
+    {
+      "step": 9,
+      "time_s": 96,
+      "action": {
+        "type": "mix",
+        "well": "B1"
+      },
+      "receipt": {
+        "message": "B1 mixed.",
+        "well": "B1"
+      }
+    },
+    {
+      "step": 10,
+      "time_s": 114,
+      "action": {
+        "type": "measure",
+        "well": "B1"
+      },
+      "receipt": {
+        "id": 1,
+        "well": "B1",
+        "absorbance": 0.1203,
+        "status": "VALID",
+        "time_s": 114,
+        "message": "Absorbance 0.1203 AU.",
+        "well_revision": 3
+      }
+    },
+    {
+      "step": 11,
+      "time_s": 132,
+      "action": {
+        "type": "measure",
+        "well": "A4"
+      },
+      "receipt": {
+        "id": 2,
+        "well": "A4",
+        "absorbance": 0.301,
+        "status": "VALID",
+        "time_s": 132,
+        "message": "Absorbance 0.3010 AU.",
+        "well_revision": 4
+      }
+    },
+    {
+      "step": 12,
+      "time_s": 150,
+      "action": {
+        "type": "measure",
+        "well": "B6"
+      },
+      "receipt": {
+        "id": 3,
+        "well": "B6",
+        "absorbance": 0.901,
+        "status": "VALID",
+        "time_s": 150,
+        "message": "Absorbance 0.9010 AU.",
+        "well_revision": 4
+      }
+    },
+    {
+      "step": 13,
+      "time_s": 150,
+      "action": {
+        "type": "submit"
+      },
+      "receipt": {
+        "message": "Task completed.",
+        "result": {
+          "success": true,
+          "checks": [
+            {
+              "well": "B6",
+              "target_um": 45,
+              "actual_um": 45,
+              "volume_ul": 120,
+              "minimum_ul": 120,
+              "endpoint_passed": true,
+              "measurement_fresh": true,
+              "reading_id": 3,
+              "passed": true
+            },
+            {
+              "well": "A4",
+              "target_um": 15,
+              "actual_um": 15,
+              "volume_ul": 192,
+              "minimum_ul": 120,
+              "endpoint_passed": true,
+              "measurement_fresh": true,
+              "reading_id": 2,
+              "passed": true
+            },
+            {
+              "well": "B1",
+              "target_um": 6,
+              "actual_um": 6,
+              "volume_ul": 120,
+              "minimum_ul": 120,
+              "endpoint_passed": true,
+              "measurement_fresh": true,
+              "reading_id": 1,
+              "passed": true
+            }
+          ],
+          "route": {
+            "passed": true,
+            "missing_links": [],
+            "violations": []
+          },
+          "reader_ready": true,
+          "score": 1
+        }
+      }
+    }
+  ],
+  "result": {
+    "success": true,
+    "checks": [
+      {
+        "well": "B6",
+        "target_um": 45,
+        "actual_um": 45,
+        "volume_ul": 120,
+        "minimum_ul": 120,
+        "endpoint_passed": true,
+        "measurement_fresh": true,
+        "reading_id": 3,
+        "passed": true
+      },
+      {
+        "well": "A4",
+        "target_um": 15,
+        "actual_um": 15,
+        "volume_ul": 192,
+        "minimum_ul": 120,
+        "endpoint_passed": true,
+        "measurement_fresh": true,
+        "reading_id": 2,
+        "passed": true
+      },
+      {
+        "well": "B1",
+        "target_um": 6,
+        "actual_um": 6,
+        "volume_ul": 120,
+        "minimum_ul": 120,
+        "endpoint_passed": true,
+        "measurement_fresh": true,
+        "reading_id": 1,
+        "passed": true
+      }
+    ],
+    "route": {
+      "passed": true,
+      "missing_links": [],
+      "violations": []
+    },
+    "reader_ready": true,
+    "score": 1
+  },
+  "problem": {
+    "stock_um": 90,
+    "route": [
+      "B6",
+      "A4",
+      "B1"
+    ],
+    "targets": [
+      {
+        "well": "B6",
+        "target_um": 45,
+        "minimum_ul": 120
+      },
+      {
+        "well": "A4",
+        "target_um": 15,
+        "minimum_ul": 120
+      },
+      {
+        "well": "B1",
+        "target_um": 6,
+        "minimum_ul": 120
+      }
+    ],
+    "relative_tolerance": 0.03,
+    "transfer_min_ul": 1,
+    "well_capacity_ul": 300,
+    "required_links": [
+      "S1>B6",
+      "B6>A4",
+      "A4>B1"
+    ]
+  },
+  "run_id": "20261219T052735-serial-flex-r1-a96dcb",
+  "trial_revision": "browser-serial-flex-v1",
+  "engine_sha256": "bdac1d747d9d606ce4c00f6d105dd639f715b889a0e514080f27bd9bbb9cba7d",
+  "metadata": {
+    "operator": "codex-session-screen-json-v2 / gpt-5.6-terra",
+    "model_id": "gpt-5.6-terra",
+    "agent_method": "codex-session-screen-json-v2",
+    "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+    "trial_kind": "agent_trial",
+    "official_skydive": false,
+    "client": "Official Codex CLI persistent app-server session",
+    "assistance": "Visible objective and browser controls; no procedural notes",
+    "elapsed_wall_s": 280.25
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261219T052735-serial-flex-r1-a96dcb",
+    "guidance": "goal-only",
+    "human_interventions": 0,
+    "screen_only": true,
+    "memory_chars": 0,
+    "task_validity": "active",
+    "timing_scope": "Client page start to visible submission; includes setup. Replay does not certify wall time."
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 19.104,
+        "input_tokens": 6828,
+        "output_tokens": 80,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.089,
+        "input_tokens": 8388,
+        "output_tokens": 67,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.325,
+        "input_tokens": 9954,
+        "output_tokens": 70,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.617,
+        "input_tokens": 11548,
+        "output_tokens": 76,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.177,
+        "input_tokens": 13166,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.397,
+        "input_tokens": 14775,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.936,
+        "input_tokens": 16395,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.284,
+        "input_tokens": 18033,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.049,
+        "input_tokens": 19701,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.935,
+        "input_tokens": 21375,
+        "output_tokens": 61,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.077,
+        "input_tokens": 23075,
+        "output_tokens": 82,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.507,
+        "input_tokens": 24815,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.677,
+        "input_tokens": 26556,
+        "output_tokens": 61,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.854,
+        "input_tokens": 28311,
+        "output_tokens": 80,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.43,
+        "input_tokens": 30103,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.731,
+        "input_tokens": 31886,
+        "output_tokens": 87,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.901,
+        "input_tokens": 33722,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.139,
+        "input_tokens": 35536,
+        "output_tokens": 63,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.629,
+        "input_tokens": 37347,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.301,
+        "input_tokens": 39137,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.652,
+        "input_tokens": 40920,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.926,
+        "input_tokens": 42708,
+        "output_tokens": 74,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.072,
+        "input_tokens": 44523,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.757,
+        "input_tokens": 46317,
+        "output_tokens": 63,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.79,
+        "input_tokens": 48121,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.81,
+        "input_tokens": 49911,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.368,
+        "input_tokens": 51694,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.436,
+        "input_tokens": 53476,
+        "output_tokens": 73,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.552,
+        "input_tokens": 55278,
+        "output_tokens": 64,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.578,
+        "input_tokens": 57071,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.25,
+        "input_tokens": 58853,
+        "output_tokens": 83,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.484,
+        "input_tokens": 60665,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.932,
+        "input_tokens": 62446,
+        "output_tokens": 71,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.372,
+        "input_tokens": 64245,
+        "output_tokens": 65,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.048,
+        "input_tokens": 66039,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.858,
+        "input_tokens": 67835,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.166,
+        "input_tokens": 69624,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.284,
+        "input_tokens": 71406,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.805,
+        "input_tokens": 73188,
+        "output_tokens": 75,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.309,
+        "input_tokens": 74992,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.898,
+        "input_tokens": 76774,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.511,
+        "input_tokens": 78561,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.199,
+        "input_tokens": 80350,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.106,
+        "input_tokens": 82132,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.849,
+        "input_tokens": 83914,
+        "output_tokens": 90,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.147,
+        "input_tokens": 85733,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.754,
+        "input_tokens": 87515,
+        "output_tokens": 63,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.997,
+        "input_tokens": 89307,
+        "output_tokens": 72,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.947,
+        "input_tokens": 91109,
+        "output_tokens": 67,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.756,
+        "input_tokens": 92905,
+        "output_tokens": 64,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.168,
+        "input_tokens": 94697,
+        "output_tokens": 54,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.259,
+        "input_tokens": 96480,
+        "output_tokens": 71,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.887,
+        "input_tokens": 98285,
+        "output_tokens": 53,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.455,
+        "input_tokens": 100078,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.888,
+        "input_tokens": 101881,
+        "output_tokens": 70,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.571,
+        "input_tokens": 103705,
+        "output_tokens": 62,
+        "model_requested": "gpt-5.6-terra",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full completed policy request; hidden SDK transport retries excluded."
+  },
+  "engine_components_sha256": {
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/engine-serial.mjs": "c7980df6cacbb150b8f0d1d23cc53d31c45c9748e6e52fffc69778cb873112f5",
+    "dist/modules/engine-serial-flex.mjs": "493734bb148b2920bee12f8bb0af694a9745f89f2f55d891e79da6055009f6e3",
+    "dist/modules/engine-registry.mjs": "e420c90ea4edf3e6a767700d6e244919270d4e5bdd085fa2ce60e76e6939e59f"
+  },
+  "engine_hash_scope": "SHA256 of sorted compact JSON mapping engine component paths to SHA256"
+}

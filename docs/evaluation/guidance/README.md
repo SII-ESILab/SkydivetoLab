@@ -1,0 +1,3 @@
+# Static procedural-note baseline
+
+Manually authored notes summarizing the public task interface/tutorial workflow. Created after a goal-only development batch exposed failures; therefore this is an exploratory, task-aware guidance ablation, not an independent held-out test, learned skill evolution, or a ScienceCUA reproduction. Notes are frozen before the guided batch; content hashes are in each attempt manifest. Same Skydive service, client, viewport, task revision and action access. Visible tutorial hints remain enabled in both conditions. These instructions cannot call controls or change the environment directly.

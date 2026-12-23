@@ -1,0 +1,97 @@
+{
+  "schema": "skydivetolab.resource-method-comparison.v1",
+  "study": "Known-task XRD goal-only versus frozen Resource-to-Skill component",
+  "created_at": "2026-12-19T08:07:05.267453+00:00",
+  "planned_cells": 12,
+  "cohort_plan_sha256": {
+    "xrd-resource-goal-cli-20261219-v1": "10cf1b3438c8e7705d37513bad06af04008ca8c4e572f457bd9dc13f22c54a0c",
+    "xrd-resource-library-cli-20261219-v1": "effc855ba5e78efae6d82cae3ae2c6d0f5f2f9652e43d4782babde1a0c748355"
+  },
+  "cells": [
+    {
+      "cohort": "xrd-resource-goal-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-sol",
+      "repeat": 1
+    },
+    {
+      "cohort": "xrd-resource-library-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-sol",
+      "repeat": 1
+    },
+    {
+      "cohort": "xrd-resource-library-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-terra",
+      "repeat": 1
+    },
+    {
+      "cohort": "xrd-resource-goal-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-terra",
+      "repeat": 1
+    },
+    {
+      "cohort": "xrd-resource-goal-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-terra",
+      "repeat": 2
+    },
+    {
+      "cohort": "xrd-resource-library-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-terra",
+      "repeat": 2
+    },
+    {
+      "cohort": "xrd-resource-library-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-sol",
+      "repeat": 2
+    },
+    {
+      "cohort": "xrd-resource-goal-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-sol",
+      "repeat": 2
+    },
+    {
+      "cohort": "xrd-resource-goal-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-sol",
+      "repeat": 3
+    },
+    {
+      "cohort": "xrd-resource-library-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-sol",
+      "repeat": 3
+    },
+    {
+      "cohort": "xrd-resource-library-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-terra",
+      "repeat": 3
+    },
+    {
+      "cohort": "xrd-resource-goal-cli-20261219-v1",
+      "task": "xrd-scan",
+      "model": "gpt-5.6-terra",
+      "repeat": 3
+    }
+  ],
+  "stop_before_utc": "2026-12-21T16:00:00Z",
+  "matched_settings": "Same original deterministic XRD task, 180-second wall/40 total policy-call budget/40-second request timeout/low effort/1280x900/visible hints/persistent trial session/input driver. Each document lookup consumes a policy call and the same wall budget.",
+  "order_limit": "Deterministic alternating order, not randomized. Three goal-first and three library-first model/repetition pairs overall; within each requested model 2:1 imbalance.",
+  "no_whole_trial_retry": true,
+  "stop_on_infrastructure_error": true,
+  "prespecified_demo": {
+    "cohort": "xrd-resource-library-cli-20261219-v1",
+    "task": "xrd-scan",
+    "model": "gpt-5.6-sol",
+    "repeat": 1
+  },
+  "publication_gate": "Review all original video endings plus exported records or no-submission traces; independently calculate save-configuration diagnostic; preserve every attempt, unknown outcome and consumed request. No cherry-picked formal reruns or old-score changes.",
+  "interpretation": "Component transfer on a previously inspected scene with post-hoc source formatting and a project-defined query consumer, not the full ScienceCUA method, held-out generalization, an API backbone comparison or a model ranking."
+}

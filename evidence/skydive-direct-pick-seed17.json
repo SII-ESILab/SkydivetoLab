@@ -1,0 +1,1955 @@
+{
+  "schema": "skydive-lab.task-port.v1",
+  "project": "LabUtopia",
+  "task": "labutopia-pick",
+  "task_name": "Reagent bottle pickup",
+  "implementation": "mujoco-task-port",
+  "upstream_native": false,
+  "implementation_sha256": "d17354dbfeb1d1fdaa628514b3d47b18798bccd182d383207a4e77470e95bc72",
+  "task_source_revision": "8df72784265c375a327ffa3f0a0cf8c676f229a7",
+  "official_skydive": false,
+  "run_id": "bdc2b5f7-26a2-4a0b-b5cc-80b6e132b730",
+  "seed": 17,
+  "sim_s": 27.95,
+  "wall_s": 121.97,
+  "actions": 69,
+  "budget": 96,
+  "sealed": true,
+  "success": true,
+  "checks": [
+    {
+      "id": "lift",
+      "label": "Bottle lifted >100 mm",
+      "passed": true,
+      "value": 139.26,
+      "unit": "mm",
+      "threshold": ">100"
+    }
+  ],
+  "sample_position_m": [
+    0.23677,
+    0.13312,
+    0.92839
+  ],
+  "grasped": true,
+  "stage": 0,
+  "history": [
+    {
+      "action": "x_plus",
+      "label": "X +50 mm",
+      "step_mm": 50,
+      "before_sim_s": 0.4,
+      "after_sim_s": 0.75,
+      "wall_s": 0.3485,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "x_plus",
+      "label": "X +50 mm",
+      "step_mm": 50,
+      "before_sim_s": 0.75,
+      "after_sim_s": 1.1,
+      "wall_s": 0.3484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "y_plus",
+      "label": "Y +50 mm",
+      "step_mm": 50,
+      "before_sim_s": 1.1,
+      "after_sim_s": 1.45,
+      "wall_s": 0.3503,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 1.45,
+      "after_sim_s": 1.8,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 1.8,
+      "after_sim_s": 2.15,
+      "wall_s": 0.3501,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 2.15,
+      "after_sim_s": 2.5,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 2.5,
+      "after_sim_s": 2.85,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 2.85,
+      "after_sim_s": 3.2,
+      "wall_s": 0.3482,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 3.2,
+      "after_sim_s": 3.55,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 3.55,
+      "after_sim_s": 3.9,
+      "wall_s": 0.3485,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "x_plus",
+      "label": "X +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 3.9,
+      "after_sim_s": 4.25,
+      "wall_s": 0.3501,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "y_plus",
+      "label": "Y +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 4.25,
+      "after_sim_s": 4.6,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221250 mm",
+      "step_mm": 50,
+      "before_sim_s": 4.6,
+      "after_sim_s": 4.95,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 4.95,
+      "after_sim_s": 5.45,
+      "wall_s": 0.5125,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +50 mm",
+      "step_mm": 50,
+      "before_sim_s": 5.45,
+      "after_sim_s": 5.8,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 5.8,
+      "after_sim_s": 6.4,
+      "wall_s": 0.6292,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "x_plus",
+      "label": "X +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 6.4,
+      "after_sim_s": 6.75,
+      "wall_s": 0.3484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "y_plus",
+      "label": "Y +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 6.75,
+      "after_sim_s": 7.1,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 7.1,
+      "after_sim_s": 7.45,
+      "wall_s": 0.3484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 7.45,
+      "after_sim_s": 7.8,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 7.8,
+      "after_sim_s": 8.15,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 8.15,
+      "after_sim_s": 8.5,
+      "wall_s": 0.3501,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 8.5,
+      "after_sim_s": 9.0,
+      "wall_s": 0.5154,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 9.0,
+      "after_sim_s": 9.35,
+      "wall_s": 0.3501,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 9.35,
+      "after_sim_s": 9.95,
+      "wall_s": 0.6133,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "x_plus",
+      "label": "X +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 9.95,
+      "after_sim_s": 10.3,
+      "wall_s": 0.3482,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 10.3,
+      "after_sim_s": 10.65,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 10.65,
+      "after_sim_s": 11.15,
+      "wall_s": 0.5163,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 11.15,
+      "after_sim_s": 11.5,
+      "wall_s": 0.3482,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 11.5,
+      "after_sim_s": 12.1,
+      "wall_s": 0.6139,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 12.1,
+      "after_sim_s": 12.45,
+      "wall_s": 0.3503,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 12.45,
+      "after_sim_s": 12.8,
+      "wall_s": 0.3484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 12.8,
+      "after_sim_s": 13.15,
+      "wall_s": 0.3503,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 13.15,
+      "after_sim_s": 13.65,
+      "wall_s": 0.5207,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 13.65,
+      "after_sim_s": 14.0,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 14.0,
+      "after_sim_s": 14.6,
+      "wall_s": 0.6164,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "y_plus",
+      "label": "Y +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 14.6,
+      "after_sim_s": 14.95,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 14.95,
+      "after_sim_s": 15.3,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 15.3,
+      "after_sim_s": 15.8,
+      "wall_s": 0.5212,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 15.8,
+      "after_sim_s": 16.15,
+      "wall_s": 0.3484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 16.15,
+      "after_sim_s": 16.75,
+      "wall_s": 0.621,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "x_plus",
+      "label": "X +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 16.75,
+      "after_sim_s": 17.1,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 17.1,
+      "after_sim_s": 17.6,
+      "wall_s": 0.5254,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 17.6,
+      "after_sim_s": 17.95,
+      "wall_s": 0.3503,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 17.95,
+      "after_sim_s": 18.55,
+      "wall_s": 0.614,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "y_minus",
+      "label": "Y \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 18.55,
+      "after_sim_s": 18.9,
+      "wall_s": 0.3503,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 18.9,
+      "after_sim_s": 19.25,
+      "wall_s": 0.3485,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 19.25,
+      "after_sim_s": 19.75,
+      "wall_s": 0.5246,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 19.75,
+      "after_sim_s": 20.1,
+      "wall_s": 0.3503,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 20.1,
+      "after_sim_s": 20.7,
+      "wall_s": 0.6319,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "y_plus",
+      "label": "Y +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 20.7,
+      "after_sim_s": 21.05,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "x_plus",
+      "label": "X +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 21.05,
+      "after_sim_s": 21.4,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 21.4,
+      "after_sim_s": 21.75,
+      "wall_s": 0.3484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 21.75,
+      "after_sim_s": 22.25,
+      "wall_s": 0.5196,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 22.25,
+      "after_sim_s": 22.6,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 22.6,
+      "after_sim_s": 22.95,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 22.95,
+      "after_sim_s": 23.55,
+      "wall_s": 0.6131,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 23.55,
+      "after_sim_s": 23.9,
+      "wall_s": 0.3474,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 23.9,
+      "after_sim_s": 24.25,
+      "wall_s": 0.3482,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 24.25,
+      "after_sim_s": 24.75,
+      "wall_s": 0.5297,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 24.75,
+      "after_sim_s": 25.1,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "open_gripper",
+      "label": "Open gripper",
+      "step_mm": null,
+      "before_sim_s": 25.1,
+      "after_sim_s": 25.7,
+      "wall_s": 0.6197,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "y_plus",
+      "label": "Y +20 mm",
+      "step_mm": 20,
+      "before_sim_s": 25.7,
+      "after_sim_s": 26.05,
+      "wall_s": 0.3482,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_minus",
+      "label": "Z \u221220 mm",
+      "step_mm": 20,
+      "before_sim_s": 26.05,
+      "after_sim_s": 26.4,
+      "wall_s": 0.3501,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "close_gripper",
+      "label": "Close gripper",
+      "step_mm": null,
+      "before_sim_s": 26.4,
+      "after_sim_s": 26.9,
+      "wall_s": 0.52,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.05,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +50 mm",
+      "step_mm": 50,
+      "before_sim_s": 26.9,
+      "after_sim_s": 27.25,
+      "wall_s": 0.3502,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 46.37,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +50 mm",
+      "step_mm": 50,
+      "before_sim_s": 27.25,
+      "after_sim_s": 27.6,
+      "wall_s": 0.3484,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 92.8,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "z_plus",
+      "label": "Z +50 mm",
+      "step_mm": 50,
+      "before_sim_s": 27.6,
+      "after_sim_s": 27.95,
+      "wall_s": 0.3483,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": true,
+          "value": 139.26,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "submit",
+      "label": "Submit run",
+      "step_mm": null,
+      "before_sim_s": 27.95,
+      "after_sim_s": 27.95,
+      "wall_s": 0.0001,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": true,
+          "value": 139.26,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "operator": "Skydive-Freefall-v0.4.2",
+    "trial_kind": "agent_trial",
+    "assistance": "Cartesian direction steps; proximity-gated grasp weld",
+    "official_skydive": false,
+    "client": "colonelpanic8/freefall",
+    "client_version": "v0.4.2",
+    "service": "OpenAI Skydive",
+    "model": "not exposed by service",
+    "official_client": false
+  },
+  "scene_sha256": "dbdd1637521977295365b7d1aa7ded71b5bc8c9e4e2f2833cb0ed5501f611fb2",
+  "mujoco_version": "3.3.0",
+  "control_mode": "direct",
+  "gripper_position_m": [
+    0.25351,
+    0.11986,
+    0.95795
+  ],
+  "gripper_open": false,
+  "first_action_at_wall_s": 5.7079,
+  "active_wall_s": 116.262,
+  "interface_level": "Cartesian direction steps + gripper",
+  "grasp_model": "proximity-gated weld; not contact-only grasping",
+  "goal": "Lift the reagent bottle more than 100 mm above its starting position.",
+  "evaluation": {
+    "input_route": "screen video and ordinary pointer input only",
+    "goal_prompt_file": "./prompts/skydive-direct-bottle-pick.txt",
+    "human_interventions_during_run": 0,
+    "wall_time_scope": "environment reset through submit; includes browser/client startup",
+    "client_timeout_s": 150,
+    "record_sha256": "0061e1bb159a0b712c703fbfee8a860b1cbaf2c7f4649927ba7ef926a61edd2b",
+    "raw_trace_sha256": "57deb22294039ddd64e3751e3dab3c4b8a09e36ff376f29966fe6c71b0e5b374",
+    "service_input_summary": {
+      "source": "Freefall service trace; ready command updates",
+      "input_type_counts": {
+        "computer.move": 62,
+        "computer.click": 77,
+        "computer.release": 1
+      },
+      "batches": [
+        {
+          "since_client_start_s": 3.8282,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 4.4176,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 5.8892,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 7.2643,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 8.9618,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 10.1827,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 11.386,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 12.5506,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 13.9007,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 14.9637,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 16.9134,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 17.6819,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 18.4617,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 19.6162,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 21.5762,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 22.3907,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 23.2057,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 25.5577,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 26.9523,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 28.5437,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 30.5991,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 31.4446,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 32.2348,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 33.349,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 34.8114,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 36.374,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 37.5994,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 38.8891,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 40.1116,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 41.5217,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 43.2655,
+          "input_types": [
+            "computer.move"
+          ]
+        },
+        {
+          "since_client_start_s": 43.3072,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 45.0387,
+          "input_types": [
+            "computer.move"
+          ]
+        },
+        {
+          "since_client_start_s": 45.0844,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 46.3352,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 47.5932,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 48.8854,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 50.4208,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 51.8447,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 53.0932,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 54.3065,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 55.4654,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 56.7465,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 60.0433,
+          "input_types": [
+            "computer.move"
+          ]
+        },
+        {
+          "since_client_start_s": 60.0438,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 61.5007,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 62.7337,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 63.9011,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 65.2982,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 73.0095,
+          "input_types": [
+            "computer.release"
+          ]
+        },
+        {
+          "since_client_start_s": 77.2042,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 79.2206,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 80.6056,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 82.0422,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 84.1074,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 85.7109,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 87.2153,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 88.461,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 89.9832,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 91.8306,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 93.5734,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 94.7312,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 95.8964,
+          "input_types": [
+            "computer.move"
+          ]
+        },
+        {
+          "since_client_start_s": 95.9319,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 97.162,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 98.5293,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 99.9233,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 101.6172,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 103.0002,
+          "input_types": [
+            "computer.move"
+          ]
+        },
+        {
+          "since_client_start_s": 103.0376,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 104.2984,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 105.5875,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 107.038,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 109.2313,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 110.8203,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 112.0321,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 113.2874,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 114.7695,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 115.6579,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 116.4198,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 117.7651,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 118.9494,
+          "input_types": [
+            "computer.click"
+          ]
+        },
+        {
+          "since_client_start_s": 120.1115,
+          "input_types": [
+            "computer.move",
+            "computer.click"
+          ]
+        }
+      ]
+    },
+    "limitations": [
+      "One seed, one trial; no stable success-rate claim",
+      "Proximity-gated grasp weld; not contact-only grasping",
+      "Cartesian direction steps use inverse kinematics and a fixed wrist orientation",
+      "Simulation advances during actions and pauses between commands; not continuous-world real-time control",
+      "Input commands are not model inference calls"
+    ]
+  }
+}

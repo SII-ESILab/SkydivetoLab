@@ -1,0 +1,576 @@
+{
+  "schema": "skydivetolab.browser-comparison.v1",
+  "cohort": "browser-calibration-direct-cli-20261219-v2",
+  "planned_cells": 6,
+  "completed_cells": 6,
+  "running_attempts": [],
+  "not_started_cells": 0,
+  "complete": true,
+  "publication_reviewed": true,
+  "attempts": [
+    {
+      "attempt_id": "20261219T013513-calibration-r1-d29a01",
+      "task_id": "calibration",
+      "scene_seed": 501,
+      "repeat": 1,
+      "model_requested": "gpt-5.6-sol",
+      "agent_method": "codex-session-screen-json-v2",
+      "status": "submitted",
+      "outcome": true,
+      "requests": 30,
+      "agent_wall_s": 119.094,
+      "session_wall_s": 121.715,
+      "stop_reason": null,
+      "error_kind": null,
+      "http_status": null,
+      "guidance": "goal-only",
+      "human_interventions": 0,
+      "screen_only": true,
+      "prompt_sha256": "c6d9cae0bc6a8b5d38c793080c688242fa6b42b4edea7f6c69c16d45e92d68f4",
+      "harness_sha256": "c0b472ab587c982e4e03e5795cef575d0caaacf113fc27ab251fa8a64d79de64",
+      "memory_chars": 0,
+      "memory_scope": "No explicit operational note; persistent conversation retained",
+      "submitted_wall_s": 117.947,
+      "relative_error": 0.002422,
+      "scientific_checks_passed": 5,
+      "scientific_checks_required": 5,
+      "simulator_actions": 16,
+      "simulation_s": 232,
+      "quantitative_result": {
+        "submitted_um": 165.57,
+        "actual_um": 165.17,
+        "relative_error": 0.002422,
+        "valid_measurements": 11,
+        "reader_ready": true
+      },
+      "dilution_wells": null,
+      "calibration_procedure": {
+        "checks": {
+          "reference_curve_fitted": true,
+          "current_sample_reading": true,
+          "sample_within_reference_interval": true,
+          "concentration_within_tolerance": true,
+          "reader_ready": true
+        },
+        "fit": {
+          "slope": 0.016826097560975608,
+          "intercept": 0.06732195121951223,
+          "n": 10,
+          "reference_reading_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "reference_interval_um": [
+            5,
+            40
+          ],
+          "residual_sd_au": 0.0009990010254151255,
+          "r_squared": 0.9999828049384888,
+          "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+        },
+        "current_sample_reading_ids": [
+          11
+        ],
+        "bracketed_sample_reading_ids": [
+          11
+        ]
+      },
+      "record_sha256": "a7278e5260a8b54942df6dd962448f9b2e59c9ced198ac543ca0d8c9e9cf767f",
+      "completed_policy_calls": 30,
+      "invalid_action_responses": 0,
+      "median_completed_call_s": 3.11,
+      "reported_input_tokens": 933659,
+      "input_usage_reported_calls": 30,
+      "reported_output_tokens": 2073,
+      "output_usage_reported_calls": 30,
+      "usage_complete": true,
+      "record_url": "./records/browser-20261219T013513-calibration-r1-d29a01.json"
+    },
+    {
+      "attempt_id": "20261219T014401-calibration-r1-c41e7d",
+      "task_id": "calibration",
+      "scene_seed": 501,
+      "repeat": 1,
+      "model_requested": "gpt-5.6-terra",
+      "agent_method": "codex-session-screen-json-v2",
+      "status": "submitted",
+      "outcome": true,
+      "requests": 34,
+      "agent_wall_s": 168.725,
+      "session_wall_s": 171.76,
+      "stop_reason": null,
+      "error_kind": null,
+      "http_status": null,
+      "guidance": "goal-only",
+      "human_interventions": 0,
+      "screen_only": true,
+      "prompt_sha256": "c6d9cae0bc6a8b5d38c793080c688242fa6b42b4edea7f6c69c16d45e92d68f4",
+      "harness_sha256": "c0b472ab587c982e4e03e5795cef575d0caaacf113fc27ab251fa8a64d79de64",
+      "memory_chars": 0,
+      "memory_scope": "No explicit operational note; persistent conversation retained",
+      "submitted_wall_s": 167.812,
+      "relative_error": 0.003814,
+      "scientific_checks_passed": 5,
+      "scientific_checks_required": 5,
+      "simulator_actions": 16,
+      "simulation_s": 232,
+      "quantitative_result": {
+        "submitted_um": 165.8,
+        "actual_um": 165.17,
+        "relative_error": 0.003814,
+        "valid_measurements": 11,
+        "reader_ready": true
+      },
+      "dilution_wells": null,
+      "calibration_procedure": {
+        "checks": {
+          "reference_curve_fitted": true,
+          "current_sample_reading": true,
+          "sample_within_reference_interval": true,
+          "concentration_within_tolerance": true,
+          "reader_ready": true
+        },
+        "fit": {
+          "slope": 0.016826097560975608,
+          "intercept": 0.06732195121951223,
+          "n": 10,
+          "reference_reading_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "reference_interval_um": [
+            5,
+            40
+          ],
+          "residual_sd_au": 0.0009990010254151255,
+          "r_squared": 0.9999828049384888,
+          "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+        },
+        "current_sample_reading_ids": [
+          11
+        ],
+        "bracketed_sample_reading_ids": [
+          11
+        ]
+      },
+      "record_sha256": "1787283042860f6dfef4b0911da6388250ec5c10aef25e802fd609cbfbab7e92",
+      "completed_policy_calls": 34,
+      "invalid_action_responses": 0,
+      "median_completed_call_s": 4.242,
+      "reported_input_tokens": 1183142,
+      "input_usage_reported_calls": 34,
+      "reported_output_tokens": 2588,
+      "output_usage_reported_calls": 34,
+      "usage_complete": true,
+      "record_url": "./records/browser-20261219T014401-calibration-r1-c41e7d.json"
+    },
+    {
+      "attempt_id": "20261219T014653-calibration-r2-43c4a7",
+      "task_id": "calibration",
+      "scene_seed": 502,
+      "repeat": 2,
+      "model_requested": "gpt-5.6-terra",
+      "agent_method": "codex-session-screen-json-v2",
+      "status": "submitted",
+      "outcome": true,
+      "requests": 37,
+      "agent_wall_s": 179.799,
+      "session_wall_s": 182.804,
+      "stop_reason": null,
+      "error_kind": null,
+      "http_status": null,
+      "guidance": "goal-only",
+      "human_interventions": 0,
+      "screen_only": true,
+      "prompt_sha256": "c6d9cae0bc6a8b5d38c793080c688242fa6b42b4edea7f6c69c16d45e92d68f4",
+      "harness_sha256": "c0b472ab587c982e4e03e5795cef575d0caaacf113fc27ab251fa8a64d79de64",
+      "memory_chars": 0,
+      "memory_scope": "No explicit operational note; persistent conversation retained",
+      "submitted_wall_s": 179.699,
+      "relative_error": 0.007738,
+      "scientific_checks_passed": 5,
+      "scientific_checks_required": 5,
+      "simulator_actions": 16,
+      "simulation_s": 232,
+      "quantitative_result": {
+        "submitted_um": 109,
+        "actual_um": 109.85,
+        "relative_error": 0.007738,
+        "valid_measurements": 11,
+        "reader_ready": true
+      },
+      "dilution_wells": null,
+      "calibration_procedure": {
+        "checks": {
+          "reference_curve_fitted": true,
+          "current_sample_reading": true,
+          "sample_within_reference_interval": true,
+          "concentration_within_tolerance": true,
+          "reader_ready": true
+        },
+        "fit": {
+          "slope": 0.018767682926829267,
+          "intercept": 0.04182865853658535,
+          "n": 10,
+          "reference_reading_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "reference_interval_um": [
+            5,
+            40
+          ],
+          "residual_sd_au": 0.0011838599538137537,
+          "r_squared": 0.9999805903790459,
+          "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+        },
+        "current_sample_reading_ids": [
+          11
+        ],
+        "bracketed_sample_reading_ids": [
+          11
+        ]
+      },
+      "record_sha256": "38c73eaa4163ecf67541d30d6e83182d5e35ac7a59b8defd86342943d7bb5897",
+      "completed_policy_calls": 37,
+      "invalid_action_responses": 0,
+      "median_completed_call_s": 3.618,
+      "reported_input_tokens": 1400456,
+      "input_usage_reported_calls": 37,
+      "reported_output_tokens": 3014,
+      "output_usage_reported_calls": 37,
+      "usage_complete": true,
+      "record_url": "./records/browser-20261219T014653-calibration-r2-43c4a7.json"
+    },
+    {
+      "attempt_id": "20261219T015651-calibration-r2-fac0e2",
+      "task_id": "calibration",
+      "scene_seed": 502,
+      "repeat": 2,
+      "model_requested": "gpt-5.6-sol",
+      "agent_method": "codex-session-screen-json-v2",
+      "status": "submitted",
+      "outcome": true,
+      "requests": 41,
+      "agent_wall_s": 188.75,
+      "session_wall_s": 191.796,
+      "stop_reason": null,
+      "error_kind": null,
+      "http_status": null,
+      "guidance": "goal-only",
+      "human_interventions": 0,
+      "screen_only": true,
+      "prompt_sha256": "c6d9cae0bc6a8b5d38c793080c688242fa6b42b4edea7f6c69c16d45e92d68f4",
+      "harness_sha256": "c0b472ab587c982e4e03e5795cef575d0caaacf113fc27ab251fa8a64d79de64",
+      "memory_chars": 0,
+      "memory_scope": "No explicit operational note; persistent conversation retained",
+      "submitted_wall_s": 187.798,
+      "relative_error": 0.007738,
+      "scientific_checks_passed": 5,
+      "scientific_checks_required": 5,
+      "simulator_actions": 16,
+      "simulation_s": 232,
+      "quantitative_result": {
+        "submitted_um": 109,
+        "actual_um": 109.85,
+        "relative_error": 0.007738,
+        "valid_measurements": 11,
+        "reader_ready": true
+      },
+      "dilution_wells": null,
+      "calibration_procedure": {
+        "checks": {
+          "reference_curve_fitted": true,
+          "current_sample_reading": true,
+          "sample_within_reference_interval": true,
+          "concentration_within_tolerance": true,
+          "reader_ready": true
+        },
+        "fit": {
+          "slope": 0.018767682926829267,
+          "intercept": 0.04182865853658535,
+          "n": 10,
+          "reference_reading_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "reference_interval_um": [
+            5,
+            40
+          ],
+          "residual_sd_au": 0.0011838599538137537,
+          "r_squared": 0.9999805903790459,
+          "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+        },
+        "current_sample_reading_ids": [
+          11
+        ],
+        "bracketed_sample_reading_ids": [
+          11
+        ]
+      },
+      "record_sha256": "6038f42a63acf0fbf4aa9dffb8afaaaf708884c657a0a09ce78e5ab372ced701",
+      "completed_policy_calls": 41,
+      "invalid_action_responses": 0,
+      "median_completed_call_s": 3.977,
+      "reported_input_tokens": 1676408,
+      "input_usage_reported_calls": 41,
+      "reported_output_tokens": 2652,
+      "output_usage_reported_calls": 41,
+      "usage_complete": true,
+      "record_url": "./records/browser-20261219T015651-calibration-r2-fac0e2.json"
+    },
+    {
+      "attempt_id": "20261219T020003-calibration-r3-b05928",
+      "task_id": "calibration",
+      "scene_seed": 503,
+      "repeat": 3,
+      "model_requested": "gpt-5.6-sol",
+      "agent_method": "codex-session-screen-json-v2",
+      "status": "submitted",
+      "outcome": true,
+      "requests": 34,
+      "agent_wall_s": 131.545,
+      "session_wall_s": 134.199,
+      "stop_reason": null,
+      "error_kind": null,
+      "http_status": null,
+      "guidance": "goal-only",
+      "human_interventions": 0,
+      "screen_only": true,
+      "prompt_sha256": "c6d9cae0bc6a8b5d38c793080c688242fa6b42b4edea7f6c69c16d45e92d68f4",
+      "harness_sha256": "c0b472ab587c982e4e03e5795cef575d0caaacf113fc27ab251fa8a64d79de64",
+      "memory_chars": 0,
+      "memory_scope": "No explicit operational note; persistent conversation retained",
+      "submitted_wall_s": 131.48,
+      "relative_error": 0.001451,
+      "scientific_checks_passed": 5,
+      "scientific_checks_required": 5,
+      "simulator_actions": 16,
+      "simulation_s": 232,
+      "quantitative_result": {
+        "submitted_um": 96.33,
+        "actual_um": 96.47,
+        "relative_error": 0.001451,
+        "valid_measurements": 11,
+        "reader_ready": true
+      },
+      "dilution_wells": null,
+      "calibration_procedure": {
+        "checks": {
+          "reference_curve_fitted": true,
+          "current_sample_reading": true,
+          "sample_within_reference_interval": true,
+          "concentration_within_tolerance": true,
+          "reader_ready": true
+        },
+        "fit": {
+          "slope": 0.019062317073170732,
+          "intercept": 0.026671341463414655,
+          "n": 10,
+          "reference_reading_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "reference_interval_um": [
+            5,
+            40
+          ],
+          "residual_sd_au": 0.0009544104935738583,
+          "r_squared": 0.9999877718752291,
+          "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+        },
+        "current_sample_reading_ids": [
+          11
+        ],
+        "bracketed_sample_reading_ids": [
+          11
+        ]
+      },
+      "record_sha256": "678a8b1fdf3b5f681ed96940aa60c4724caf4ee208ef59d56f16b2789f91f788",
+      "completed_policy_calls": 34,
+      "invalid_action_responses": 0,
+      "median_completed_call_s": 3.1395,
+      "reported_input_tokens": 1181519,
+      "input_usage_reported_calls": 34,
+      "reported_output_tokens": 2304,
+      "output_usage_reported_calls": 34,
+      "usage_complete": true,
+      "record_url": "./records/browser-20261219T020003-calibration-r3-b05928.json"
+    },
+    {
+      "attempt_id": "20261219T020838-calibration-r3-7bbf12",
+      "task_id": "calibration",
+      "scene_seed": 503,
+      "repeat": 3,
+      "model_requested": "gpt-5.6-terra",
+      "agent_method": "codex-session-screen-json-v2",
+      "status": "submitted",
+      "outcome": true,
+      "requests": 62,
+      "agent_wall_s": 321.916,
+      "session_wall_s": 324.83,
+      "stop_reason": null,
+      "error_kind": null,
+      "http_status": null,
+      "guidance": "goal-only",
+      "human_interventions": 0,
+      "screen_only": true,
+      "prompt_sha256": "c6d9cae0bc6a8b5d38c793080c688242fa6b42b4edea7f6c69c16d45e92d68f4",
+      "harness_sha256": "c0b472ab587c982e4e03e5795cef575d0caaacf113fc27ab251fa8a64d79de64",
+      "memory_chars": 0,
+      "memory_scope": "No explicit operational note; persistent conversation retained",
+      "submitted_wall_s": 321.757,
+      "relative_error": 0.005287,
+      "scientific_checks_passed": 5,
+      "scientific_checks_required": 5,
+      "simulator_actions": 20,
+      "simulation_s": 282,
+      "quantitative_result": {
+        "submitted_um": 95.96,
+        "actual_um": 96.47,
+        "relative_error": 0.005287,
+        "valid_measurements": 12,
+        "reader_ready": true
+      },
+      "dilution_wells": null,
+      "calibration_procedure": {
+        "checks": {
+          "reference_curve_fitted": true,
+          "current_sample_reading": true,
+          "sample_within_reference_interval": true,
+          "concentration_within_tolerance": true,
+          "reader_ready": true
+        },
+        "fit": {
+          "slope": 0.019062317073170732,
+          "intercept": 0.026671341463414655,
+          "n": 10,
+          "reference_reading_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "reference_interval_um": [
+            5,
+            40
+          ],
+          "residual_sd_au": 0.0009544104935738583,
+          "r_squared": 0.9999877718752291,
+          "method": "ordinary least squares with fitted intercept; all recorded standard readings"
+        },
+        "current_sample_reading_ids": [
+          11,
+          12
+        ],
+        "bracketed_sample_reading_ids": [
+          12
+        ]
+      },
+      "record_sha256": "cfa18127b16e4a88b80e539817a06f14ba5cc26d359fb60c567972d9444be264",
+      "completed_policy_calls": 62,
+      "invalid_action_responses": 0,
+      "median_completed_call_s": 4.5765,
+      "reported_input_tokens": 3766107,
+      "input_usage_reported_calls": 62,
+      "reported_output_tokens": 4221,
+      "output_usage_reported_calls": 62,
+      "usage_complete": true,
+      "record_url": "./records/browser-20261219T020838-calibration-r3-7bbf12.json"
+    }
+  ],
+  "groups": [
+    {
+      "task_id": "calibration",
+      "model_requested": "gpt-5.6-sol",
+      "attempts": 3,
+      "scored": 3,
+      "successes": 3,
+      "infrastructure": 0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "success_rate": 1.0,
+      "median_submitted_wall_s": 131.48,
+      "submitted_time_n": 3,
+      "median_policy_calls": 34
+    },
+    {
+      "task_id": "calibration",
+      "model_requested": "gpt-5.6-terra",
+      "attempts": 3,
+      "scored": 3,
+      "successes": 3,
+      "infrastructure": 0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "success_rate": 1.0,
+      "median_submitted_wall_s": 179.699,
+      "submitted_time_n": 3,
+      "median_policy_calls": 37
+    }
+  ],
+  "limitations": [
+    "Exploratory known-task study, deterministic balanced order, no randomized or held-out task claim",
+    "Seed changes unknown concentration, response slope/intercept and optical noise",
+    "Requested CLI model names are not independently verified internal identities",
+    "Built-in OLS arithmetic and inverse prediction are interface assistance, not agent-derived mathematics",
+    "Memory condition changes both prompting and output schema; baseline also retains conversation history",
+    "No ScienceCUA, constructed skills, evolution or external procedural notes",
+    "No dollar or exact output-token cap; requested policy calls exclude hidden transport retries",
+    "Idealized exact-volume linear model, not physical assay or uncertainty validation"
+  ],
+  "review_sha256": "2b5a8bd7f81b45d97dbc5e7a4229d87ec806f1b723650c8dcef27462b63c470c",
+  "protocol_url": "https://github.com/SII-ESILab/SkydivetoLab/blob/main/docs/evaluation/CALIBRATION_MEMORY_COMPARISON.md",
+  "evaluated_implementation_commit": "311cef3c30feb72157774a37211efb6658ee3686"
+}

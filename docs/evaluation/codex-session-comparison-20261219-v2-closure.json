@@ -1,0 +1,15 @@
+{
+  "schema": "skydivetolab.matrix-closure.v1",
+  "cohort": "codex-session-comparison-20261219-v2",
+  "suspended_models": [
+    "gpt-5.6-luna"
+  ],
+  "infrastructure_attempts": [
+    "20261218T191905-eds-point-r1-c68897",
+    "20261218T192600-eds-area-maps-r1-483092"
+  ],
+  "reason": "Both attempted Luna cells failed with upstream HTTP429, including a second task after cooldown. Remaining ten Luna cells were not run, not scored as failures and not retried.",
+  "replacement": "A separately frozen Sol supplement was added after an availability calibration, before its task trials. Preserve the supplemental cohort and disclose this availability-driven selection.",
+  "other_infrastructure_failures": "A Terra XRD repetition encountered a full storage volume; a Terra SEM repetition and a second Terra XRD repetition exceeded per-request timeouts. All three outcomes remain unknown and are retained separately. No whole-trial retries.",
+  "reporting": "Complete remains false. Publish planned, attempted, suspended and scored counts separately, with all observed attempts."
+}

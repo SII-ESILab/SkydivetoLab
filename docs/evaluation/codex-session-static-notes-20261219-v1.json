@@ -1,0 +1,52 @@
+{
+  "schema": "skydivetolab.frozen-matrix.v1",
+  "cohort": "codex-session-static-notes-20261219-v1",
+  "created_at": "2026-12-18T20:49:10.779685Z",
+  "tasks": [
+    "sem-scan",
+    "xrd-scan"
+  ],
+  "models": [
+    "gpt-5.6-sol"
+  ],
+  "repeats": [
+    1,
+    2,
+    3
+  ],
+  "order": "Repeat then task",
+  "agent_method": "codex-session-screen-json-v2",
+  "cli_version": "0.144.1",
+  "reasoning_effort": "low",
+  "budget_s": 180,
+  "max_requests": 40,
+  "max_output_tokens": null,
+  "per_request_timeout_s": 40,
+  "viewport": [
+    1280,
+    900
+  ],
+  "guidance": "Frozen static procedural notes v2, plus the same visible tutorial hints",
+  "conversation": "One persistent ephemeral conversation per trial; current image, past trial turns and last 16 action/error entries. No context shared across trials.",
+  "policy_tools": "Disabled shell/unified_exec/multi_agent/apps/plugins/web/MCP node_repl; abort on non-message/reasoning items or approval/tool RPC requests.",
+  "input_driver": "screen-input-v3-drag-bounded",
+  "catalog_sha256": "3b9b2ffff47a877da0bd2d6644f5051b2469978f22d05ec3e2187b14927f3f4b",
+  "implementation_sha256": {
+    "scripts/run_api_trial.py": "b7b40901affdfb0b5760d2f87a2f7f6d409ff4a70cd52ce59afcf5fd5e2f3cb7",
+    "scripts/eval_codex_session.py": "c2d3309350ea04b314ad8b751c67e5443ff313a220cd8098fc08515a1264a47e",
+    "scripts/eval_model_api.py": "407c3ec2a7c7586f733460bfc6ac4be2ab14070ef9965334e51262838f3aef9a"
+  },
+  "primary_outcome": "Complete declared checks after visible submission; no submission is failure. Infrastructure error is unknown outcome and stops batch.",
+  "selection": "All six prespecified note-conditioned attempts retained. Notes authored after baseline outcomes and task audits; exploratory task-aware sequential comparison, not randomized/held-out or a ScienceCUA reproduction. No whole-trial retries.",
+  "audit": "SEM/XRD declared checks differ from final state/output quality; see ACQUISITION_AUDIT_20261219.md. Retired eds-maps task excluded.",
+  "availability_rationale": "Existing Sol route completed all12 baseline trials; no provider/API change",
+  "baseline_cohort": "codex-session-sol-supplement-20261219-v1",
+  "guidance_sha256_by_task": {
+    "xrd-scan": "afe622c2318bbcb555096b87011c0e3a501d3c8db4dc0e049bfdf02a2ba5a146",
+    "sem-scan": "10902524794aeda623bea2a752c1617a7b44a5e9f494e2691d17e4ad06fcf788"
+  },
+  "notes_sources": [
+    "Original visible tutorial instruction strings at pinned LabOSBench commit1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+    "Prior failure inspection and task-audit observations; explicitly not unseen-task evidence"
+  ]
+}

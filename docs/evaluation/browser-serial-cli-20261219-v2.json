@@ -1,0 +1,69 @@
+{
+  "schema": "skydivetolab.browser-comparison-plan.v1",
+  "cohort": "browser-serial-cli-20261219-v2",
+  "frozen_at": "2026-12-18T23:54:07.976040+00:00",
+  "tasks": [
+    "serial"
+  ],
+  "models": [
+    "gpt-5.6-sol",
+    "gpt-5.6-terra"
+  ],
+  "seeds": [
+    401,
+    402,
+    403
+  ],
+  "budget_s": 360,
+  "max_requests": 80,
+  "per_request_timeout_s": 40,
+  "max_output_tokens": null,
+  "reasoning_effort": "low",
+  "viewport": [
+    1280,
+    900
+  ],
+  "backend": "codex-session",
+  "agent_method": "codex-session-screen-json-v2",
+  "task_revision": "browser-serial-v2",
+  "engine_version": "0.2.0-serial.1",
+  "guidance": "goal-only",
+  "planned_cells": 6,
+  "whole_trial_retries": 0,
+  "laboratory_action_budget": 40,
+  "engine_components": [
+    "dist/modules/engine.mjs",
+    "dist/modules/engine-serial.mjs",
+    "dist/modules/engine-registry.mjs"
+  ],
+  "implementation_sha256": {
+    "scripts/run_browser_trial.py": "121f0cfcfc86fced8b70c5370467b5a55cf1780ee244a9a0118d53bf3b1febde",
+    "scripts/browser_eval_server.mjs": "413f6fd4581b9cf728af156b20549e439420d2f4773119e757f2502467129819",
+    "scripts/eval_codex_session.py": "d142d8174305999335cc3bcb1fe84cd32ef8b587428eddd8740d59b044629984",
+    "scripts/eval_model_api.py": "407c3ec2a7c7586f733460bfc6ac4be2ab14070ef9965334e51262838f3aef9a",
+    "scripts/run_instrument_trial.py": "1cdbcf360f6f05e436d87e8f8775a5c7b5bdcd8c2909127e7bdace65aabdc85f",
+    "scripts/configure_eval_api.py": "77c526db06f20b5e9da2f422e78096eaa56540d8b04c0478ffc17424d3bca808",
+    "dist/modules/app.mjs": "39d60ff0ed29a66900c6153d661662a9ff092a150e0cef220508fd85b7b85f07",
+    "dist/modules/engine.mjs": "d9b3adc68d57b6398cf3389b53353a4549ad8f92991abf1865a1eb142b5dd1f7",
+    "dist/modules/engine-serial.mjs": "6f03f4170fd94b639868cd26a9f607e1fc75b62df14db9e97bc3969a7439c6c1",
+    "dist/modules/engine-registry.mjs": "8361fa8f64e0366747dc981c8e7a663b554ccb7a3537bf77661c41c6ec270b16",
+    "dist/modules/bench.mjs": "18e2e6ca85bc6dc374e9526c71436f13419fd36b16d992e186c1c80ef8a9ac06",
+    "dist/modules/site.mjs": "f9944c0fec130cf5dcfa851c9b7522aa52e9fb97a9082c1277fa0969e64fe458",
+    "dist/modules/i18n.mjs": "e73737fb03997232e7b89e03af356d6da519475b73c0c854e2609251e8be3b9f",
+    "dist/modules/zh.mjs": "ad0778116b2b286c7098a0ee111ba0bc91215a9253ff7bf145b42fb16d8d088e",
+    "dist/sandbox.html": "700a7a9882553612b190e1fdf4ee6612ec6d8404dad87e68bc5fc74cd9893074",
+    "dist/style.css": "e8abacf8c259548d737725b5475b9205bfdcc8879b129fe61aa4c931c63ba8ba"
+  },
+  "order": "seeds ascending; model order Sol/Terra for seeds 401 and 403, reversed for 402; not randomized",
+  "stop_rule": "Stop the queue on infrastructure errors without whole-trial retries; retain every attempted cell and diagnose before any explicit continuation.",
+  "protocol_url": "https://github.com/HaochengWang23/SkydivetoLab/blob/main/docs/evaluation/BROWSER_SERIAL_V2.md",
+  "limits": [
+    "Exploratory locally authored task, developed after inspecting v1 outcomes; not held-out or randomized",
+    "Seeds vary optical noise only, not target concentrations or required route",
+    "Requested CLI model IDs are not independently verified internal identities",
+    "No ScienceCUA or static procedural notes; the visible objective states the task rules",
+    "Do not pool results with the v1 endpoint task or infer a controlled v1-versus-v2 difficulty effect",
+    "Infrastructure outcomes unknown; policy calls exclude hidden transport retries; output-token cap not enforced",
+    "Simple symbolic liquid simulation, not a calibrated physical assay"
+  ]
+}

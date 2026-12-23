@@ -1,0 +1,13 @@
+{
+  "schema": "skydivetolab.browser-infrastructure-audit.v1",
+  "cohort": "browser-chemistry-cli-20261219-v1",
+  "reviewed_at": "2026-12-18T21:57:19.500004Z",
+  "audited_infrastructure_attempts": [
+    "20261218T215331-quantify-r1-15a797"
+  ],
+  "diagnosis": "Second persistent-session request exceeded the frozen 40-second per-call timeout; first request completed. No quota/authentication failure reported. Child processes cleaned up. Exact remote cause unknown.",
+  "outcome": null,
+  "resolution": "Retain unknown outcome; do not retry this cell or change frozen protocol. Continue only other planned cells. Another infrastructure failure stops the queue for a new diagnosis.",
+  "policy": "No whole-trial retry; diagnostic continuation does not exclude failed service availability from the ledger.",
+  "visual_observation": "Final original recording screen shows initial zero-action state and a native Chrome Translate prompt. This is a recorded UI nuisance, not proof of the timeout cause. Do not retrospectively disable browser features within the frozen cohort."
+}

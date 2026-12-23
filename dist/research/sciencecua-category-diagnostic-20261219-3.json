@@ -1,0 +1,36 @@
+{
+  "schema": "skydivetolab.construction-category-audit.v1",
+  "stage": "Offline diagnostic; not a model call, benchmark score or causal ablation",
+  "upstream_commit": "5abfe956dcc7030556896d21f0c3a26442fb0e4b",
+  "validator_sha256": "0da249ddc1478e28b9069814f5c2c912a0da66bfc1765529d0ed5198715b0a6e",
+  "construction_manifest_sha256": "afdaefa0b3379e22f3f4377e1d0d9f0b0fa6b64b07ddb0ebd4fe5161142fbeac",
+  "upstream_audit_sha256": "0806b3d6e30719e3f7a772bfad4095e61a67c3cd0d1d23e12f9e925408cf71ac",
+  "corpus_sha256": "ec85465d5a93967a348d8ecbde57481646680e5ed1f30228db84b3f640bfeb94",
+  "source_sha256": "6de9839656d129b77a7da49b4a8e8cb645ddf5bb65a3adde27a54839b3768072",
+  "task_category_evidence_index": {
+    "XRD operation sequence": [
+      "E2"
+    ],
+    "Provenance and attribution": [
+      "E3"
+    ]
+  },
+  "task_stage_read_evidence_ids": [
+    "E2",
+    "E3"
+  ],
+  "read_but_ineligible_for_every_category": [],
+  "root_direct_text": [
+    {
+      "title": "XRD visible tutorial instructions",
+      "direct_char_count": 179,
+      "direct_evidence_ids": [
+        "E1"
+      ],
+      "ineligible_for_every_task_category": [
+        "E1"
+      ]
+    }
+  ],
+  "limits": "A nonempty read-but-ineligible set establishes a category/structure restriction, not the sole cause of generation choices. No generated result or original source is changed."
+}

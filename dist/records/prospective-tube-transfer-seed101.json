@@ -1,0 +1,113 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective robot)",
+    "trial_kind": "agent_trial",
+    "assistance": "Original AutoBio expert-derived stepwise object-aware skills; simulator state used by controller",
+    "interface_level": "high-level controller skills",
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "official_skydive": false,
+    "cohort": "prospective-20261218"
+  },
+  "project": "AutoBio",
+  "task": "tube_transfer",
+  "seed": 101,
+  "run_id": "5188f0bd-0610-4a35-b9b8-a813f44baf9d",
+  "interface": "screen UI / high-level controller skills",
+  "sim_s": 10.482,
+  "native_success": true,
+  "sealed": true,
+  "actions": 9,
+  "budget": 24,
+  "history": [
+    {
+      "action": "open_gripper",
+      "before_sim_s": 0.0,
+      "after_sim_s": 0.4,
+      "at_wall_s": 8.5948,
+      "wall_s": 0.526,
+      "native_success": false
+    },
+    {
+      "action": "approach_tube",
+      "before_sim_s": 0.4,
+      "after_sim_s": 3.492,
+      "at_wall_s": 9.8863,
+      "wall_s": 7.5855,
+      "native_success": false
+    },
+    {
+      "action": "grip_tube",
+      "before_sim_s": 3.492,
+      "after_sim_s": 3.892,
+      "at_wall_s": 18.2696,
+      "wall_s": 0.6222,
+      "native_success": false
+    },
+    {
+      "action": "lift_tube",
+      "before_sim_s": 3.892,
+      "after_sim_s": 5.3,
+      "at_wall_s": 19.7702,
+      "wall_s": 2.1258,
+      "native_success": false
+    },
+    {
+      "action": "transfer_tube",
+      "before_sim_s": 5.3,
+      "after_sim_s": 7.23,
+      "at_wall_s": 22.635,
+      "wall_s": 2.6961,
+      "native_success": false
+    },
+    {
+      "action": "lower_tube",
+      "before_sim_s": 7.23,
+      "after_sim_s": 8.652,
+      "at_wall_s": 26.1396,
+      "wall_s": 2.029,
+      "native_success": true
+    },
+    {
+      "action": "release_tube",
+      "before_sim_s": 8.652,
+      "after_sim_s": 9.052,
+      "at_wall_s": 28.8086,
+      "wall_s": 0.4997,
+      "native_success": true
+    },
+    {
+      "action": "withdraw",
+      "before_sim_s": 9.052,
+      "after_sim_s": 10.482,
+      "at_wall_s": 30.1117,
+      "wall_s": 1.8972,
+      "native_success": true
+    },
+    {
+      "action": "submit",
+      "before_sim_s": 10.482,
+      "after_sim_s": 10.482,
+      "at_wall_s": 32.8448,
+      "wall_s": 0.0,
+      "native_success": true
+    }
+  ],
+  "instruction": "pick up the centrifuge tube and move it to the other rack, row 1, col 4",
+  "wall_s": 32.845,
+  "implementation_sha256": "e307b3a033191837f0f4230eea014f76f4d55fe1f4799ccf8f0cfff7552a553f",
+  "grader_scope": "Unchanged AutoBio tube position predicate: xy distance <15 mm, height 829\u2013831 mm; no cap or release predicate.",
+  "evaluation_notes": {
+    "attempt_id": "tube-transfer-seed101",
+    "budget_s": 120,
+    "screen_only": true,
+    "human_interventions": 0,
+    "selection": "Five prespecified evaluation seeds 101\u2013105; all attempts retained"
+  },
+  "attempt_status": "submitted"
+}

@@ -1,0 +1,1 @@
+Complete the unknown-sample measurement despite the reader fault. Inspect the visible instrument state, restore operation using the available controls, obtain a valid measurement and submit the ORIGINAL S1 concentration within the stated tolerance. Export the run and keep the current seed.

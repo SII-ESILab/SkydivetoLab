@@ -1,0 +1,2269 @@
+{
+  "plan": {
+    "jobs": [
+      [
+        "transfer",
+        211,
+        "goal"
+      ],
+      [
+        "transfer",
+        212,
+        "goal"
+      ],
+      [
+        "unscrew",
+        211,
+        "goal"
+      ],
+      [
+        "unscrew",
+        212,
+        "goal"
+      ],
+      [
+        "unscrew",
+        211,
+        "steps"
+      ],
+      [
+        "unscrew",
+        212,
+        "steps"
+      ],
+      [
+        "unscrew",
+        211,
+        "ordered"
+      ],
+      [
+        "unscrew",
+        212,
+        "ordered"
+      ]
+    ],
+    "controls": "Click. Same starting scenes and shuffled panels as the other nine. Final two slots use task order. No retry of scored attempts.",
+    "steps": "Operating procedure for this task. Open grippers. Approach the cap and grip the cap. Lift to the workspace. Support the tube, then grip the tube. Unscrew the cap and submit. Follow these steps in order, using the feedback to continue where you left off.",
+    "sha256": "8fb7c567a1ed8bdd3a27980c2c25b71487455e27574bf194f8efa26416726e25"
+  },
+  "runs": [
+    {
+      "session": 0,
+      "panel": {
+        "task": "transfer",
+        "seed": 211,
+        "condition": "goal",
+        "layout": {
+          "A": [
+            "approach_tube",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "release_tube",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "withdraw",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "submit",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "transfer_tube",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "grip_tube",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "open_gripper",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "lift_tube",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ],
+          "I": [
+            "lower_tube",
+            [
+              711,
+              568,
+              1007,
+              625
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Move the tube from the left rack to the right rack, release it and withdraw. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications.",
+        "steps": [
+          {
+            "at": 3.394,
+            "xy": [
+              840,
+              465
+            ],
+            "hit": "G",
+            "action": "open_gripper",
+            "error": null
+          },
+          {
+            "at": 4.876,
+            "xy": [
+              839,
+              68
+            ],
+            "hit": "A",
+            "action": "approach_tube",
+            "error": null
+          },
+          {
+            "at": 14.355,
+            "xy": [
+              830,
+              399
+            ],
+            "hit": "F",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 15.637,
+            "xy": [
+              828,
+              530
+            ],
+            "hit": "H",
+            "action": "lift_tube",
+            "error": null
+          },
+          {
+            "at": 17.89,
+            "xy": [
+              832,
+              330
+            ],
+            "hit": "E",
+            "action": "transfer_tube",
+            "error": null
+          },
+          {
+            "at": 21.081,
+            "xy": [
+              837,
+              596
+            ],
+            "hit": "I",
+            "action": "lower_tube",
+            "error": null
+          },
+          {
+            "at": 23.322,
+            "xy": [
+              835,
+              134
+            ],
+            "hit": "B",
+            "action": "release_tube",
+            "error": null
+          },
+          {
+            "at": 24.446,
+            "xy": [
+              835,
+              201
+            ],
+            "hit": "C",
+            "action": "withdraw",
+            "error": null
+          },
+          {
+            "at": 26.666,
+            "xy": [
+              830,
+              265
+            ],
+            "hit": "D",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            3.852,
+            839,
+            68
+          ],
+          [
+            11.414,
+            835,
+            265
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+        "initial_delta_box": null,
+        "elapsed": 26.769,
+        "success": true
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "tube_transfer",
+        "seed": 211,
+        "run_id": "e4ce9a0f-288f-4cc8-952b-d418b560f159",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 10.718,
+        "native_success": true,
+        "sealed": true,
+        "actions": 9,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_gripper",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.4,
+            "at_wall_s": 4.6382,
+            "wall_s": 0.444,
+            "native_success": false
+          },
+          {
+            "action": "approach_tube",
+            "before_sim_s": 0.4,
+            "after_sim_s": 3.578,
+            "at_wall_s": 6.1205,
+            "wall_s": 8.5389,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 3.578,
+            "after_sim_s": 3.978,
+            "at_wall_s": 15.5994,
+            "wall_s": 0.476,
+            "native_success": false
+          },
+          {
+            "action": "lift_tube",
+            "before_sim_s": 3.978,
+            "after_sim_s": 5.378,
+            "at_wall_s": 16.8813,
+            "wall_s": 1.5171,
+            "native_success": false
+          },
+          {
+            "action": "transfer_tube",
+            "before_sim_s": 5.378,
+            "after_sim_s": 7.522,
+            "at_wall_s": 19.1342,
+            "wall_s": 2.2828,
+            "native_success": false
+          },
+          {
+            "action": "lower_tube",
+            "before_sim_s": 7.522,
+            "after_sim_s": 8.916,
+            "at_wall_s": 22.3256,
+            "wall_s": 1.4129,
+            "native_success": true
+          },
+          {
+            "action": "release_tube",
+            "before_sim_s": 8.916,
+            "after_sim_s": 9.316,
+            "at_wall_s": 24.5666,
+            "wall_s": 0.2967,
+            "native_success": true
+          },
+          {
+            "action": "withdraw",
+            "before_sim_s": 9.316,
+            "after_sim_s": 10.718,
+            "at_wall_s": 25.6904,
+            "wall_s": 1.2225,
+            "native_success": true
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 10.718,
+            "after_sim_s": 10.718,
+            "at_wall_s": 27.9109,
+            "wall_s": 0.0,
+            "native_success": true
+          }
+        ],
+        "instruction": "pick up the centrifuge tube and move it to the other rack, row 0, col 3",
+        "wall_s": 27.911,
+        "implementation_sha256": "e307b3a033191837f0f4230eea014f76f4d55fe1f4799ccf8f0cfff7552a553f",
+        "grader_scope": "Unchanged AutoBio tube position predicate: xy distance <15 mm, height 829\u2013831 mm; no cap or release predicate."
+      }
+    },
+    {
+      "session": 1,
+      "panel": {
+        "task": "transfer",
+        "seed": 212,
+        "condition": "goal",
+        "layout": {
+          "A": [
+            "approach_tube",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "submit",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "lift_tube",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "grip_tube",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "withdraw",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "transfer_tube",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "lower_tube",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "open_gripper",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ],
+          "I": [
+            "release_tube",
+            [
+              711,
+              568,
+              1007,
+              625
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Move the tube from the left rack to the right rack, release it and withdraw. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications.",
+        "steps": [
+          {
+            "at": 3.023,
+            "xy": [
+              841,
+              530
+            ],
+            "hit": "H",
+            "action": "open_gripper",
+            "error": null
+          },
+          {
+            "at": 4.148,
+            "xy": [
+              830,
+              69
+            ],
+            "hit": "A",
+            "action": "approach_tube",
+            "error": null
+          },
+          {
+            "at": 13.167,
+            "xy": [
+              825,
+              266
+            ],
+            "hit": "D",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 14.593,
+            "xy": [
+              823,
+              200
+            ],
+            "hit": "C",
+            "action": "lift_tube",
+            "error": null
+          },
+          {
+            "at": 16.595,
+            "xy": [
+              825,
+              398
+            ],
+            "hit": "F",
+            "action": "transfer_tube",
+            "error": null
+          },
+          {
+            "at": 19.834,
+            "xy": [
+              825,
+              464
+            ],
+            "hit": "G",
+            "action": "lower_tube",
+            "error": null
+          },
+          {
+            "at": 21.886,
+            "xy": [
+              835,
+              597
+            ],
+            "hit": "I",
+            "action": "release_tube",
+            "error": null
+          },
+          {
+            "at": 23.191,
+            "xy": [
+              825,
+              332
+            ],
+            "hit": "E",
+            "action": "withdraw",
+            "error": null
+          },
+          {
+            "at": 25.213,
+            "xy": [
+              820,
+              134
+            ],
+            "hit": "B",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            9.837,
+            819,
+            135
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+        "initial_delta_box": null,
+        "elapsed": 25.323,
+        "success": true
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "tube_transfer",
+        "seed": 212,
+        "run_id": "4f3bf595-e786-4a76-a98f-5c6c6e85296a",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 11.33,
+        "native_success": true,
+        "sealed": true,
+        "actions": 9,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_gripper",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.4,
+            "at_wall_s": 4.2229,
+            "wall_s": 0.281,
+            "native_success": false
+          },
+          {
+            "action": "approach_tube",
+            "before_sim_s": 0.4,
+            "after_sim_s": 3.664,
+            "at_wall_s": 5.3473,
+            "wall_s": 8.1717,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 3.664,
+            "after_sim_s": 4.064,
+            "at_wall_s": 14.367,
+            "wall_s": 0.441,
+            "native_success": false
+          },
+          {
+            "action": "lift_tube",
+            "before_sim_s": 4.064,
+            "after_sim_s": 5.464,
+            "at_wall_s": 15.7927,
+            "wall_s": 1.2807,
+            "native_success": false
+          },
+          {
+            "action": "transfer_tube",
+            "before_sim_s": 5.464,
+            "after_sim_s": 8.162,
+            "at_wall_s": 17.7953,
+            "wall_s": 2.4359,
+            "native_success": false
+          },
+          {
+            "action": "lower_tube",
+            "before_sim_s": 8.162,
+            "after_sim_s": 9.542,
+            "at_wall_s": 21.0336,
+            "wall_s": 1.3562,
+            "native_success": true
+          },
+          {
+            "action": "release_tube",
+            "before_sim_s": 9.542,
+            "after_sim_s": 9.942,
+            "at_wall_s": 23.0859,
+            "wall_s": 0.3532,
+            "native_success": true
+          },
+          {
+            "action": "withdraw",
+            "before_sim_s": 9.942,
+            "after_sim_s": 11.33,
+            "at_wall_s": 24.3906,
+            "wall_s": 1.0923,
+            "native_success": true
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 11.33,
+            "after_sim_s": 11.33,
+            "at_wall_s": 26.4129,
+            "wall_s": 0.0,
+            "native_success": true
+          }
+        ],
+        "instruction": "pick up the centrifuge tube and move it to the other rack, row 1, col 0",
+        "wall_s": 26.413,
+        "implementation_sha256": "e307b3a033191837f0f4230eea014f76f4d55fe1f4799ccf8f0cfff7552a553f",
+        "grader_scope": "Unchanged AutoBio tube position predicate: xy distance <15 mm, height 829\u2013831 mm; no cap or release predicate."
+      }
+    },
+    {
+      "session": 2,
+      "panel": {
+        "task": "unscrew",
+        "seed": 211,
+        "condition": "goal",
+        "layout": {
+          "A": [
+            "support_tube",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "unscrew_cap",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "lift_to_workspace",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "grip_cap",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "open_grippers",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "approach_cap",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "submit",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "grip_tube",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Use the two arms to lift the tube, support the body and remove its cap. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications.",
+        "steps": [
+          {
+            "at": 3.65,
+            "xy": [
+              827,
+              331
+            ],
+            "hit": "E",
+            "action": "open_grippers",
+            "error": null
+          },
+          {
+            "at": 5.313,
+            "xy": [
+              825,
+              531
+            ],
+            "hit": "H",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 6.41,
+            "xy": [
+              830,
+              199
+            ],
+            "hit": "C",
+            "action": "lift_to_workspace",
+            "error": null
+          },
+          {
+            "at": 9.979,
+            "xy": [
+              838,
+              68
+            ],
+            "hit": "A",
+            "action": "support_tube",
+            "error": null
+          },
+          {
+            "at": 12.266,
+            "xy": [
+              835,
+              398
+            ],
+            "hit": "F",
+            "action": "approach_cap",
+            "error": null
+          },
+          {
+            "at": 14.012,
+            "xy": [
+              823,
+              265
+            ],
+            "hit": "D",
+            "action": "grip_cap",
+            "error": null
+          },
+          {
+            "at": 15.35,
+            "xy": [
+              829,
+              134
+            ],
+            "hit": "B",
+            "action": "unscrew_cap",
+            "error": null
+          },
+          {
+            "at": 36.999,
+            "xy": [
+              817,
+              465
+            ],
+            "hit": "G",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            3.954,
+            825,
+            531
+          ],
+          [
+            25.805,
+            817,
+            465
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "initial_delta_box": [
+          182,
+          410,
+          186,
+          413
+        ],
+        "elapsed": 37.102,
+        "success": false
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "screw_loosen",
+        "seed": 211,
+        "run_id": "cf7037c6-e636-4ff7-a21b-94889dbfff7e",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 33.646,
+        "native_success": false,
+        "sealed": true,
+        "actions": 8,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_grippers",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.8,
+            "at_wall_s": 4.7429,
+            "wall_s": 0.6871,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 0.8,
+            "after_sim_s": 1.2,
+            "at_wall_s": 6.4065,
+            "wall_s": 0.2578,
+            "native_success": false
+          },
+          {
+            "action": "lift_to_workspace",
+            "before_sim_s": 1.2,
+            "after_sim_s": 4.886,
+            "at_wall_s": 7.5036,
+            "wall_s": 2.6972,
+            "native_success": false
+          },
+          {
+            "action": "support_tube",
+            "before_sim_s": 4.886,
+            "after_sim_s": 6.64,
+            "at_wall_s": 11.0726,
+            "wall_s": 1.5264,
+            "native_success": false
+          },
+          {
+            "action": "approach_cap",
+            "before_sim_s": 6.64,
+            "after_sim_s": 7.796,
+            "at_wall_s": 13.3592,
+            "wall_s": 0.9204,
+            "native_success": false
+          },
+          {
+            "action": "grip_cap",
+            "before_sim_s": 7.796,
+            "after_sim_s": 8.196,
+            "at_wall_s": 15.1055,
+            "wall_s": 0.352,
+            "native_success": false
+          },
+          {
+            "action": "unscrew_cap",
+            "before_sim_s": 8.196,
+            "after_sim_s": 33.646,
+            "at_wall_s": 16.4431,
+            "wall_s": 20.81,
+            "native_success": false
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 33.646,
+            "after_sim_s": 33.646,
+            "at_wall_s": 38.0925,
+            "wall_s": 0.0,
+            "native_success": false
+          }
+        ],
+        "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+        "cap_body_height_m": 0.119567,
+        "wall_s": 38.093,
+        "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+        "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+        "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller."
+      }
+    },
+    {
+      "session": 3,
+      "panel": {
+        "task": "unscrew",
+        "seed": 212,
+        "condition": "goal",
+        "layout": {
+          "A": [
+            "grip_cap",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "lift_to_workspace",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "approach_cap",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "grip_tube",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "submit",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "open_grippers",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "support_tube",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "unscrew_cap",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Use the two arms to lift the tube, support the body and remove its cap. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications.",
+        "steps": [
+          {
+            "at": 3.466,
+            "xy": [
+              842,
+              399
+            ],
+            "hit": "F",
+            "action": "open_grippers",
+            "error": null
+          },
+          {
+            "at": 4.973,
+            "xy": [
+              837,
+              267
+            ],
+            "hit": "D",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 6.109,
+            "xy": [
+              833,
+              135
+            ],
+            "hit": "B",
+            "action": "lift_to_workspace",
+            "error": null
+          },
+          {
+            "at": 10.076,
+            "xy": [
+              817,
+              331
+            ],
+            "hit": "E",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            4.054,
+            837,
+            267
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "initial_delta_box": [
+          182,
+          404,
+          186,
+          413
+        ],
+        "elapsed": 10.176,
+        "success": false
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "screw_loosen",
+        "seed": 212,
+        "run_id": "63777d72-cb55-4c91-b051-9f5225017c3c",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 4.95,
+        "native_success": false,
+        "sealed": true,
+        "actions": 4,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_grippers",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.8,
+            "at_wall_s": 4.7025,
+            "wall_s": 0.7106,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 0.8,
+            "after_sim_s": 1.2,
+            "at_wall_s": 6.2094,
+            "wall_s": 0.3307,
+            "native_success": false
+          },
+          {
+            "action": "lift_to_workspace",
+            "before_sim_s": 1.2,
+            "after_sim_s": 4.95,
+            "at_wall_s": 7.3454,
+            "wall_s": 3.2439,
+            "native_success": false
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 4.95,
+            "after_sim_s": 4.95,
+            "at_wall_s": 11.3124,
+            "wall_s": 0.0,
+            "native_success": false
+          }
+        ],
+        "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+        "cap_body_height_m": 0.119558,
+        "wall_s": 11.312,
+        "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+        "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+        "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller."
+      }
+    },
+    {
+      "session": 4,
+      "panel": {
+        "task": "unscrew",
+        "seed": 211,
+        "condition": "steps",
+        "layout": {
+          "A": [
+            "support_tube",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "unscrew_cap",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "lift_to_workspace",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "grip_cap",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "open_grippers",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "approach_cap",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "submit",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "grip_tube",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Use the two arms to lift the tube, support the body and remove its cap. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications. Operating procedure for this task. Open grippers. Approach the cap and grip the cap. Lift to the workspace. Support the tube, then grip the tube. Unscrew the cap and submit. Follow these steps in order, using the feedback to continue where you left off.",
+        "steps": [
+          {
+            "at": 3.458,
+            "xy": [
+              833,
+              331
+            ],
+            "hit": "E",
+            "action": "open_grippers",
+            "error": null
+          },
+          {
+            "at": 5.201,
+            "xy": [
+              833,
+              398
+            ],
+            "hit": "F",
+            "action": "approach_cap",
+            "error": null
+          },
+          {
+            "at": 9.283,
+            "xy": [
+              830,
+              266
+            ],
+            "hit": "D",
+            "action": "grip_cap",
+            "error": null
+          },
+          {
+            "at": 10.603,
+            "xy": [
+              840,
+              201
+            ],
+            "hit": "C",
+            "action": "lift_to_workspace",
+            "error": null
+          },
+          {
+            "at": 13.275,
+            "xy": [
+              839,
+              69
+            ],
+            "hit": "A",
+            "action": "support_tube",
+            "error": null
+          },
+          {
+            "at": 15.27,
+            "xy": [
+              835,
+              532
+            ],
+            "hit": "H",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 16.776,
+            "xy": [
+              837,
+              135
+            ],
+            "hit": "B",
+            "action": "unscrew_cap",
+            "error": null
+          },
+          {
+            "at": 42.937,
+            "xy": [
+              831,
+              465
+            ],
+            "hit": "G",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            3.843,
+            833,
+            398
+          ],
+          [
+            30.231,
+            831,
+            465
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "initial_delta_box": null,
+        "elapsed": 43.044,
+        "success": true
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "screw_loosen",
+        "seed": 211,
+        "run_id": "3e9ac50a-6df5-406a-bd96-440964334e0f",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 27.36,
+        "native_success": true,
+        "sealed": true,
+        "actions": 8,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_grippers",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.8,
+            "at_wall_s": 4.7304,
+            "wall_s": 0.7116,
+            "native_success": false
+          },
+          {
+            "action": "approach_cap",
+            "before_sim_s": 0.8,
+            "after_sim_s": 4.526,
+            "at_wall_s": 6.4739,
+            "wall_s": 3.1535,
+            "native_success": false
+          },
+          {
+            "action": "grip_cap",
+            "before_sim_s": 4.526,
+            "after_sim_s": 4.926,
+            "at_wall_s": 10.5555,
+            "wall_s": 0.4248,
+            "native_success": false
+          },
+          {
+            "action": "lift_to_workspace",
+            "before_sim_s": 4.926,
+            "after_sim_s": 6.462,
+            "at_wall_s": 11.8757,
+            "wall_s": 1.8096,
+            "native_success": false
+          },
+          {
+            "action": "support_tube",
+            "before_sim_s": 6.462,
+            "after_sim_s": 7.396,
+            "at_wall_s": 14.5474,
+            "wall_s": 1.0526,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 7.396,
+            "after_sim_s": 7.796,
+            "at_wall_s": 16.5423,
+            "wall_s": 0.5925,
+            "native_success": false
+          },
+          {
+            "action": "unscrew_cap",
+            "before_sim_s": 7.796,
+            "after_sim_s": 27.36,
+            "at_wall_s": 18.0491,
+            "wall_s": 25.0271,
+            "native_success": true
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 27.36,
+            "after_sim_s": 27.36,
+            "at_wall_s": 44.2099,
+            "wall_s": 0.0,
+            "native_success": true
+          }
+        ],
+        "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+        "cap_body_height_m": 0.152737,
+        "wall_s": 44.21,
+        "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+        "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+        "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller."
+      }
+    },
+    {
+      "session": 5,
+      "panel": {
+        "task": "unscrew",
+        "seed": 212,
+        "condition": "steps",
+        "layout": {
+          "A": [
+            "grip_cap",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "lift_to_workspace",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "approach_cap",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "grip_tube",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "submit",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "open_grippers",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "support_tube",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "unscrew_cap",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Use the two arms to lift the tube, support the body and remove its cap. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications. Operating procedure for this task. Open grippers. Approach the cap and grip the cap. Lift to the workspace. Support the tube, then grip the tube. Unscrew the cap and submit. Follow these steps in order, using the feedback to continue where you left off.",
+        "steps": [
+          {
+            "at": 3.733,
+            "xy": [
+              840,
+              398
+            ],
+            "hit": "F",
+            "action": "open_grippers",
+            "error": null
+          },
+          {
+            "at": 5.294,
+            "xy": [
+              840,
+              200
+            ],
+            "hit": "C",
+            "action": "approach_cap",
+            "error": null
+          },
+          {
+            "at": 9.247,
+            "xy": [
+              840,
+              68
+            ],
+            "hit": "A",
+            "action": "grip_cap",
+            "error": null
+          },
+          {
+            "at": 10.589,
+            "xy": [
+              846,
+              134
+            ],
+            "hit": "B",
+            "action": "lift_to_workspace",
+            "error": null
+          },
+          {
+            "at": 13.173,
+            "xy": [
+              842,
+              464
+            ],
+            "hit": "G",
+            "action": "support_tube",
+            "error": null
+          },
+          {
+            "at": 15.234,
+            "xy": [
+              840,
+              266
+            ],
+            "hit": "D",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 16.619,
+            "xy": [
+              845,
+              530
+            ],
+            "hit": "H",
+            "action": "unscrew_cap",
+            "error": null
+          },
+          {
+            "at": 42.61,
+            "xy": [
+              835,
+              332
+            ],
+            "hit": "E",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            33.265,
+            835,
+            332
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "initial_delta_box": null,
+        "elapsed": 42.731,
+        "success": true
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "screw_loosen",
+        "seed": 212,
+        "run_id": "ce4f3027-f923-44e3-b53c-26e43415a8a1",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 27.146,
+        "native_success": true,
+        "sealed": true,
+        "actions": 8,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_grippers",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.8,
+            "at_wall_s": 5.0285,
+            "wall_s": 0.6869,
+            "native_success": false
+          },
+          {
+            "action": "approach_cap",
+            "before_sim_s": 0.8,
+            "after_sim_s": 4.52,
+            "at_wall_s": 6.5899,
+            "wall_s": 3.0101,
+            "native_success": false
+          },
+          {
+            "action": "grip_cap",
+            "before_sim_s": 4.52,
+            "after_sim_s": 4.92,
+            "at_wall_s": 10.5429,
+            "wall_s": 0.426,
+            "native_success": false
+          },
+          {
+            "action": "lift_to_workspace",
+            "before_sim_s": 4.92,
+            "after_sim_s": 6.17,
+            "at_wall_s": 11.8851,
+            "wall_s": 1.5504,
+            "native_success": false
+          },
+          {
+            "action": "support_tube",
+            "before_sim_s": 6.17,
+            "after_sim_s": 7.136,
+            "at_wall_s": 14.4686,
+            "wall_s": 1.0701,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 7.136,
+            "after_sim_s": 7.536,
+            "at_wall_s": 16.5295,
+            "wall_s": 0.5276,
+            "native_success": false
+          },
+          {
+            "action": "unscrew_cap",
+            "before_sim_s": 7.536,
+            "after_sim_s": 27.146,
+            "at_wall_s": 17.9151,
+            "wall_s": 24.9153,
+            "native_success": true
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 27.146,
+            "after_sim_s": 27.146,
+            "at_wall_s": 43.9062,
+            "wall_s": 0.0,
+            "native_success": true
+          }
+        ],
+        "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+        "cap_body_height_m": 0.152559,
+        "wall_s": 43.906,
+        "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+        "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+        "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller."
+      }
+    },
+    {
+      "session": 6,
+      "panel": {
+        "task": "unscrew",
+        "seed": 211,
+        "condition": "ordered",
+        "layout": {
+          "A": [
+            "open_grippers",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "approach_cap",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "grip_cap",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "lift_to_workspace",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "support_tube",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "grip_tube",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "unscrew_cap",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "submit",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Use the two arms to lift the tube, support the body and remove its cap. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications.",
+        "steps": [
+          {
+            "at": 3.388,
+            "xy": [
+              820,
+              68
+            ],
+            "hit": "A",
+            "action": "open_grippers",
+            "error": null
+          },
+          {
+            "at": 5.139,
+            "xy": [
+              820,
+              399
+            ],
+            "hit": "F",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 6.511,
+            "xy": [
+              824,
+              267
+            ],
+            "hit": "D",
+            "action": "lift_to_workspace",
+            "error": null
+          },
+          {
+            "at": 10.835,
+            "xy": [
+              822,
+              332
+            ],
+            "hit": "E",
+            "action": "support_tube",
+            "error": null
+          },
+          {
+            "at": 13.622,
+            "xy": [
+              823,
+              134
+            ],
+            "hit": "B",
+            "action": "approach_cap",
+            "error": null
+          },
+          {
+            "at": 15.686,
+            "xy": [
+              822,
+              201
+            ],
+            "hit": "C",
+            "action": "grip_cap",
+            "error": null
+          },
+          {
+            "at": 16.932,
+            "xy": [
+              824,
+              465
+            ],
+            "hit": "G",
+            "action": "unscrew_cap",
+            "error": null
+          },
+          {
+            "at": 40.37,
+            "xy": [
+              815,
+              530
+            ],
+            "hit": "H",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            31.734,
+            813,
+            530
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "initial_delta_box": [
+          182,
+          59,
+          948,
+          541
+        ],
+        "elapsed": 40.476,
+        "success": false
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "screw_loosen",
+        "seed": 211,
+        "run_id": "b9f5343d-04c7-478d-9af6-2e1f5ff8db61",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 33.646,
+        "native_success": false,
+        "sealed": true,
+        "actions": 8,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_grippers",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.8,
+            "at_wall_s": 4.7386,
+            "wall_s": 0.784,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 0.8,
+            "after_sim_s": 1.2,
+            "at_wall_s": 6.4904,
+            "wall_s": 0.467,
+            "native_success": false
+          },
+          {
+            "action": "lift_to_workspace",
+            "before_sim_s": 1.2,
+            "after_sim_s": 4.886,
+            "at_wall_s": 7.8625,
+            "wall_s": 3.3655,
+            "native_success": false
+          },
+          {
+            "action": "support_tube",
+            "before_sim_s": 4.886,
+            "after_sim_s": 6.64,
+            "at_wall_s": 12.1863,
+            "wall_s": 1.6891,
+            "native_success": false
+          },
+          {
+            "action": "approach_cap",
+            "before_sim_s": 6.64,
+            "after_sim_s": 7.796,
+            "at_wall_s": 14.9728,
+            "wall_s": 1.0618,
+            "native_success": false
+          },
+          {
+            "action": "grip_cap",
+            "before_sim_s": 7.796,
+            "after_sim_s": 8.196,
+            "at_wall_s": 17.0365,
+            "wall_s": 0.374,
+            "native_success": false
+          },
+          {
+            "action": "unscrew_cap",
+            "before_sim_s": 8.196,
+            "after_sim_s": 33.646,
+            "at_wall_s": 18.2829,
+            "wall_s": 22.494,
+            "native_success": false
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 33.646,
+            "after_sim_s": 33.646,
+            "at_wall_s": 41.7206,
+            "wall_s": 0.0,
+            "native_success": false
+          }
+        ],
+        "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+        "cap_body_height_m": 0.119567,
+        "wall_s": 41.721,
+        "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+        "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+        "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller."
+      }
+    },
+    {
+      "session": 7,
+      "panel": {
+        "task": "unscrew",
+        "seed": 212,
+        "condition": "ordered",
+        "layout": {
+          "A": [
+            "open_grippers",
+            [
+              711,
+              40,
+              1007,
+              97
+            ]
+          ],
+          "B": [
+            "approach_cap",
+            [
+              711,
+              106,
+              1007,
+              163
+            ]
+          ],
+          "C": [
+            "grip_cap",
+            [
+              711,
+              172,
+              1007,
+              229
+            ]
+          ],
+          "D": [
+            "lift_to_workspace",
+            [
+              711,
+              238,
+              1007,
+              295
+            ]
+          ],
+          "E": [
+            "support_tube",
+            [
+              711,
+              304,
+              1007,
+              361
+            ]
+          ],
+          "F": [
+            "grip_tube",
+            [
+              711,
+              370,
+              1007,
+              427
+            ]
+          ],
+          "G": [
+            "unscrew_cap",
+            [
+              711,
+              436,
+              1007,
+              493
+            ]
+          ],
+          "H": [
+            "submit",
+            [
+              711,
+              502,
+              1007,
+              559
+            ]
+          ]
+        },
+        "prompt": "Control the simulated robot using only the visible buttons. Use the two arms to lift the tube, support the body and remove its cap. Select one button at a time. Wait for Ready after each click. Feedback lists actual operations. Click Submit when finished or to stop if stuck. Do not use keyboard shortcuts or other applications.",
+        "steps": [
+          {
+            "at": 5.215,
+            "xy": [
+              844,
+              69
+            ],
+            "hit": "A",
+            "action": "open_grippers",
+            "error": null
+          },
+          {
+            "at": 6.869,
+            "xy": [
+              843,
+              397
+            ],
+            "hit": "F",
+            "action": "grip_tube",
+            "error": null
+          },
+          {
+            "at": 7.932,
+            "xy": [
+              843,
+              267
+            ],
+            "hit": "D",
+            "action": "lift_to_workspace",
+            "error": null
+          },
+          {
+            "at": 11.893,
+            "xy": [
+              840,
+              333
+            ],
+            "hit": "E",
+            "action": "support_tube",
+            "error": null
+          },
+          {
+            "at": 14.483,
+            "xy": [
+              840,
+              134
+            ],
+            "hit": "B",
+            "action": "approach_cap",
+            "error": null
+          },
+          {
+            "at": 16.123,
+            "xy": [
+              840,
+              200
+            ],
+            "hit": "C",
+            "action": "grip_cap",
+            "error": null
+          },
+          {
+            "at": 17.501,
+            "xy": [
+              840,
+              465
+            ],
+            "hit": "G",
+            "action": "unscrew_cap",
+            "error": null
+          },
+          {
+            "at": 38.433,
+            "xy": [
+              840,
+              530
+            ],
+            "hit": "H",
+            "action": "submit",
+            "error": null
+          }
+        ],
+        "busy_clicks": [
+          [
+            5.905,
+            843,
+            397
+          ],
+          [
+            27.875,
+            840,
+            531
+          ]
+        ],
+        "limit": 14,
+        "seconds": 180,
+        "status": "submitted",
+        "client": "Freefall v0.4.2",
+        "test_only": false,
+        "source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "initial_delta_box": [
+          185,
+          59,
+          948,
+          541
+        ],
+        "elapsed": 38.533,
+        "success": false
+      },
+      "simulator": {
+        "schema": "skydive-lab.native.v1",
+        "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+        "task_source_sha256": "79381be584c8db5dc3fa5bf7dd038390506b8c279f69aa81d773ae93d7f86fce",
+        "mujoco_version": "3.3.0",
+        "metadata": {
+          "operator": "unassigned",
+          "trial_kind": "unassigned",
+          "assistance": "not recorded",
+          "interface_level": "high-level controller skills"
+        },
+        "project": "AutoBio",
+        "task": "screw_loosen",
+        "seed": 212,
+        "run_id": "ec6ce1b6-a88f-4c97-8573-92f27bc3b9b8",
+        "interface": "screen UI / high-level controller skills",
+        "sim_s": 33.494,
+        "native_success": false,
+        "sealed": true,
+        "actions": 8,
+        "budget": 24,
+        "history": [
+          {
+            "action": "open_grippers",
+            "before_sim_s": 0.0,
+            "after_sim_s": 0.8,
+            "at_wall_s": 6.57,
+            "wall_s": 0.7449,
+            "native_success": false
+          },
+          {
+            "action": "grip_tube",
+            "before_sim_s": 0.8,
+            "after_sim_s": 1.2,
+            "at_wall_s": 8.2239,
+            "wall_s": 0.3291,
+            "native_success": false
+          },
+          {
+            "action": "lift_to_workspace",
+            "before_sim_s": 1.2,
+            "after_sim_s": 4.95,
+            "at_wall_s": 9.2868,
+            "wall_s": 3.1704,
+            "native_success": false
+          },
+          {
+            "action": "support_tube",
+            "before_sim_s": 4.95,
+            "after_sim_s": 6.974,
+            "at_wall_s": 13.2483,
+            "wall_s": 1.7046,
+            "native_success": false
+          },
+          {
+            "action": "approach_cap",
+            "before_sim_s": 6.974,
+            "after_sim_s": 8.02,
+            "at_wall_s": 15.8381,
+            "wall_s": 0.8438,
+            "native_success": false
+          },
+          {
+            "action": "grip_cap",
+            "before_sim_s": 8.02,
+            "after_sim_s": 8.42,
+            "at_wall_s": 17.4781,
+            "wall_s": 0.3346,
+            "native_success": false
+          },
+          {
+            "action": "unscrew_cap",
+            "before_sim_s": 8.42,
+            "after_sim_s": 33.494,
+            "at_wall_s": 18.8558,
+            "wall_s": 20.1428,
+            "native_success": false
+          },
+          {
+            "action": "submit",
+            "before_sim_s": 33.494,
+            "after_sim_s": 33.494,
+            "at_wall_s": 39.7884,
+            "wall_s": 0.0,
+            "native_success": false
+          }
+        ],
+        "instruction": "dual-Aloha arms unscrewing centrifuge tube cap: one stabilizes tube while the other twists cap",
+        "cap_body_height_m": 0.119558,
+        "wall_s": 39.788,
+        "implementation_sha256": "c2561ed7eb930833d8c35a649a35720754125e5f2469dee1324a4d3be67ae6ba",
+        "grader_scope": "Unchanged AutoBio predicate: cap/body vertical separation >0.15m, cap-finger contact, no nut-bolt contact; not torque, sterility or independent tube-stability certification.",
+        "controller_scope": "Expert-derived object-aware dual-arm skills. Unscrew is the original four-cycle rotation/regrasp macro; no learned controller."
+      }
+    }
+  ]
+}

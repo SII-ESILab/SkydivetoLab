@@ -1,0 +1,25 @@
+{
+  "schema": "skydive-lab.client-compatibility.v1",
+  "checked_at": "2026-12-16",
+  "client": "colonelpanic8/freefall",
+  "release": "v0.4.2",
+  "asset": "freefall-v0.4.2-linux-x86_64.tar.gz",
+  "sha256": "b6c20752ad7b35f418985ff8a6f912db4b84393e2c752e9493be5b0005e9795b",
+  "host": "Ubuntu 20.04.6 amd64",
+  "host_glibc": "2.31",
+  "binary_glibc_max_required": "2.35",
+  "version_command_exit": 0,
+  "result": "skydive_service_scientific_task_passed",
+  "official_skydive_session_started": true,
+  "compatibility_runtime": "private glibc 2.35 and PipeWire extraction; host unchanged",
+  "account_access_verified": true,
+  "official_client": false,
+  "sandbox_task_passed": true,
+  "scientific_task_passed": true,
+  "scientific_task_record": "skydive-labutopia-pick-seed17.json",
+  "initial_host_load_failure": {
+    "exit": 127,
+    "missing_library": "libpipewire-0.3.so.0",
+    "required_glibc": "2.35"
+  }
+}

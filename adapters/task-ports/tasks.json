@@ -1,0 +1,10 @@
+{
+  "schema":"skydive-lab.robot-tasks.v1",
+  "implementation":"mujoco-task-port",
+  "upstream_native":false,
+  "tasks":[
+    {"id":"labutopia-pick","name":"Reagent bottle pickup","project":"LabUtopia","goal":"Lift the reagent bottle more than 100 mm above its starting position.","checks":1,"record":"./records/labutopia-pick-port-seed17.json","video":"./media/labutopia-pick-port-seed17.mp4","source":"https://github.com/Rui-li023/LabUtopia/blob/8df72784265c375a327ffa3f0a0cf8c676f229a7/config/level1_pick.yaml"},
+    {"id":"labutopia-transport","name":"Beaker transport","project":"LabUtopia","goal":"Pick up the beaker and place it on the marked platform, then withdraw the gripper.","checks":4,"record":"./records/labutopia-transport-port-seed17.json","video":"./media/labutopia-transport-port-seed17.mp4","source":"https://github.com/Rui-li023/LabUtopia/blob/8df72784265c375a327ffa3f0a0cf8c676f229a7/config/level2_TransportBeaker.yaml"},
+    {"id":"labimus-balance","name":"Balance preparation","project":"Labimus","goal":"Open the balance door, place the weighing boat, close the door, and press tare.","checks":4,"record":"./records/labimus-balance-port-seed17.json","video":"./media/labimus-balance-port-seed17.mp4","source":"https://labimus.github.io/#overview"}
+  ]
+}

@@ -1,0 +1,28 @@
+#lift-height{scroll-margin-top:70px;--sea:#006f70}
+#lift-height .lh-grid{display:grid;grid-template-columns:1fr 1.03fr;gap:4%;align-items:center;font-variant-numeric:tabular-nums}
+#lift-height .lh-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+#lift-height label{font-size:14px;display:flex;align-items:center;gap:6px;cursor:pointer}
+#lh-clean{appearance:auto;width:16px;height:16px;accent-color:var(--sea)}
+#lift-height table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:15px}
+#lift-height :is(th,td){text-align:center;border-bottom:1px solid #d8e4e8;padding:5px}
+#lift-height thead th{color:#4d6474;font-size:13px}
+#lift-height th:first-child{width:24%}
+#lift-height th:last-child{width:14%}
+#lift-height tr:has([aria-pressed=true]){background:#edf6f6}
+#lift-height button{display:block;width:100%;background:white;border:1px solid #bfd1d6;color:#17475f;border-radius:6px;padding:7px 0;cursor:pointer;font-weight:600;font-size:14px}
+#lift-height button[aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+#lift-height td div{padding:6px 0;background:linear-gradient(90deg,#cdeae4 var(--fraction),#f3f5f7 var(--fraction));border-radius:4px}
+#lift-height figure{margin:0;border-radius:9px;overflow:hidden;background:#edf5f7}
+#lift-height .lh-image{aspect-ratio:9/4;background:url(./research/lift-scenes-1402.png) no-repeat;background-size:100% 600%;position:relative}
+#lift-height .lh-image span{position:absolute;top:12px;left:12px;font-weight:600;color:white;font-size:15px}
+#lift-height figcaption{display:grid;grid-template-columns:repeat(3,1fr);color:#506675;font-size:14px;text-align:center;padding:15px 0}
+#lift-height figcaption strong{display:block;font-size:clamp(16px,1.65vw,21px);color:#11324b;margin-top:4px}
+#lift-height .lh-note{font-size:15px;color:#476276;line-height:1.6;margin:18px 0 0}
+#lift-height a{color:var(--sea);font-weight:600}
+@media(max-width:850px){
+ #lift-height .lh-grid{grid-template-columns:1fr;gap:16px}
+ #lift-height :is(th,td){padding:3px 2px;font-size:13px}
+ #lift-height button{font-size:13px}
+ #lift-height .lh-image span{font-size:13px;top:6px;left:8px}
+ #lift-height figcaption{font-size:13px;padding:10px 0}
+}

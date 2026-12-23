@@ -1,0 +1,56 @@
+{
+  "schema": "skydivetolab.record-replay-demo.v1",
+  "source_comparison": "research/serial-flex-planning-comparison.json",
+  "source_comparison_sha256": "48023e0d258b435957124c6edebd41f3d8fd1d31bf5d599be0e2d6ec1072776a",
+  "master_plan": "docs/evaluation/serial-flex-planning-cli-20261219-v1.json",
+  "master_plan_sha256": "7ae39397d47989501118fd345a4144e28164b45d96c69abaf1a89a52720dfdac",
+  "source_record": "records/browser-20261219T051744-serial-flex-r1-04aecb.json",
+  "source_record_sha256": "28785aaa32a0db4caa74ffbba0046352cc16073ba93830e62ec5a825ef5d46e3",
+  "selected_attempt_id": "20261219T051744-serial-flex-r1-04aecb",
+  "selected_cell": {
+    "model": "gpt-5.6-sol",
+    "seed": 701,
+    "condition": "plan-act"
+  },
+  "selection": "Prospective first planning cell declared in the pre-inference master. No success, speed or availability selection; no fallback.",
+  "method": "Reconstruct laboratory states from reviewed public scientific JSON using its versioned engine. Original screen recording and operational plans remain private.",
+  "outcome": true,
+  "problem": {
+    "stock_um": 90,
+    "route": [
+      "B6",
+      "A4",
+      "B1"
+    ],
+    "targets": [
+      {
+        "well": "B6",
+        "target_um": 45,
+        "minimum_ul": 120
+      },
+      {
+        "well": "A4",
+        "target_um": 15,
+        "minimum_ul": 120
+      },
+      {
+        "well": "B1",
+        "target_um": 6,
+        "minimum_ul": 120
+      }
+    ],
+    "relative_tolerance": 0.03,
+    "transfer_min_ul": 1,
+    "well_capacity_ul": 300,
+    "required_links": [
+      "S1>B6",
+      "B6>A4",
+      "A4>B1"
+    ]
+  },
+  "policy_waiting": "omitted",
+  "original_screen_recording": false,
+  "simulation_s": 150,
+  "laboratory_actions": 13,
+  "poster_sha256": "69f9e019c29347c906c6760b008c3ae9e819fc4598880d7c7df2939bbab7e9ca"
+}

@@ -1,0 +1,139 @@
+{
+  "schema": "skydive-lab.task-port.v1",
+  "project": "LabUtopia",
+  "task": "labutopia-pick",
+  "task_name": "Reagent bottle pickup",
+  "implementation": "mujoco-task-port",
+  "upstream_native": false,
+  "implementation_sha256": "f69730402cb704590cc62808af7786ebf8ace2d7d41bf5822fc1232a7d3758cc",
+  "task_source_revision": "8df72784265c375a327ffa3f0a0cf8c676f229a7",
+  "official_skydive": false,
+  "run_id": "3e6381b5-e44f-42d7-a737-65a5125f5dff",
+  "seed": 17,
+  "sim_s": 4.35,
+  "wall_s": 0.659,
+  "actions": 5,
+  "budget": 24,
+  "sealed": true,
+  "success": true,
+  "checks": [
+    {
+      "id": "lift",
+      "label": "Bottle lifted >100 mm",
+      "passed": true,
+      "value": 168.61,
+      "unit": "mm",
+      "threshold": ">100"
+    }
+  ],
+  "sample_position_m": [
+    0.2373,
+    0.13309,
+    0.95774
+  ],
+  "grasped": true,
+  "stage": 0,
+  "history": [
+    {
+      "action": "approach_object",
+      "label": "Approach object",
+      "before_sim_s": 0.4,
+      "after_sim_s": 1.55,
+      "wall_s": 0.1015,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "descend",
+      "label": "Lower gripper",
+      "before_sim_s": 1.55,
+      "after_sim_s": 2.7,
+      "wall_s": 0.124,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": -0.0,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "grasp",
+      "label": "Grasp object",
+      "before_sim_s": 2.7,
+      "after_sim_s": 3.2,
+      "wall_s": 0.0482,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": false,
+          "value": 0.04,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "lift",
+      "label": "Lift object",
+      "before_sim_s": 3.2,
+      "after_sim_s": 4.35,
+      "wall_s": 0.1009,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": true,
+          "value": 168.61,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    },
+    {
+      "action": "submit",
+      "label": "Submit run",
+      "before_sim_s": 4.35,
+      "after_sim_s": 4.35,
+      "wall_s": 0.0,
+      "error": null,
+      "checks": [
+        {
+          "id": "lift",
+          "label": "Bottle lifted >100 mm",
+          "passed": true,
+          "value": 168.61,
+          "unit": "mm",
+          "threshold": ">100"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "operator": "reference-controller",
+    "trial_kind": "development",
+    "assistance": "fixed skill sequence; proximity-gated grasp weld",
+    "official_skydive": false
+  },
+  "scene_sha256": "904939a38c2a243582e881c409518d3d8846be6ef574c509091f7bebd50501db",
+  "mujoco_version": "3.3.0",
+  "interface_level": "high-level robot skills + 20 mm Cartesian jogs",
+  "grasp_model": "proximity-gated weld; not contact-only grasping",
+  "goal": "Lift the reagent bottle more than 100 mm above its starting position."
+}

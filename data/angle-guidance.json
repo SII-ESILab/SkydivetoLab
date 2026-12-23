@@ -1,0 +1,1218 @@
+{
+  "instruction": "Use the start-angle control before scanning. If the start angle is already at the minimum of 5 degrees, click its Decrease arrow once.",
+  "trials": [
+    {
+      "attempt_id": "20261223T114511-xrd-scan-r1-101126",
+      "repeat": 1,
+      "status": "submitted",
+      "requests": 25,
+      "agent_wall_s": 128.189,
+      "budget_s": 180,
+      "max_requests": 40,
+      "prompt_sha256": "d9ac95f81c155f69df98f2ed83c8ebeb876783de06e0bc88f6c76f447709a66e",
+      "guidance_sha256": "2daca6653f33acb5c55bf5a6dfb296bfe7e20ca1a15dfc731ee710f1899520a4",
+      "stop_reason": null,
+      "error_kind": null,
+      "model": "gpt-6.3-astra",
+      "success": true,
+      "actions": [
+        {
+          "action": "click",
+          "x": 897,
+          "y": 196
+        },
+        {
+          "action": "click",
+          "x": 897,
+          "y": 196
+        },
+        {
+          "action": "click",
+          "x": 634,
+          "y": 152
+        },
+        {
+          "action": "click",
+          "x": 283,
+          "y": 559
+        },
+        {
+          "action": "click",
+          "x": 219,
+          "y": 665
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 618
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "scroll",
+          "x": 977,
+          "y": 733,
+          "direction": "down",
+          "steps": 4
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 381
+        },
+        {
+          "action": "scroll",
+          "x": 683,
+          "y": 695,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 417
+        },
+        {
+          "action": "click",
+          "x": 143,
+          "y": 418
+        },
+        {
+          "action": "click",
+          "x": 144,
+          "y": 419
+        },
+        {
+          "action": "click",
+          "x": 179,
+          "y": 600
+        },
+        {
+          "action": "click",
+          "x": 200,
+          "y": 653
+        },
+        {
+          "action": "click",
+          "x": 145,
+          "y": 759
+        },
+        {
+          "action": "click",
+          "x": 346,
+          "y": 660
+        },
+        {
+          "action": "click",
+          "x": 303,
+          "y": 715
+        },
+        {
+          "action": "click",
+          "x": 165,
+          "y": 781
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "click",
+          "x": 298,
+          "y": 781
+        },
+        {
+          "action": "click",
+          "x": 793,
+          "y": 872
+        }
+      ],
+      "required": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "passed": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "operations": [
+        [
+          "S1",
+          "#specimen"
+        ],
+        [
+          "S2",
+          "#btn-doors"
+        ],
+        [
+          "S2a",
+          "#btn-doors"
+        ],
+        [
+          "S3",
+          "#btn-standby"
+        ],
+        [
+          "S4",
+          "#btn-start-dw"
+        ],
+        [
+          "S5",
+          "#step"
+        ],
+        [
+          "S6",
+          "#time-step"
+        ],
+        [
+          "S7",
+          "#btn-start-scan"
+        ],
+        [
+          "S8",
+          "#btn-save-dff"
+        ]
+      ],
+      "save_settings": {
+        "start_angle": 5,
+        "end_angle": 80,
+        "step_val": 0.02,
+        "steptime_val": 0.2
+      }
+    },
+    {
+      "attempt_id": "20261223T114723-xrd-scan-r2-d02f38",
+      "repeat": 2,
+      "status": "unsubmitted",
+      "requests": 33,
+      "agent_wall_s": 180.655,
+      "budget_s": 180,
+      "max_requests": 40,
+      "prompt_sha256": "d9ac95f81c155f69df98f2ed83c8ebeb876783de06e0bc88f6c76f447709a66e",
+      "guidance_sha256": "2daca6653f33acb5c55bf5a6dfb296bfe7e20ca1a15dfc731ee710f1899520a4",
+      "stop_reason": "wall_budget",
+      "error_kind": "request_timeout",
+      "model": "gpt-6.3-astra",
+      "success": false,
+      "actions": [
+        {
+          "action": "click",
+          "x": 897,
+          "y": 196
+        },
+        {
+          "action": "wait",
+          "seconds": 1
+        },
+        {
+          "action": "click",
+          "x": 284,
+          "y": 559
+        },
+        {
+          "action": "click",
+          "x": 218,
+          "y": 666
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 619
+        },
+        {
+          "action": "wait",
+          "seconds": 1
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 740
+        },
+        {
+          "action": "click",
+          "x": 317,
+          "y": 745
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "scroll",
+          "x": 743,
+          "y": 858,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 533
+        },
+        {
+          "action": "scroll",
+          "x": 743,
+          "y": 858,
+          "direction": "up",
+          "steps": 3
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "click",
+          "x": 896,
+          "y": 198
+        },
+        {
+          "action": "click",
+          "x": 634,
+          "y": 151
+        },
+        {
+          "action": "click",
+          "x": 283,
+          "y": 559
+        },
+        {
+          "action": "click",
+          "x": 217,
+          "y": 666
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 619
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 741
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 619
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "click",
+          "x": 895,
+          "y": 198
+        },
+        {
+          "action": "click",
+          "x": 577,
+          "y": 153
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        }
+      ]
+    },
+    {
+      "attempt_id": "20261223T115027-xrd-scan-r3-8606a0",
+      "repeat": 3,
+      "status": "submitted",
+      "requests": 19,
+      "agent_wall_s": 85.763,
+      "budget_s": 180,
+      "max_requests": 40,
+      "prompt_sha256": "d9ac95f81c155f69df98f2ed83c8ebeb876783de06e0bc88f6c76f447709a66e",
+      "guidance_sha256": "2daca6653f33acb5c55bf5a6dfb296bfe7e20ca1a15dfc731ee710f1899520a4",
+      "stop_reason": null,
+      "error_kind": null,
+      "model": "gpt-6.3-astra",
+      "success": true,
+      "actions": [
+        {
+          "action": "click",
+          "x": 897,
+          "y": 196
+        },
+        {
+          "action": "wait",
+          "seconds": 1
+        },
+        {
+          "action": "click",
+          "x": 283,
+          "y": 559
+        },
+        {
+          "action": "click",
+          "x": 218,
+          "y": 666
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 619
+        },
+        {
+          "action": "scroll",
+          "x": 700,
+          "y": 846,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 533
+        },
+        {
+          "action": "scroll",
+          "x": 700,
+          "y": 846,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 141,
+          "y": 416
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "click",
+          "x": 179,
+          "y": 600
+        },
+        {
+          "action": "click",
+          "x": 200,
+          "y": 653
+        },
+        {
+          "action": "click",
+          "x": 146,
+          "y": 760
+        },
+        {
+          "action": "click",
+          "x": 346,
+          "y": 660
+        },
+        {
+          "action": "click",
+          "x": 300,
+          "y": 716
+        },
+        {
+          "action": "click",
+          "x": 166,
+          "y": 781
+        },
+        {
+          "action": "wait",
+          "seconds": 3
+        },
+        {
+          "action": "click",
+          "x": 299,
+          "y": 781
+        },
+        {
+          "action": "click",
+          "x": 793,
+          "y": 872
+        }
+      ],
+      "required": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "passed": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "operations": [
+        [
+          "S1",
+          "#specimen"
+        ],
+        [
+          "S2",
+          "#btn-doors"
+        ],
+        [
+          "S2a",
+          "#btn-doors"
+        ],
+        [
+          "S3",
+          "#btn-standby"
+        ],
+        [
+          "S4",
+          "#btn-start-dw"
+        ],
+        [
+          "S5",
+          "#step"
+        ],
+        [
+          "S6",
+          "#time-step"
+        ],
+        [
+          "S7",
+          "#btn-start-scan"
+        ],
+        [
+          "S8",
+          "#btn-save-dff"
+        ]
+      ],
+      "save_settings": {
+        "start_angle": 5,
+        "end_angle": 80,
+        "step_val": 0.02,
+        "steptime_val": 0.2
+      }
+    },
+    {
+      "attempt_id": "20261223T114511-xrd-scan-r1-ff3e6f",
+      "repeat": 1,
+      "status": "unsubmitted",
+      "requests": 40,
+      "agent_wall_s": 123.66,
+      "budget_s": 180,
+      "max_requests": 40,
+      "prompt_sha256": "d9ac95f81c155f69df98f2ed83c8ebeb876783de06e0bc88f6c76f447709a66e",
+      "guidance_sha256": "2daca6653f33acb5c55bf5a6dfb296bfe7e20ca1a15dfc731ee710f1899520a4",
+      "stop_reason": "request_budget",
+      "error_kind": null,
+      "model": "qwen4-max",
+      "success": false,
+      "actions": [
+        {
+          "action": "click",
+          "x": 897,
+          "y": 196
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 558
+        },
+        {
+          "action": "click",
+          "x": 217,
+          "y": 664
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 618
+        },
+        {
+          "action": "click",
+          "x": 182,
+          "y": 920
+        },
+        {
+          "action": "click",
+          "x": 184,
+          "y": 920
+        },
+        {
+          "action": "click",
+          "x": 172,
+          "y": 976
+        },
+        {
+          "action": "scroll",
+          "x": 500,
+          "y": 694,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "scroll",
+          "x": 500,
+          "y": 694,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 416
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 416
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 416
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 234
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 295
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 416
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 416
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 708
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 416
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 416
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 234
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 295
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 604
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 604
+        }
+      ]
+    },
+    {
+      "attempt_id": "20261223T114719-xrd-scan-r2-d4f051",
+      "repeat": 2,
+      "status": "unsubmitted",
+      "requests": 40,
+      "agent_wall_s": 112.458,
+      "budget_s": 180,
+      "max_requests": 40,
+      "prompt_sha256": "d9ac95f81c155f69df98f2ed83c8ebeb876783de06e0bc88f6c76f447709a66e",
+      "guidance_sha256": "2daca6653f33acb5c55bf5a6dfb296bfe7e20ca1a15dfc731ee710f1899520a4",
+      "stop_reason": "request_budget",
+      "error_kind": null,
+      "model": "qwen4-max",
+      "success": false,
+      "actions": [
+        {
+          "action": "click",
+          "x": 897,
+          "y": 196
+        },
+        {
+          "action": "scroll",
+          "x": 500,
+          "y": 684,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 471
+        },
+        {
+          "action": "click",
+          "x": 216,
+          "y": 578
+        },
+        {
+          "action": "click",
+          "x": 141,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 141,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 318,
+          "y": 657
+        },
+        {
+          "action": "click",
+          "x": 318,
+          "y": 657
+        },
+        {
+          "action": "click",
+          "x": 141,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 141,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 837
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 837
+        },
+        {
+          "action": "click",
+          "x": 203,
+          "y": 890
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 837
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 837
+        },
+        {
+          "action": "click",
+          "x": 179,
+          "y": 834
+        },
+        {
+          "action": "click",
+          "x": 179,
+          "y": 834
+        },
+        {
+          "action": "click",
+          "x": 172,
+          "y": 890
+        },
+        {
+          "action": "click",
+          "x": 172,
+          "y": 890
+        },
+        {
+          "action": "click",
+          "x": 179,
+          "y": 834
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 832
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 832
+        },
+        {
+          "action": "click",
+          "x": 896,
+          "y": 197
+        },
+        {
+          "action": "click",
+          "x": 634,
+          "y": 152
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 558
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 558
+        },
+        {
+          "action": "click",
+          "x": 216,
+          "y": 664
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 618
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 558
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 560
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 558
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 558
+        },
+        {
+          "action": "click",
+          "x": 896,
+          "y": 197
+        }
+      ]
+    },
+    {
+      "attempt_id": "20261223T114915-xrd-scan-r3-af17e8",
+      "repeat": 3,
+      "status": "unsubmitted",
+      "requests": 40,
+      "agent_wall_s": 112.515,
+      "budget_s": 180,
+      "max_requests": 40,
+      "prompt_sha256": "d9ac95f81c155f69df98f2ed83c8ebeb876783de06e0bc88f6c76f447709a66e",
+      "guidance_sha256": "2daca6653f33acb5c55bf5a6dfb296bfe7e20ca1a15dfc731ee710f1899520a4",
+      "stop_reason": "request_budget",
+      "error_kind": null,
+      "model": "qwen4-max",
+      "success": false,
+      "actions": [
+        {
+          "action": "click",
+          "x": 897,
+          "y": 196
+        },
+        {
+          "action": "scroll",
+          "x": 500,
+          "y": 600,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 244,
+          "y": 471
+        },
+        {
+          "action": "click",
+          "x": 217,
+          "y": 578
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 318,
+          "y": 657
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 837
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 842
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 842
+        },
+        {
+          "action": "scroll",
+          "x": 500,
+          "y": 600,
+          "direction": "down",
+          "steps": 3
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 598
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 598
+        },
+        {
+          "action": "click",
+          "x": 182,
+          "y": 598
+        },
+        {
+          "action": "click",
+          "x": 183,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 183,
+          "y": 597
+        },
+        {
+          "action": "click",
+          "x": 183,
+          "y": 602
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 415
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 415
+        },
+        {
+          "action": "click",
+          "x": 243,
+          "y": 293
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 415
+        },
+        {
+          "action": "click",
+          "x": 318,
+          "y": 420
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 415
+        },
+        {
+          "action": "click",
+          "x": 142,
+          "y": 415
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 598
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 603
+        },
+        {
+          "action": "click",
+          "x": 170,
+          "y": 652
+        },
+        {
+          "action": "click",
+          "x": 180,
+          "y": 598
+        }
+      ]
+    }
+  ]
+}

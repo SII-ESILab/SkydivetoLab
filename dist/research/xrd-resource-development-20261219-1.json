@@ -1,0 +1,25 @@
+{
+  "schema": "skydivetolab.library-development-review.v1",
+  "attempt_id": "20261219T074849-xrd-scan-r1-38e55a",
+  "cohort": "xrd-resource-development-20261219-v1",
+  "trial_kind": "harness_validation",
+  "raw_status_unchanged": "unsubmitted",
+  "raw_outcome_unchanged": false,
+  "audited_classification": "infrastructure_error",
+  "audited_task_outcome": null,
+  "exclude_from_formal_comparison": true,
+  "reason": "The chosen port had no running local bridge. Original final-video frame actually inspected: Chrome ERR_CONNECTION_REFUSED to 127.0.0.1 throughout; policy actions target the Reload button. Old readiness check accepted pixel variance. No task interface was operated.",
+  "completed_policy_calls": 10,
+  "documentation_lookups": 2,
+  "library_sha256": "5f29d101f0b1768e59ef9e6bb5cc038f4e1ee4d8f3094708ec10d65cf20da9ad",
+  "requests_billed_usage_not_inferred": true,
+  "retained_artifact_sha256": {
+    "attempt.json": "8070d4274618095f1a6e7a8a42ebad1f1ff90e8bddd92024dbb55646b73a9731",
+    "trace.jsonl": "aeac53b8bdd9f9f883ff5c0be321dddccd67a75a3fef972d12b433c51fee1e1a",
+    "screen.mp4": "708615cd7c2d49a5d125e001d9a4a87f65937a14b37c8b6c39e38a4e688a6026",
+    "setup.png": "2015c8ee21615eea63c7ae49e5fd10bc43501c8b86c5613b7c1152e4dfee36ae"
+  },
+  "source_derived_content_unchanged": true,
+  "full_sciencecua_reproduction": false,
+  "next_action": "Require exact local bridge identity, current frontend bytes and original instrument page before any model request; then one separately declared development run. Preserve original raw status and all consumed requests."
+}

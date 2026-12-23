@@ -1,0 +1,208 @@
+[
+  {
+    "name": "Qwen3-VL-Plus",
+    "client": "screen",
+    "scores": [
+      "1/2",
+      "0/2",
+      "0/1",
+      "no score",
+      "0/1",
+      "0/1"
+    ]
+  },
+  {
+    "name": "DeepSeek-V4.1-Flash",
+    "client": "screen",
+    "scores": [
+      "1/2",
+      "0/2",
+      "0/1",
+      "0/1",
+      "0/1",
+      "no score"
+    ]
+  },
+  {
+    "name": "Gemini 3.1 Flash-Lite",
+    "client": "screen",
+    "scores": [
+      "2/2",
+      "0/2",
+      "no score",
+      "0/1",
+      "0/1",
+      "no score"
+    ]
+  },
+  {
+    "name": "Qwen4-Max",
+    "client": "screen",
+    "scores": [
+      "2/2",
+      "0/2",
+      "0/1",
+      "0/1",
+      "0/1",
+      "no score"
+    ]
+  },
+  {
+    "name": "GLM-5.4",
+    "client": "screen",
+    "scores": [
+      "0/2",
+      "0/2",
+      "0/1",
+      "0/1",
+      "0/1",
+      "0/1"
+    ]
+  },
+  {
+    "name": "Kimi K3.1 Pro",
+    "client": "screen",
+    "scores": [
+      "0/2",
+      "0/2",
+      "0/1",
+      "0/1",
+      "0/1",
+      "0/1"
+    ]
+  },
+  {
+    "name": "GPT-5.6 Sol",
+    "client": "codex",
+    "scores": [
+      "2/2",
+      "0/2",
+      "3/3",
+      "3/3",
+      "3/3",
+      "0/3"
+    ],
+    "robot": {
+      "tube": [
+        "2/2",
+        "2/2"
+      ],
+      "cap": [
+        "0/2",
+        "0/2"
+      ],
+      "valid": 65,
+      "replies": 65,
+      "agreement": "100.0",
+      "calls": "8.0"
+    },
+    "guided": {
+      "cap": [
+        "1/2",
+        "2/2"
+      ],
+      "valid": 35,
+      "replies": 35,
+      "agreement": "71.4",
+      "calls": "8.5"
+    }
+  },
+  {
+    "name": "GPT-5.6 Terra",
+    "client": "codex",
+    "scores": [
+      "1/2",
+      "0/2",
+      "3/3",
+      "3/3",
+      "1/2",
+      "0/1"
+    ],
+    "robot": {
+      "tube": [
+        "1/2",
+        "2/2"
+      ],
+      "cap": [
+        "0/2",
+        "0/2"
+      ],
+      "valid": 52,
+      "replies": 52,
+      "agreement": "51.9",
+      "calls": "8.0"
+    },
+    "guided": {
+      "cap": [
+        "2/2",
+        "2/2"
+      ],
+      "valid": 33,
+      "replies": 33,
+      "agreement": "75.8",
+      "calls": "8.0"
+    }
+  },
+  {
+    "name": "GPT-6.3 Astra",
+    "client": "codex",
+    "scores": [
+      "2/2",
+      "1/2",
+      "3/3",
+      "3/3",
+      "2/3",
+      "2/2"
+    ],
+    "robot": {
+      "tube": [
+        "2/2",
+        "2/2"
+      ],
+      "cap": [
+        "1/2",
+        "2/2"
+      ],
+      "valid": 68,
+      "replies": 68,
+      "agreement": "100.0",
+      "calls": "8.5"
+    },
+    "guided": {
+      "cap": [
+        "2/2",
+        "2/2"
+      ],
+      "valid": 32,
+      "replies": 32,
+      "agreement": "100.0",
+      "calls": "8.0"
+    },
+    "instrument": {
+      "checks": [
+        "4/4",
+        "4/4",
+        "4/4",
+        "4/4",
+        "11/11",
+        "11/11",
+        "U",
+        "9/9"
+      ],
+      "replies": 125,
+      "invalid": 0
+    }
+  },
+  {
+    "name": "Skydive",
+    "client": "freefall",
+    "scores": [
+      "4/5",
+      "5/5",
+      "3/3",
+      "3/3",
+      "0/3",
+      "0/3"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "schema": "skydivetolab.resource-construction-development.v1",
+  "created_at": "2026-12-19T07:43:06.972166+00:00",
+  "stage": "Post-hoc source-format construction development, not a benchmark cohort or controlled causal ablation",
+  "reason": "Both prior retained runs read operational E1, but the unchanged upstream category validator exposes only the attribution child and excludes root-direct E1 from all task categories. An offline parser/revision fixture verifies the added operational chapter can make unchanged instructions eligible.",
+  "source_file": "docs/evaluation/resources/xrd-visible-1ce7e1b/xrd-visible-instructions-chapters-v2.html",
+  "source_sha256": "6de9839656d129b77a7da49b4a8e8cb645ddf5bb65a3adde27a54839b3768072",
+  "previous_source_sha256": "1e211d1e418f7a551459bdb6e32f04abda207d1d994d8c9f01adcbde5791cdf9",
+  "source_change": "Only insert editorial h2 XRD operation sequence before the original ordered list. All seven instructions, attribution, source URL and license remain byte-identical.",
+  "diagnostic_sha256": {
+    "dist/research/sciencecua-category-diagnostic-20261219-1.json": "9ab3c316d40d43e745c1161e00f9ba9f2698b14fae7a49779ce7a3c3fd1f607d",
+    "dist/research/sciencecua-category-diagnostic-20261219-2.json": "a0d1f5d0bf7a231dcb9caac2b07abab5a2dde7b9403883f872f51d185e7dae17"
+  },
+  "offline_structure_check_sha256": "b73928b2d6a05086c1b0e904de2814ac10a860fd31a4841077dd9a0b7e314194",
+  "upstream_commit": "5abfe956dcc7030556896d21f0c3a26442fb0e4b",
+  "model_requested": "gpt-5.6-sol",
+  "inference_transport": "official-cli-structured-text-function-adaptation",
+  "candidate_limit": 4,
+  "max_requests": 60,
+  "max_wall_s": 1800,
+  "request_timeout_s": 60,
+  "max_input_bytes": 131072,
+  "max_return_chars_after_generation": 16384,
+  "hard_output_token_cap": null,
+  "dollar_cap": null,
+  "whole_benchmark_trial_retries": 0,
+  "evaluation_feedback_supplied": false,
+  "execution_guided_evolution": false,
+  "full_method_reproduction": false,
+  "implementation_sha256": {
+    "scripts/run_sciencecua_cli_construction.py": "9e935668da1eb127ba668097cdff10273d90d393ad627848c5571a6569a0e7fd",
+    "scripts/sciencecua_cli_transport.py": "80ec6f45d3104e5bee5d8bda834f1550871b88195f12de457a35bdd154635a0a",
+    "scripts/eval_codex_session.py": "c318100e06cee3d0ecdf7361fc2937686d09f4037e5864cd9676731e3d11dd43",
+    "scripts/run_instrument_trial.py": "1cdbcf360f6f05e436d87e8f8775a5c7b5bdcd8c2909127e7bdace65aabdc85f"
+  },
+  "adapter_change": "Future failures now retain only allowlisted exception class/kind/stage and numeric OS errno; no exception messages or raw error bodies. Old manifests remain immutable.",
+  "acceptance": "Keep every result. Freeze only an all-successful request ledger with reviewed source-cited operational content and explicit adaptation review; otherwise retain rejection. Do not infer method effectiveness from constructor success.",
+  "limits": "Known, already inspected small task; source format adapted after two failures. Not a full manual, held-out transfer, independent API model comparison or full ScienceCUA reproduction."
+}

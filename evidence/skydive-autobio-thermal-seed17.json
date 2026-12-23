@@ -1,0 +1,105 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "8b809b01a5b3b861504ca93092ce63f510500f427ced6b896b43a139ec02bccf",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "Skydive-Freefall-v0.4.2",
+    "trial_kind": "agent_trial",
+    "assistance": "original AutoBio controller and motion-planner skills",
+    "interface_level": "high-level controller skills",
+    "official_skydive": false,
+    "official_client": false,
+    "service": "OpenAI Skydive",
+    "client": "colonelpanic8/freefall",
+    "client_version": "v0.4.2",
+    "model": "not exposed by service"
+  },
+  "project": "AutoBio",
+  "task": "thermal_cycler_close",
+  "seed": 17,
+  "interface": "screen UI / high-level controller skills",
+  "sim_s": 21.2,
+  "lid_rad": -1.90099,
+  "lever_rad": -0.94177,
+  "native_success": true,
+  "sealed": true,
+  "actions": 8,
+  "budget": 16,
+  "history": [
+    {
+      "action": "approach_handle",
+      "before_sim_s": 0.0,
+      "after_sim_s": 5.123999999999658,
+      "wall_s": 4.1543,
+      "native_success": false
+    },
+    {
+      "action": "grip_handle",
+      "before_sim_s": 5.123999999999658,
+      "after_sim_s": 5.723999999999592,
+      "wall_s": 0.0839,
+      "native_success": false
+    },
+    {
+      "action": "lower_lid",
+      "before_sim_s": 5.723999999999592,
+      "after_sim_s": 10.168000000000065,
+      "wall_s": 0.8904,
+      "native_success": false
+    },
+    {
+      "action": "release_handle",
+      "before_sim_s": 10.168000000000065,
+      "after_sim_s": 11.670000000000567,
+      "wall_s": 0.225,
+      "native_success": true
+    },
+    {
+      "action": "approach_knob",
+      "before_sim_s": 11.670000000000567,
+      "after_sim_s": 16.622000000001666,
+      "wall_s": 0.5818,
+      "native_success": true
+    },
+    {
+      "action": "grip_knob",
+      "before_sim_s": 16.622000000001666,
+      "after_sim_s": 17.222000000001334,
+      "wall_s": 0.071,
+      "native_success": true
+    },
+    {
+      "action": "tighten_knob",
+      "before_sim_s": 17.222000000001334,
+      "after_sim_s": 21.19999999999913,
+      "wall_s": 0.6007,
+      "native_success": true
+    },
+    {
+      "action": "submit",
+      "before_sim_s": 21.19999999999913,
+      "after_sim_s": 21.19999999999913,
+      "wall_s": 0.0,
+      "native_success": true
+    }
+  ],
+  "run_id": "7fcf9b77-327c-46f2-9db6-1ce0bc53d0ac",
+  "implementation_sha256": "c2b71677036c5f0e0f4eb8ba08894a6bbf6573af1c54dcc6cf2d4bf00b58f42d",
+  "evaluation": {
+    "goal_prompt_file": "./prompts/skydive-autobio-thermal.txt",
+    "human_interventions_during_run": 0,
+    "input_route": "screen video and mouse clicks only",
+    "original_record_sha256": "65965756186917143b749297c2e171addd8d9393f5d817c8eb063f08a04718b3",
+    "raw_trace_sha256": "efc2e14db8bca6de2192baf5fbb3208b07ebfbfea76a90a10826a4bbd092b2e8",
+    "client_session_elapsed_s": 18.272,
+    "timing_scope": "client launch through evaluator shutdown; includes stop/recording teardown; task wall time not separately recorded",
+    "task_wall_s": null,
+    "limitations": [
+      "Original high-level controller skills, not Cartesian direction control",
+      "One trial at seed 17",
+      "Simulation advances during actions; no continuous-world realtime claim",
+      "Original lid-closure checker; no temperature-cycle validation"
+    ]
+  }
+}

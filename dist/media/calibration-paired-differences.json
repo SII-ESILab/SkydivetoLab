@@ -1,0 +1,8 @@
+{
+  "schema": "skydivetolab.figure-provenance.v1",
+  "analysis_sha256": "bc80907669ab9b4d7569eea6d5cf091be2f6356c04c25a111aff76a5cfd9584b",
+  "comparison_sha256": "26c68082a80748a51f01d9962d3518259891ed70465da8f3119561ef2df511ca",
+  "generator_sha256": "88745904eb24ec3aae00774ba6ea804f5f2d502f406eb14a822408e3ef3b83f6",
+  "image_sha256": "9c3f954c54b52fb690f2587ecaa0d9d148600442ca33904d9d2ac9a091ed5f06",
+  "scope": "Six matched initializations of a known task; deterministic order and three pairs per requested model. Both retain conversation and built-in OLS. No significance test, causal effect, model identity verification, dollar-cost estimate or ranking."
+}

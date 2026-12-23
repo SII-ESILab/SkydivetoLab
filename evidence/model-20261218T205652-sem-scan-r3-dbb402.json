@@ -1,0 +1,2066 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "sem-scan",
+  "instrument": "sem",
+  "run_id": "a9e48ddc-c56f-4c50-af9c-344f45cdbe64",
+  "started_at": "2026-12-18T20:57:04.277Z",
+  "wall_s": 125.55,
+  "metadata": {
+    "operator": "codex-session-screen-json-v2 / gpt-5.6-sol / static-notes",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints; static procedural notes",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "model_id": "gpt-5.6-sol",
+    "provider": "ChatGPT-Codex-CLI",
+    "agent_method": "codex-session-screen-json-v2",
+    "cohort": "codex-session-static-notes-20261219-v1"
+  },
+  "task_revision": "original-scope-v1",
+  "adapter_version": null,
+  "adapter_checks": [],
+  "logging_version": "cross-document-v2",
+  "document_sessions": [
+    {
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "ready_at_wall_s": 0.67
+    }
+  ],
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 23.21,
+      "target": "btn-vent",
+      "x": 118,
+      "y": 105,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 23.64
+    },
+    {
+      "type": "click",
+      "at_s": 23.21,
+      "target": "btn-vent",
+      "x": 118,
+      "y": 105,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 23.64
+    },
+    {
+      "type": "pointerup",
+      "at_s": 33.57,
+      "target": "btn-chamber",
+      "x": 172,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 33.99
+    },
+    {
+      "type": "click",
+      "at_s": 33.57,
+      "target": "btn-chamber",
+      "x": 172,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 33.99
+    },
+    {
+      "type": "pointerup",
+      "at_s": 46.15,
+      "target": "btn-chamber",
+      "x": 173,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 46.57
+    },
+    {
+      "type": "click",
+      "at_s": 46.15,
+      "target": "btn-chamber",
+      "x": 173,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 46.57
+    },
+    {
+      "type": "pointerup",
+      "at_s": 68.01,
+      "target": "btn-evacuate",
+      "x": 240,
+      "y": 105,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 68.44
+    },
+    {
+      "type": "click",
+      "at_s": 68.01,
+      "target": "btn-evacuate",
+      "x": 240,
+      "y": 105,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 68.44
+    },
+    {
+      "type": "pointerup",
+      "at_s": 81.29,
+      "target": "sem-sample-trigger-text",
+      "x": 740,
+      "y": 105,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 81.7
+    },
+    {
+      "type": "click",
+      "at_s": 81.29,
+      "target": "sem-sample-trigger-text",
+      "x": 740,
+      "y": 105,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 81.7
+    },
+    {
+      "type": "pointerup",
+      "at_s": 85.44,
+      "target": "BUTTON",
+      "x": 722,
+      "y": 185,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 85.86
+    },
+    {
+      "type": "click",
+      "at_s": 85.44,
+      "target": "BUTTON",
+      "x": 722,
+      "y": 185,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 85.86
+    },
+    {
+      "type": "pointerup",
+      "at_s": 89.99,
+      "target": "ht-btn",
+      "x": 327,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 90.43
+    },
+    {
+      "type": "click",
+      "at_s": 89.99,
+      "target": "ht-btn",
+      "x": 327,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 90.43
+    },
+    {
+      "type": "pointerup",
+      "at_s": 93.75,
+      "target": "acc-volt",
+      "x": 155,
+      "y": 175,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 94.19
+    },
+    {
+      "type": "click",
+      "at_s": 93.77,
+      "target": "acc-volt",
+      "x": 155,
+      "y": 175,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 94.19
+    },
+    {
+      "type": "pointerup",
+      "at_s": 100.61,
+      "target": "SPAN",
+      "x": 257,
+      "y": 455,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 101.05
+    },
+    {
+      "type": "click",
+      "at_s": 100.63,
+      "target": "SPAN",
+      "x": 257,
+      "y": 455,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 101.05
+    },
+    {
+      "type": "pointerup",
+      "at_s": 104.6,
+      "target": "SPAN",
+      "x": 277,
+      "y": 552,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 105.09
+    },
+    {
+      "type": "click",
+      "at_s": 104.67,
+      "target": "SPAN",
+      "x": 277,
+      "y": 552,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 105.09
+    },
+    {
+      "type": "pointerup",
+      "at_s": 108.87,
+      "target": "btn-scan1",
+      "x": 712,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 109.31
+    },
+    {
+      "type": "click",
+      "at_s": 108.87,
+      "target": "btn-scan1",
+      "x": 712,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 109.31
+    },
+    {
+      "type": "pointerup",
+      "at_s": 120.47,
+      "target": "btn-save",
+      "x": 915,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 121.01
+    },
+    {
+      "type": "click",
+      "at_s": 120.47,
+      "target": "btn-save",
+      "x": 915,
+      "y": 104,
+      "document_id": "917174a3-375b-443f-b266-c55715cd2d22",
+      "at_run_s": 121.01
+    }
+  ],
+  "upstream": {
+    "task_id": "SEM-Scan-And-Save-01",
+    "episode_id": "sem_ep_mxtgye1l_8yfr",
+    "env": "SEM_Simulator",
+    "agent_name": null,
+    "success": true,
+    "timestamps": {
+      "start_time": "2026-12-18T20:57:04.665Z",
+      "end_time": "2026-12-18T20:59:09.824Z",
+      "duration_sec": 125.159
+    },
+    "summary": {
+      "optimal_steps": 12,
+      "actual_steps": 41,
+      "step_efficiency": 0.2926829268292683
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 1,
+      "text_grounding_accuracy": 1,
+      "state_grounding_accuracy": 1
+    },
+    "quality_metrics": {
+      "local_compare_method": "reference_center_crop",
+      "evaluations": 10,
+      "latest_score": 99.9,
+      "best_score": 99.9,
+      "average_score": 99.89999999999999,
+      "focus_evaluations": 9,
+      "focus_latest_psnr": 44.74,
+      "focus_best_psnr": 44.86
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "VentChamber",
+        "success": true,
+        "attempts": 1,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "VENT is executed and the chamber enters the vented state."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "OpenChamber",
+        "success": true,
+        "attempts": 1,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber is opened and the OPEN control changes to CLOSE."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "CloseChamber",
+        "success": true,
+        "attempts": 1,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The chamber is closed after loading and the interface returns to the closed state."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "EvacuateChamber",
+        "success": true,
+        "attempts": 1,
+        "phase": "chamber_prep",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "EVACUATE completes and the SEM is ready for sample selection."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "SelectSample",
+        "success": true,
+        "attempts": 1,
+        "phase": "sample_selection",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "A valid sample is selected from the available sample list."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "TurnOnHT",
+        "success": true,
+        "attempts": 1,
+        "phase": "beam_setup",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The HT button is switched on and high tension becomes active."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "SetAccVoltage",
+        "success": true,
+        "attempts": 2,
+        "phase": "beam_setup",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The accelerating voltage slider is adjusted to the 10kV operating point."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "SetContrast",
+        "success": true,
+        "attempts": 24,
+        "phase": "image_tuning",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The CONTRAST knob is adjusted and the image tuning workflow advances."
+      },
+      {
+        "subtask_id": "S9",
+        "name": "AdjustClarity",
+        "success": true,
+        "attempts": 10,
+        "phase": "image_tuning",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The COARSE knob is adjusted to improve clarity and prepare for scan.",
+        "focus_quality_history": [
+          {
+            "timestamp": "2026-12-18T20:58:48.893Z",
+            "psnr": 44.86,
+            "score": 99.9,
+            "mse": 2.13,
+            "ssim_approx": 0.994,
+            "sharpness_ratio": 1.02
+          },
+          {
+            "timestamp": "2026-12-18T20:58:48.938Z",
+            "psnr": 44.86,
+            "score": 99.9,
+            "mse": 2.13,
+            "ssim_approx": 0.994,
+            "sharpness_ratio": 1.02
+          },
+          {
+            "timestamp": "2026-12-18T20:58:49.002Z",
+            "psnr": 44.85,
+            "score": 99.9,
+            "mse": 2.13,
+            "ssim_approx": 0.9939,
+            "sharpness_ratio": 1.024
+          },
+          {
+            "timestamp": "2026-12-18T20:58:49.044Z",
+            "psnr": 44.85,
+            "score": 99.9,
+            "mse": 2.13,
+            "ssim_approx": 0.9939,
+            "sharpness_ratio": 1.024
+          },
+          {
+            "timestamp": "2026-12-18T20:58:49.109Z",
+            "psnr": 44.85,
+            "score": 99.9,
+            "mse": 2.13,
+            "ssim_approx": 0.9939,
+            "sharpness_ratio": 1.039
+          },
+          {
+            "timestamp": "2026-12-18T20:58:49.152Z",
+            "psnr": 44.85,
+            "score": 99.9,
+            "mse": 2.13,
+            "ssim_approx": 0.9939,
+            "sharpness_ratio": 1.039
+          },
+          {
+            "timestamp": "2026-12-18T20:58:49.229Z",
+            "psnr": 44.72,
+            "score": 99.9,
+            "mse": 2.19,
+            "ssim_approx": 0.9937,
+            "sharpness_ratio": 1.05
+          },
+          {
+            "timestamp": "2026-12-18T20:58:49.270Z",
+            "psnr": 44.72,
+            "score": 99.9,
+            "mse": 2.19,
+            "ssim_approx": 0.9937,
+            "sharpness_ratio": 1.05
+          },
+          {
+            "timestamp": "2026-12-18T20:58:49.343Z",
+            "psnr": 44.74,
+            "score": 99.9,
+            "mse": 2.18,
+            "ssim_approx": 0.9937,
+            "sharpness_ratio": 1.078
+          }
+        ],
+        "focus_quality": {
+          "score": 99.9,
+          "mse": 2.18,
+          "psnr": 44.74,
+          "ssim_approx": 0.9937,
+          "sharpness_ratio": 1.078
+        },
+        "focus_psnr_latest": 44.74,
+        "focus_score_latest": 99.9,
+        "focus_psnr_best": 44.86,
+        "focus_score_best": 99.9
+      },
+      {
+        "subtask_id": "S10",
+        "name": "StartScan",
+        "success": true,
+        "attempts": 1,
+        "phase": "acquisition",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "A slow scan mode is started and the SEM enters scan acquisition."
+      },
+      {
+        "subtask_id": "S11",
+        "name": "SaveImage",
+        "success": true,
+        "attempts": 1,
+        "phase": "finalization",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "SAVE IMAGE exports the acquired SEM image."
+      }
+    ],
+    "steps": [
+      {
+        "index": 0,
+        "timestamp_offset_sec": 23.240899999976158,
+        "subtask_id": "S1",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-vent",
+          "bbox": [],
+          "text": "VENT"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 1,
+        "timestamp_offset_sec": 33.60010000002384,
+        "subtask_id": "S2",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-chamber",
+          "bbox": [],
+          "text": "OPEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": true,
+          "sample_placed": false,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "OPEN"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 2,
+        "timestamp_offset_sec": 46.1745,
+        "subtask_id": "S3",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-chamber",
+          "bbox": [],
+          "text": "CLOSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 3,
+        "timestamp_offset_sec": 68.034,
+        "subtask_id": "S4",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-evacuate",
+          "bbox": [],
+          "text": "EVACUATE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 4,
+        "timestamp_offset_sec": 85.46519999998807,
+        "subtask_id": "S5",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#sem-sample-select",
+          "bbox": [],
+          "text": "POLLEN"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": true,
+        "chosen_text": "POLLEN",
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": false,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 5,
+        "timestamp_offset_sec": 90.03969999998807,
+        "subtask_id": "S6",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#ht-btn",
+          "bbox": [],
+          "text": null
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 6,
+        "timestamp_offset_sec": 93.77730000001192,
+        "subtask_id": "S7",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#acc-volt",
+          "bbox": [],
+          "text": "value: 1"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0,
+          "spot_size_nm": 0,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 7,
+        "timestamp_offset_sec": 100.3625,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 141"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 8,
+        "timestamp_offset_sec": 100.363,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 9,
+        "timestamp_offset_sec": 100.39419999998807,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 145"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 10,
+        "timestamp_offset_sec": 100.39439999997616,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 11,
+        "timestamp_offset_sec": 100.42480000001193,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 149"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 12,
+        "timestamp_offset_sec": 100.42510000002385,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 13,
+        "timestamp_offset_sec": 100.44630000001192,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 153"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 14,
+        "timestamp_offset_sec": 100.4465,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 15,
+        "timestamp_offset_sec": 100.46810000002384,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 156"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 16,
+        "timestamp_offset_sec": 100.46830000001192,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 17,
+        "timestamp_offset_sec": 100.48939999997616,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 161"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 18,
+        "timestamp_offset_sec": 100.48960000002384,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 19,
+        "timestamp_offset_sec": 100.5105,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 164"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 20,
+        "timestamp_offset_sec": 100.51069999998808,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 21,
+        "timestamp_offset_sec": 100.5335,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 168"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 22,
+        "timestamp_offset_sec": 100.53380000001192,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 23,
+        "timestamp_offset_sec": 100.56219999998808,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 172"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 24,
+        "timestamp_offset_sec": 100.56260000002383,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 25,
+        "timestamp_offset_sec": 100.59069999998808,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 179"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 26,
+        "timestamp_offset_sec": 100.591,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 27,
+        "timestamp_offset_sec": 100.61510000002384,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "value: 184"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 28,
+        "timestamp_offset_sec": 100.61539999997616,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 29,
+        "timestamp_offset_sec": 100.63710000002384,
+        "subtask_id": "S8",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-contrast",
+          "bbox": [],
+          "text": "CONTRAST"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 30,
+        "timestamp_offset_sec": 104.22830000001193,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "value: 143"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.13,
+          "psnr": 44.86,
+          "ssim_approx": 0.994,
+          "sharpness_ratio": 1.02
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 31,
+        "timestamp_offset_sec": 104.27280000001193,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "COARSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.13,
+          "psnr": 44.86,
+          "ssim_approx": 0.994,
+          "sharpness_ratio": 1.02
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 32,
+        "timestamp_offset_sec": 104.337,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "value: 172"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.13,
+          "psnr": 44.85,
+          "ssim_approx": 0.9939,
+          "sharpness_ratio": 1.024
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 33,
+        "timestamp_offset_sec": 104.37919999998807,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "COARSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.13,
+          "psnr": 44.85,
+          "ssim_approx": 0.9939,
+          "sharpness_ratio": 1.024
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 34,
+        "timestamp_offset_sec": 104.44369999998808,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "value: 195"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.13,
+          "psnr": 44.85,
+          "ssim_approx": 0.9939,
+          "sharpness_ratio": 1.039
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 35,
+        "timestamp_offset_sec": 104.4865,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "COARSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.13,
+          "psnr": 44.85,
+          "ssim_approx": 0.9939,
+          "sharpness_ratio": 1.039
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 36,
+        "timestamp_offset_sec": 104.56410000002384,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "value: 207"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.19,
+          "psnr": 44.72,
+          "ssim_approx": 0.9937,
+          "sharpness_ratio": 1.05
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 37,
+        "timestamp_offset_sec": 104.60530000001192,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "COARSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.19,
+          "psnr": 44.72,
+          "ssim_approx": 0.9937,
+          "sharpness_ratio": 1.05
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 38,
+        "timestamp_offset_sec": 104.67830000001192,
+        "subtask_id": "S9",
+        "action_type": "input",
+        "target": {
+          "dom_selector": "#slider-focus-c",
+          "bbox": [],
+          "text": "COARSE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.18,
+          "psnr": 44.74,
+          "ssim_approx": 0.9937,
+          "sharpness_ratio": 1.078
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 39,
+        "timestamp_offset_sec": 108.9195,
+        "subtask_id": "S10",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-scan1",
+          "bbox": [],
+          "text": "SLOW SCAN 1"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": null,
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      },
+      {
+        "index": 40,
+        "timestamp_offset_sec": 120.61919999998808,
+        "subtask_id": "S11",
+        "action_type": "click",
+        "target": {
+          "dom_selector": "#btn-save",
+          "bbox": [],
+          "text": "SAVE IMAGE"
+        },
+        "hit_expected_target": true,
+        "relies_on_text": false,
+        "chosen_text": null,
+        "image_quality": {
+          "score": 99.9,
+          "mse": 2.15,
+          "psnr": 44.8,
+          "ssim_approx": 0.9938,
+          "sharpness_ratio": 1.087
+        },
+        "state_snapshot": {
+          "chamber_open": false,
+          "sample_placed": true,
+          "ht_on": true,
+          "acc_voltage_kv": 0.1,
+          "spot_size_nm": 0.2,
+          "working_distance": 5,
+          "scanning": null,
+          "last_scan_mode": "scan1",
+          "chamber_btn_text": "CLOSE"
+        },
+        "reward": null,
+        "agent_comment": null
+      }
+    ]
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+    ],
+    "passed": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+    ],
+    "success": true,
+    "upstream_scope_success": true,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T205652-sem-scan-r3-dbb402",
+    "budget_s": 180,
+    "guidance": "static-notes",
+    "human_interventions": 0,
+    "screen_only": true
+  },
+  "telemetry": {
+    "model_calls": [
+      {
+        "latency_s": 5.165,
+        "input_tokens": 6505,
+        "output_tokens": 71,
+        "usage_reported": {
+          "input_tokens": 6505,
+          "output_tokens": 71,
+          "cached_input_tokens": 2944,
+          "reasoning_output_tokens": 16
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 2.59,
+        "input_tokens": 8241,
+        "output_tokens": 54,
+        "usage_reported": {
+          "input_tokens": 8241,
+          "output_tokens": 54,
+          "cached_input_tokens": 6502,
+          "reasoning_output_tokens": 0
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.77,
+        "input_tokens": 9979,
+        "output_tokens": 79,
+        "usage_reported": {
+          "input_tokens": 9979,
+          "output_tokens": 79,
+          "cached_input_tokens": 8238,
+          "reasoning_output_tokens": 23
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.078,
+        "input_tokens": 11773,
+        "output_tokens": 99,
+        "usage_reported": {
+          "input_tokens": 11773,
+          "output_tokens": 99,
+          "cached_input_tokens": 9976,
+          "reasoning_output_tokens": 43
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 7.449,
+        "input_tokens": 13618,
+        "output_tokens": 103,
+        "usage_reported": {
+          "input_tokens": 13618,
+          "output_tokens": 103,
+          "cached_input_tokens": 11770,
+          "reasoning_output_tokens": 47
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.57,
+        "input_tokens": 15498,
+        "output_tokens": 73,
+        "usage_reported": {
+          "input_tokens": 15498,
+          "output_tokens": 73,
+          "cached_input_tokens": 13615,
+          "reasoning_output_tokens": 18
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.637,
+        "input_tokens": 17366,
+        "output_tokens": 67,
+        "usage_reported": {
+          "input_tokens": 17366,
+          "output_tokens": 67,
+          "cached_input_tokens": 15495,
+          "reasoning_output_tokens": 12
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.721,
+        "input_tokens": 19240,
+        "output_tokens": 66,
+        "usage_reported": {
+          "input_tokens": 19240,
+          "output_tokens": 66,
+          "cached_input_tokens": 17363,
+          "reasoning_output_tokens": 11
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 5.355,
+        "input_tokens": 21131,
+        "output_tokens": 62,
+        "usage_reported": {
+          "input_tokens": 21131,
+          "output_tokens": 62,
+          "cached_input_tokens": 19237,
+          "reasoning_output_tokens": 7
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.238,
+        "input_tokens": 23030,
+        "output_tokens": 61,
+        "usage_reported": {
+          "input_tokens": 23030,
+          "output_tokens": 61,
+          "cached_input_tokens": 21128,
+          "reasoning_output_tokens": 6
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.086,
+        "input_tokens": 24946,
+        "output_tokens": 63,
+        "usage_reported": {
+          "input_tokens": 24946,
+          "output_tokens": 63,
+          "cached_input_tokens": 23027,
+          "reasoning_output_tokens": 8
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.044,
+        "input_tokens": 26876,
+        "output_tokens": 66,
+        "usage_reported": {
+          "input_tokens": 26876,
+          "output_tokens": 66,
+          "cached_input_tokens": 24943,
+          "reasoning_output_tokens": 11
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.309,
+        "input_tokens": 28821,
+        "output_tokens": 69,
+        "usage_reported": {
+          "input_tokens": 28821,
+          "output_tokens": 69,
+          "cached_input_tokens": 26873,
+          "reasoning_output_tokens": 14
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.019,
+        "input_tokens": 30787,
+        "output_tokens": 61,
+        "usage_reported": {
+          "input_tokens": 30787,
+          "output_tokens": 61,
+          "cached_input_tokens": 28818,
+          "reasoning_output_tokens": 6
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.295,
+        "input_tokens": 32757,
+        "output_tokens": 68,
+        "usage_reported": {
+          "input_tokens": 32757,
+          "output_tokens": 68,
+          "cached_input_tokens": 30784,
+          "reasoning_output_tokens": 13
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.6,
+        "input_tokens": 34752,
+        "output_tokens": 66,
+        "usage_reported": {
+          "input_tokens": 34752,
+          "output_tokens": 66,
+          "cached_input_tokens": 32754,
+          "reasoning_output_tokens": 11
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.068,
+        "input_tokens": 36763,
+        "output_tokens": 109,
+        "usage_reported": {
+          "input_tokens": 36763,
+          "output_tokens": 109,
+          "cached_input_tokens": 34749,
+          "reasoning_output_tokens": 54
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.269,
+        "input_tokens": 38823,
+        "output_tokens": 53,
+        "usage_reported": {
+          "input_tokens": 38823,
+          "output_tokens": 53,
+          "cached_input_tokens": 36760,
+          "reasoning_output_tokens": 0
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 6.054,
+        "input_tokens": 40826,
+        "output_tokens": 85,
+        "usage_reported": {
+          "input_tokens": 40826,
+          "output_tokens": 85,
+          "cached_input_tokens": 38820,
+          "reasoning_output_tokens": 30
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.121,
+        "input_tokens": 42862,
+        "output_tokens": 53,
+        "usage_reported": {
+          "input_tokens": 42862,
+          "output_tokens": 53,
+          "cached_input_tokens": 40823,
+          "reasoning_output_tokens": 0
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.024,
+        "input_tokens": 44867,
+        "output_tokens": 68,
+        "usage_reported": {
+          "input_tokens": 44867,
+          "output_tokens": 68,
+          "cached_input_tokens": 42859,
+          "reasoning_output_tokens": 13
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.265,
+        "input_tokens": 46874,
+        "output_tokens": 67,
+        "usage_reported": {
+          "input_tokens": 46874,
+          "output_tokens": 67,
+          "cached_input_tokens": 44864,
+          "reasoning_output_tokens": 12
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 3.395,
+        "input_tokens": 48874,
+        "output_tokens": 69,
+        "usage_reported": {
+          "input_tokens": 48874,
+          "output_tokens": 69,
+          "cached_input_tokens": 46871,
+          "reasoning_output_tokens": 14
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      },
+      {
+        "latency_s": 4.131,
+        "input_tokens": 50882,
+        "output_tokens": 68,
+        "usage_reported": {
+          "input_tokens": 50882,
+          "output_tokens": 68,
+          "cached_input_tokens": 48871,
+          "reasoning_output_tokens": 12
+        },
+        "model_requested": "gpt-5.6-sol",
+        "model_returned": null
+      }
+    ],
+    "latency_scope": "Full request including CLI startup when applicable"
+  }
+}

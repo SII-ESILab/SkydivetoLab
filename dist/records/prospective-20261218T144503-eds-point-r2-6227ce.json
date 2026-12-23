@@ -1,0 +1,266 @@
+{
+  "schema": "skydive-lab.instrument-run.v1",
+  "project": "LabOSBench",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "task_id": "eds-point",
+  "instrument": "eds",
+  "run_id": "aebea8a4-a3f7-4a8b-8509-9d791598d417",
+  "started_at": "2026-12-18T14:45:10.394Z",
+  "wall_s": 10.74,
+  "metadata": {
+    "operator": "Skydive / Freefall 0.4.2 (prospective)",
+    "trial_kind": "agent_trial",
+    "assistance": "Visible upstream tutorial hints; static procedural notes",
+    "interface": "Original browser controls with upstream tutorial hints",
+    "official_skydive": false,
+    "service": "OpenAI Skydive",
+    "client": "Freefall",
+    "client_version": "0.4.2",
+    "model_id": null,
+    "cohort": "prospective-20261218"
+  },
+  "events": [
+    {
+      "type": "pointerup",
+      "at_s": 1.06,
+      "target": "point-btn",
+      "x": 727,
+      "y": 375
+    },
+    {
+      "type": "click",
+      "at_s": 1.06,
+      "target": "point-btn",
+      "x": 727,
+      "y": 375
+    },
+    {
+      "type": "pointerup",
+      "at_s": 1.4,
+      "target": "bottom-windows",
+      "x": 727,
+      "y": 388
+    },
+    {
+      "type": "click",
+      "at_s": 1.4,
+      "target": "BODY",
+      "x": 727,
+      "y": 388
+    },
+    {
+      "type": "pointerup",
+      "at_s": 4.78,
+      "target": "btn-label",
+      "x": 111,
+      "y": 65
+    },
+    {
+      "type": "click",
+      "at_s": 4.78,
+      "target": "btn-label",
+      "x": 111,
+      "y": 65
+    },
+    {
+      "type": "pointerup",
+      "at_s": 5.65,
+      "target": "close-area",
+      "x": 782,
+      "y": 279
+    },
+    {
+      "type": "click",
+      "at_s": 5.65,
+      "target": "close-area",
+      "x": 782,
+      "y": 279
+    },
+    {
+      "type": "pointerup",
+      "at_s": 6.33,
+      "target": "btn-semiquant",
+      "x": 111,
+      "y": 109
+    },
+    {
+      "type": "click",
+      "at_s": 6.33,
+      "target": "btn-semiquant",
+      "x": 111,
+      "y": 109
+    },
+    {
+      "type": "pointerup",
+      "at_s": 7.18,
+      "target": "close-area",
+      "x": 782,
+      "y": 271
+    },
+    {
+      "type": "click",
+      "at_s": 7.18,
+      "target": "close-area",
+      "x": 782,
+      "y": 271
+    }
+  ],
+  "upstream": {
+    "task_id": "EDS-Microanalysis-01",
+    "episode_id": "eds_ep_mxt3o4ji_7clz",
+    "env": "EDS_Simulator",
+    "agent_name": null,
+    "success": false,
+    "timestamps": {
+      "start_time": "2026-12-18T14:45:10.782Z",
+      "end_time": "2026-12-18T14:45:21.128Z",
+      "duration_sec": 10.3465
+    },
+    "summary": {
+      "optimal_steps": 8,
+      "actual_steps": 0,
+      "step_efficiency": 0
+    },
+    "grounding_metrics": {
+      "widget_grounding_accuracy": 0,
+      "text_grounding_accuracy": 0,
+      "state_grounding_accuracy": 0
+    },
+    "subtasks": [
+      {
+        "subtask_id": "S1",
+        "name": "SelectPointMode",
+        "difficulty": "easy",
+        "success": true,
+        "attempts": 0,
+        "phase": "mode_selection",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "Point mode is selected."
+      },
+      {
+        "subtask_id": "S2",
+        "name": "PickSamplePoint",
+        "difficulty": "medium",
+        "success": true,
+        "attempts": 0,
+        "phase": "point_selection",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "A sample point is selected on the BSE micrograph."
+      },
+      {
+        "subtask_id": "S3",
+        "name": "OpenLabel",
+        "difficulty": "easy",
+        "success": true,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The LABEL view is opened."
+      },
+      {
+        "subtask_id": "S4",
+        "name": "OpenSemiQuant",
+        "difficulty": "easy",
+        "success": true,
+        "attempts": 0,
+        "phase": "spectral_review",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The SEMI-QUANT view is opened."
+      },
+      {
+        "subtask_id": "S5",
+        "name": "OpenMaps",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The MAPS view is opened."
+      },
+      {
+        "subtask_id": "S6",
+        "name": "ToggleSiMapping",
+        "difficulty": "medium",
+        "success": true,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text",
+          "state"
+        ],
+        "success_criteria": "The Si element map is toggled or displayed in the elements-of-interest workflow."
+      },
+      {
+        "subtask_id": "S7",
+        "name": "OpenComposite",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "mapping",
+        "grounding_focus": [
+          "widget",
+          "text"
+        ],
+        "success_criteria": "The composite map view is opened."
+      },
+      {
+        "subtask_id": "S8",
+        "name": "ReturnToMain",
+        "difficulty": "easy",
+        "success": false,
+        "attempts": 0,
+        "phase": "return",
+        "grounding_focus": [
+          "widget",
+          "state"
+        ],
+        "success_criteria": "The workflow returns to the main BSE image view."
+      }
+    ],
+    "steps": [],
+    "scope_last_subtask": "S8"
+  },
+  "evaluation": {
+    "source": "LabOSBench frontend subtask checker",
+    "required": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "passed": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "success": true,
+    "upstream_scope_success": false,
+    "verification": "Browser-reported checker output; not an independent replay verification"
+  },
+  "evaluation_notes": {
+    "attempt_id": "20261218T144503-eds-point-r2-6227ce",
+    "guidance": "static-notes",
+    "budget_s": 90,
+    "human_interventions": 0,
+    "screen_only": true,
+    "selection": "prospective repeated trial; retain all attempts",
+    "event_logging_scope": "Final iframe document only; page reload may reset both event log and upstream checks"
+  }
+}

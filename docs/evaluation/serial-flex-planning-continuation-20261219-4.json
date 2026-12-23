@@ -1,0 +1,134 @@
+{
+  "schema": "skydivetolab.evaluator-continuation.v1",
+  "created_at": "2026-12-19T06:09:33.029045+00:00",
+  "master_plan_sha256": "7ae39397d47989501118fd345a4144e28164b45d96c69abaf1a89a52720dfdac",
+  "allow_remaining_unattempted_only": true,
+  "no_whole_trial_retries": true,
+  "continuation_script_sha256": "5e14a52112efd96642727d204922bf521efc0a8d9fc8166e5c10d6b35410e37f",
+  "prior_attempts": [
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 701
+      },
+      "attempt_id": "20261219T051254-serial-flex-r1-00b536",
+      "manifest_sha256": "ee01cb1a05dfd0ab46e38a3a90118e6043f85190b3d08da7b01d4d6c96916040",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 701
+      },
+      "attempt_id": "20261219T051744-serial-flex-r1-04aecb",
+      "manifest_sha256": "a3a42dbbafbea1b295f97af955c28989e85ef37ba5a73a2411dfe44db2e3a7ac",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 701
+      },
+      "attempt_id": "20261219T052322-serial-flex-r1-c87e3d",
+      "manifest_sha256": "2cd9f8d02c3b067225ec04f27d83b8e47e27823a0be7de15bde6dca7610c15cc",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 701
+      },
+      "attempt_id": "20261219T052735-serial-flex-r1-a96dcb",
+      "manifest_sha256": "c3702cdb7a27261491e27c4ccf6595a6ecb13f633015e7a15ecfedc353a654d1",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 702
+      },
+      "attempt_id": "20261219T053219-serial-flex-r2-52b328",
+      "manifest_sha256": "96fd6252444dd558fdeabe63bfc1476f697a192a5b9c3a500ff55d4dae7c1fc2",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 702
+      },
+      "attempt_id": "20261219T054521-serial-flex-r2-9c6854",
+      "manifest_sha256": "6819ef63abd6884707358d1f08a9d644ee4936006411e169ab8c0e2103b34489",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 702
+      },
+      "attempt_id": "20261219T055214-serial-flex-r2-fe3d1e",
+      "manifest_sha256": "8c0bfc61bb58a7143652510ac3efa7ea875757a187a530df0773a66bb7043adf",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 702
+      },
+      "attempt_id": "20261219T055942-serial-flex-r2-f86739",
+      "manifest_sha256": "4213aeaded1060c0acd206abc884a716d66084d1ea73288a7760add91ca2c575",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    }
+  ],
+  "prior_continuation_audit_sha256": "c6e4ce56236911cac02a21fe66a50fc23f4bd05978a43de5f81f9e0934bb0d7b",
+  "decision": "Retain all four request-timeout infrastructure outcomes, including both seed702 Sol conditions, as unknown without retries. Continue only four untouched seed703 cells in original order under unchanged settings/source and the same stop rule. No outcome replacement or timeout increase.",
+  "diagnosis": {
+    "latest_attempt_id": "20261219T055942-serial-flex-r2-f86739",
+    "error_kind": "request_timeout",
+    "per_request_limit_s": 40,
+    "agent_wall_s": 316.698,
+    "reserved_requests": 48,
+    "completed_worker_responses": 47,
+    "scientific_progress": {
+      "laboratory_actions": 9,
+      "simulation_s": 96,
+      "sealed": false,
+      "outcome": null
+    },
+    "partial_record_sha256": "78cce8b4a9b7b7765ba2a3623a0b3d87c5de0cb4ce5563df438ed2baa13e2937",
+    "protocol_observation": "Last worker turn emitted 29 agent-message delta events but no completed response/turn before the fixed timeout. Incomplete text is not accepted as a policy response or dispatched.",
+    "root_cause": "Unknown. This is a repeated availability limitation; conditional scored rates do not correct its missingness. Preserve the protocol and retain every attempted cell, not just successful responses.",
+    "usage": "Incomplete call usage remains unknown, not zero."
+  },
+  "evaluated_implementation_commit": "8ab1d749c88a0592522d329786263f2c28d5645d",
+  "implementation_and_controls_unchanged": true,
+  "coverage_before_continuation": {
+    "attempted": 8,
+    "submitted": 4,
+    "infrastructure_unknown": 4,
+    "remaining_untouched": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "skydivetolab.resource-input.v1",
+  "stage": "Unscored construction input preparation",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "source_url": "https://github.com/Su-ISE-2001/LABOSBENCH/blob/1ce7e1bf49f8947d2b91142e573ce6ca653aea63/simulator-master/static/simulator/xrd_simulator/js/XRD_instruction_steps.js",
+  "source_sha256": "2106f5e3121a3b95bc6f4e15c3d25343c0d0dae0e7144cc7f0b6f8d8bf8c3e07",
+  "resource_file": "xrd-visible-instructions.html",
+  "resource_sha256": "1e211d1e418f7a551459bdb6e32f04abda207d1d994d8c9f01adcbde5791cdf9",
+  "instruction_count": 7,
+  "model_invocations": 0,
+  "grader_code_included": false,
+  "scope": "Only seven visible tutorial instruction strings. Not a full manual, generated skill library, method reproduction or evaluation outcome.",
+  "adaptation": "Preparation for a resource-to-skill construction pilot. This task has already been inspected; do not call it unseen."
+}

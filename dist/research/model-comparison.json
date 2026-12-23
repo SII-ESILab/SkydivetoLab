@@ -1,0 +1,225 @@
+{
+  "schema": "skydivetolab.system-comparison.v1",
+  "preview": false,
+  "tasks": [
+    "eds-point",
+    "eds-area-maps",
+    "sem-scan",
+    "xrd-scan"
+  ],
+  "rows": [
+    {
+      "task_id": "eds-point",
+      "system": "skydive",
+      "cohort": "comparison-20261219-screen-v1",
+      "scored_attempts": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 7.49,
+      "submitted_time_n": 3,
+      "median_policy_calls": null
+    },
+    {
+      "task_id": "eds-point",
+      "system": "gpt-5.6-terra",
+      "cohort": "codex-session-comparison-20261219-v2",
+      "scored_attempts": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 54.29,
+      "submitted_time_n": 3,
+      "median_policy_calls": 13
+    },
+    {
+      "task_id": "eds-point",
+      "system": "gpt-5.6-sol",
+      "cohort": "codex-session-sol-supplement-20261219-v1",
+      "scored_attempts": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 50.3,
+      "submitted_time_n": 3,
+      "median_policy_calls": 13
+    },
+    {
+      "task_id": "eds-area-maps",
+      "system": "skydive",
+      "cohort": "comparison-20261219-screen-v1",
+      "scored_attempts": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 15.25,
+      "submitted_time_n": 3,
+      "median_policy_calls": null
+    },
+    {
+      "task_id": "eds-area-maps",
+      "system": "gpt-5.6-terra",
+      "cohort": "codex-session-comparison-20261219-v2",
+      "scored_attempts": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 62.9,
+      "submitted_time_n": 3,
+      "median_policy_calls": 15
+    },
+    {
+      "task_id": "eds-area-maps",
+      "system": "gpt-5.6-sol",
+      "cohort": "codex-session-sol-supplement-20261219-v1",
+      "scored_attempts": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 57.84,
+      "submitted_time_n": 3,
+      "median_policy_calls": 15
+    },
+    {
+      "task_id": "sem-scan",
+      "system": "skydive",
+      "cohort": "comparison-20261219-screen-v1",
+      "scored_attempts": 3,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 20.16,
+      "submitted_time_n": 3,
+      "median_policy_calls": null
+    },
+    {
+      "task_id": "sem-scan",
+      "system": "gpt-5.6-terra",
+      "cohort": "codex-session-comparison-20261219-v2",
+      "scored_attempts": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "infrastructure_errors": 1,
+      "median_submitted_wall_s": 135.085,
+      "submitted_time_n": 2,
+      "median_policy_calls": 23.5
+    },
+    {
+      "task_id": "sem-scan",
+      "system": "gpt-5.6-sol",
+      "cohort": "codex-session-sol-supplement-20261219-v1",
+      "scored_attempts": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 111.51,
+      "submitted_time_n": 3,
+      "median_policy_calls": 25
+    },
+    {
+      "task_id": "xrd-scan",
+      "system": "skydive",
+      "cohort": "comparison-20261219-screen-v1",
+      "scored_attempts": 3,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 26.16,
+      "submitted_time_n": 3,
+      "median_policy_calls": null
+    },
+    {
+      "task_id": "xrd-scan",
+      "system": "gpt-5.6-terra",
+      "cohort": "codex-session-comparison-20261219-v2",
+      "scored_attempts": 1,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        0,
+        0.7934506856227626
+      ],
+      "infrastructure_errors": 2,
+      "median_submitted_wall_s": 103.07,
+      "submitted_time_n": 1,
+      "median_policy_calls": 24
+    },
+    {
+      "task_id": "xrd-scan",
+      "system": "gpt-5.6-sol",
+      "cohort": "codex-session-sol-supplement-20261219-v1",
+      "scored_attempts": 3,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "infrastructure_errors": 0,
+      "median_submitted_wall_s": 89.11,
+      "submitted_time_n": 3,
+      "median_policy_calls": 21
+    }
+  ],
+  "cli_attempts": 26,
+  "cli_infrastructure_errors": 5,
+  "cli_not_run": 10,
+  "cohort_coverage": [
+    {
+      "cohort": "codex-session-comparison-20261219-v2",
+      "planned_cells": 24,
+      "completed_cells": 14,
+      "not_started_cells": 10,
+      "coverage_status": "closed_with_documented_suspension"
+    },
+    {
+      "cohort": "codex-session-sol-supplement-20261219-v1",
+      "planned_cells": 12,
+      "completed_cells": 12,
+      "not_started_cells": 0,
+      "coverage_status": "complete"
+    }
+  ],
+  "missingness_caveat": "Infrastructure failures may depend on service and task behavior; scored rates are conditional on obtaining an evaluable outcome. Wilson intervals do not correct this selection.",
+  "interpretation": "Agent-system comparison with matched task/interface/180s budget, not a pure backbone speed or quality ranking. Requested CLI identities are not independently verified. CLI per-request timeout40s; output-token cap unavailable. Infrastructure outcomes unknown. Report submitted wall times only with their sample counts."
+}

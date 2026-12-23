@@ -1,0 +1,45 @@
+{
+  "schema": "skydivetolab.frozen-matrix.v1",
+  "cohort": "codex-session-comparison-20261219-v2",
+  "created_at": "2026-12-19",
+  "tasks": [
+    "eds-point",
+    "eds-area-maps",
+    "sem-scan",
+    "xrd-scan"
+  ],
+  "models": [
+    "gpt-5.6-terra",
+    "gpt-5.6-luna"
+  ],
+  "repeats": [
+    1,
+    2,
+    3
+  ],
+  "order": "Repeat, then task; model order reverses in repeat 2",
+  "agent_method": "codex-session-screen-json-v2",
+  "cli_version": "0.144.1",
+  "reasoning_effort": "low",
+  "budget_s": 180,
+  "max_requests": 40,
+  "max_output_tokens": null,
+  "per_request_timeout_s": 40,
+  "viewport": [
+    1280,
+    900
+  ],
+  "guidance": "goal-only with visible tutorial hints",
+  "conversation": "One persistent ephemeral conversation per trial; current image, past trial turns and last 16 action/error entries. No context shared across trials.",
+  "policy_tools": "Disabled shell/unified_exec/multi_agent/apps/plugins/web/MCP node_repl; abort on non-message/reasoning items or approval/tool RPC requests.",
+  "input_driver": "screen-input-v3-drag-bounded",
+  "catalog_sha256": "3b9b2ffff47a877da0bd2d6644f5051b2469978f22d05ec3e2187b14927f3f4b",
+  "implementation_sha256": {
+    "scripts/run_api_trial.py": "b7b40901affdfb0b5760d2f87a2f7f6d409ff4a70cd52ce59afcf5fd5e2f3cb7",
+    "scripts/eval_codex_session.py": "c2d3309350ea04b314ad8b751c67e5443ff313a220cd8098fc08515a1264a47e",
+    "scripts/eval_model_api.py": "407c3ec2a7c7586f733460bfc6ac4be2ab14070ef9965334e51262838f3aef9a"
+  },
+  "primary_outcome": "Complete declared checks after visible submission; no submission is failure. Infrastructure error is unknown outcome and stops batch.",
+  "selection": "All 24 prespecified attempts retained; no automatic retries. Known deterministic tasks; no unseen-task generalization claim. Separate agent-method comparison from API backbone comparison. Requested model identity is not independently verified by the service.",
+  "audit": "SEM/XRD declared checks differ from final state/output quality; see ACQUISITION_AUDIT_20261219.md. Retired eds-maps task excluded."
+}

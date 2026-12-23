@@ -1,0 +1,696 @@
+{
+  "procedure_summary": {
+    "attempts": 24,
+    "scored": 24,
+    "completed": "16/24",
+    "status": {
+      "unsubmitted": 4,
+      "submitted": 20
+    },
+    "requests": 217,
+    "replies": 217,
+    "tokens": 213976,
+    "known_tokens": 217
+  },
+  "guided": {
+    "tube": [
+      "--",
+      "--"
+    ],
+    "cap": [
+      "6/12",
+      "10/12"
+    ],
+    "total": [
+      "6/12",
+      "10/12"
+    ],
+    "valid": 215,
+    "replies": 217,
+    "match": 162,
+    "wrong": 44,
+    "miss": 9,
+    "agreement": "75.3",
+    "faults": 2,
+    "calls": "8.0"
+  },
+  "models": [
+    {
+      "name": "Qwen3-VL-Plus",
+      "id": "qwen3-vl-plus",
+      "robot": {
+        "tube": [
+          "1/2",
+          "1/2"
+        ],
+        "cap": [
+          "0/2",
+          "0/2"
+        ],
+        "total": [
+          "1/4",
+          "1/4"
+        ],
+        "valid": 89,
+        "replies": 94,
+        "match": 89,
+        "wrong": 0,
+        "miss": 0,
+        "agreement": "100.0",
+        "faults": 12,
+        "calls": "13.0"
+      },
+      "guided": {
+        "tube": [
+          "--",
+          "--"
+        ],
+        "cap": [
+          "1/2",
+          "1/2"
+        ],
+        "total": [
+          "1/2",
+          "1/2"
+        ],
+        "valid": 49,
+        "replies": 50,
+        "match": 48,
+        "wrong": 1,
+        "miss": 0,
+        "agreement": "98.0",
+        "faults": 0,
+        "calls": "12.5"
+      },
+      "procedure_counts": {
+        "attempts": 4,
+        "scored": 4,
+        "completed": "2/4",
+        "status": {
+          "unsubmitted": 2,
+          "submitted": 2
+        },
+        "requests": 50,
+        "replies": 50,
+        "tokens": 45315,
+        "known_tokens": 50
+      },
+      "instrument": {
+        "attempts": 8,
+        "scored": 7,
+        "completed": "0/7",
+        "status": {
+          "unsubmitted": 7,
+          "infrastructure_error": 1
+        },
+        "requests": 290,
+        "replies": 290,
+        "tokens": 548928,
+        "known_tokens": 290,
+        "clicks": 55,
+        "repeated_clicks": 17,
+        "invalid": 232,
+        "checks": [
+          "N",
+          "N",
+          "U",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N"
+        ]
+      },
+      "robot_counts": {
+        "attempts": 8,
+        "scored": 8,
+        "completed": "2/8",
+        "status": {
+          "unsubmitted": 1,
+          "submitted": 7
+        },
+        "requests": 94,
+        "replies": 94,
+        "tokens": 79818,
+        "known_tokens": 94
+      }
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash",
+      "id": "deepseek-v4.1-flash-1214",
+      "robot": {
+        "tube": [
+          "1/2",
+          "2/2"
+        ],
+        "cap": [
+          "0/2",
+          "0/2"
+        ],
+        "total": [
+          "1/4",
+          "2/4"
+        ],
+        "valid": 84,
+        "replies": 84,
+        "match": 45,
+        "wrong": 26,
+        "miss": 13,
+        "agreement": "53.6",
+        "faults": 4,
+        "calls": "10.5"
+      },
+      "guided": {
+        "tube": [
+          "--",
+          "--"
+        ],
+        "cap": [
+          "0/2",
+          "1/2"
+        ],
+        "total": [
+          "0/2",
+          "1/2"
+        ],
+        "valid": 40,
+        "replies": 40,
+        "match": 24,
+        "wrong": 12,
+        "miss": 4,
+        "agreement": "60.0",
+        "faults": 2,
+        "calls": "9.0"
+      },
+      "procedure_counts": {
+        "attempts": 4,
+        "scored": 4,
+        "completed": "1/4",
+        "status": {
+          "submitted": 3,
+          "unsubmitted": 1
+        },
+        "requests": 40,
+        "replies": 40,
+        "tokens": 26505,
+        "known_tokens": 40
+      },
+      "instrument": {
+        "attempts": 8,
+        "scored": 6,
+        "completed": "0/6",
+        "status": {
+          "submitted": 6,
+          "infrastructure_error": 2
+        },
+        "requests": 162,
+        "replies": 162,
+        "tokens": 233712,
+        "known_tokens": 162,
+        "clicks": 98,
+        "repeated_clicks": 3,
+        "invalid": 1,
+        "checks": [
+          "1/4",
+          "U",
+          "1/4",
+          "2/4",
+          "0/11",
+          "3/11",
+          "U",
+          "3/9"
+        ]
+      },
+      "robot_counts": {
+        "attempts": 8,
+        "scored": 8,
+        "completed": "3/8",
+        "status": {
+          "submitted": 6,
+          "unsubmitted": 2
+        },
+        "requests": 84,
+        "replies": 84,
+        "tokens": 51091,
+        "known_tokens": 84
+      }
+    },
+    {
+      "name": "Gemini 3.1 Flash-Lite",
+      "id": "gemini-3.1-flash-lite",
+      "robot": {
+        "tube": [
+          "2/2",
+          "2/2"
+        ],
+        "cap": [
+          "0/2",
+          "0/2"
+        ],
+        "total": [
+          "2/4",
+          "2/4"
+        ],
+        "valid": 84,
+        "replies": 84,
+        "match": 84,
+        "wrong": 0,
+        "miss": 0,
+        "agreement": "100.0",
+        "faults": 2,
+        "calls": "9.0"
+      },
+      "guided": {
+        "tube": [
+          "--",
+          "--"
+        ],
+        "cap": [
+          "2/2",
+          "2/2"
+        ],
+        "total": [
+          "2/2",
+          "2/2"
+        ],
+        "valid": 32,
+        "replies": 32,
+        "match": 32,
+        "wrong": 0,
+        "miss": 0,
+        "agreement": "100.0",
+        "faults": 0,
+        "calls": "8.0"
+      },
+      "procedure_counts": {
+        "attempts": 4,
+        "scored": 4,
+        "completed": "4/4",
+        "status": {
+          "submitted": 4
+        },
+        "requests": 32,
+        "replies": 32,
+        "tokens": 42884,
+        "known_tokens": 32
+      },
+      "instrument": {
+        "attempts": 7,
+        "scored": 3,
+        "completed": "0/3",
+        "status": {
+          "unsubmitted": 3,
+          "infrastructure_error": 4,
+          "preflight": 1
+        },
+        "requests": 184,
+        "replies": 180,
+        "tokens": 343915,
+        "known_tokens": 180,
+        "clicks": 176,
+        "repeated_clicks": 28,
+        "invalid": 0,
+        "checks": [
+          "U",
+          "P",
+          "N",
+          "N",
+          "N",
+          "U",
+          "U",
+          "U"
+        ]
+      },
+      "robot_counts": {
+        "attempts": 8,
+        "scored": 8,
+        "completed": "4/8",
+        "status": {
+          "submitted": 8
+        },
+        "requests": 84,
+        "replies": 84,
+        "tokens": 108583,
+        "known_tokens": 84
+      }
+    },
+    {
+      "name": "Qwen4-Max",
+      "id": "qwen4-max",
+      "robot": {
+        "tube": [
+          "2/2",
+          "2/2"
+        ],
+        "cap": [
+          "0/2",
+          "0/2"
+        ],
+        "total": [
+          "2/4",
+          "2/4"
+        ],
+        "valid": 78,
+        "replies": 80,
+        "match": 78,
+        "wrong": 0,
+        "miss": 0,
+        "agreement": "100.0",
+        "faults": 3,
+        "calls": "9.5"
+      },
+      "guided": {
+        "tube": [
+          "--",
+          "--"
+        ],
+        "cap": [
+          "2/2",
+          "2/2"
+        ],
+        "total": [
+          "2/2",
+          "2/2"
+        ],
+        "valid": 32,
+        "replies": 33,
+        "match": 32,
+        "wrong": 0,
+        "miss": 0,
+        "agreement": "100.0",
+        "faults": 0,
+        "calls": "8.0"
+      },
+      "procedure_counts": {
+        "attempts": 4,
+        "scored": 4,
+        "completed": "4/4",
+        "status": {
+          "submitted": 4
+        },
+        "requests": 33,
+        "replies": 33,
+        "tokens": 30062,
+        "known_tokens": 33
+      },
+      "instrument": {
+        "attempts": 7,
+        "scored": 6,
+        "completed": "0/6",
+        "status": {
+          "infrastructure_error": 1,
+          "preflight": 1,
+          "submitted": 1,
+          "unsubmitted": 5
+        },
+        "requests": 232,
+        "replies": 231,
+        "tokens": 474814,
+        "known_tokens": 231,
+        "clicks": 121,
+        "repeated_clicks": 3,
+        "invalid": 1,
+        "checks": [
+          "3/4",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "P",
+          "U"
+        ]
+      },
+      "robot_counts": {
+        "attempts": 8,
+        "scored": 8,
+        "completed": "4/8",
+        "status": {
+          "submitted": 8
+        },
+        "requests": 80,
+        "replies": 80,
+        "tokens": 68867,
+        "known_tokens": 80
+      }
+    },
+    {
+      "name": "GLM-5.4",
+      "id": "glm-5.4",
+      "robot": {
+        "tube": [
+          "0/2",
+          "2/2"
+        ],
+        "cap": [
+          "0/2",
+          "0/2"
+        ],
+        "total": [
+          "0/4",
+          "2/4"
+        ],
+        "valid": 73,
+        "replies": 73,
+        "match": 12,
+        "wrong": 32,
+        "miss": 29,
+        "agreement": "16.4",
+        "faults": 6,
+        "calls": "8.0"
+      },
+      "guided": {
+        "tube": [
+          "--",
+          "--"
+        ],
+        "cap": [
+          "0/2",
+          "2/2"
+        ],
+        "total": [
+          "0/2",
+          "2/2"
+        ],
+        "valid": 33,
+        "replies": 33,
+        "match": 3,
+        "wrong": 25,
+        "miss": 5,
+        "agreement": "9.1",
+        "faults": 0,
+        "calls": "8.0"
+      },
+      "procedure_counts": {
+        "attempts": 4,
+        "scored": 4,
+        "completed": "2/4",
+        "status": {
+          "submitted": 3,
+          "unsubmitted": 1
+        },
+        "requests": 33,
+        "replies": 33,
+        "tokens": 36981,
+        "known_tokens": 33
+      },
+      "instrument": {
+        "attempts": 7,
+        "scored": 7,
+        "completed": "0/7",
+        "status": {
+          "submitted": 2,
+          "unsubmitted": 5,
+          "preflight": 1
+        },
+        "requests": 262,
+        "replies": 262,
+        "tokens": 614155,
+        "known_tokens": 262,
+        "clicks": 158,
+        "repeated_clicks": 7,
+        "invalid": 5,
+        "checks": [
+          "3/4",
+          "N",
+          "3/4",
+          "P",
+          "N",
+          "N",
+          "N",
+          "N"
+        ]
+      },
+      "robot_counts": {
+        "attempts": 8,
+        "scored": 8,
+        "completed": "2/8",
+        "status": {
+          "submitted": 6,
+          "unsubmitted": 2
+        },
+        "requests": 73,
+        "replies": 73,
+        "tokens": 78094,
+        "known_tokens": 73
+      }
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "id": "kimi-k3.1-pro",
+      "robot": {
+        "tube": [
+          "0/2",
+          "2/2"
+        ],
+        "cap": [
+          "0/2",
+          "0/2"
+        ],
+        "total": [
+          "0/4",
+          "2/4"
+        ],
+        "valid": 60,
+        "replies": 60,
+        "match": 50,
+        "wrong": 9,
+        "miss": 1,
+        "agreement": "83.3",
+        "faults": 0,
+        "calls": "7.0"
+      },
+      "guided": {
+        "tube": [
+          "--",
+          "--"
+        ],
+        "cap": [
+          "1/2",
+          "2/2"
+        ],
+        "total": [
+          "1/2",
+          "2/2"
+        ],
+        "valid": 29,
+        "replies": 29,
+        "match": 23,
+        "wrong": 6,
+        "miss": 0,
+        "agreement": "79.3",
+        "faults": 0,
+        "calls": "8.0"
+      },
+      "procedure_counts": {
+        "attempts": 4,
+        "scored": 4,
+        "completed": "3/4",
+        "status": {
+          "submitted": 4
+        },
+        "requests": 29,
+        "replies": 29,
+        "tokens": 32229,
+        "known_tokens": 29
+      },
+      "instrument": {
+        "attempts": 7,
+        "scored": 7,
+        "completed": "0/7",
+        "status": {
+          "preflight": 1,
+          "unsubmitted": 7
+        },
+        "requests": 280,
+        "replies": 280,
+        "tokens": 644053,
+        "known_tokens": 280,
+        "clicks": 210,
+        "repeated_clicks": 57,
+        "invalid": 4,
+        "checks": [
+          "N",
+          "N",
+          "N",
+          "P",
+          "N",
+          "N",
+          "N",
+          "N"
+        ]
+      },
+      "robot_counts": {
+        "attempts": 8,
+        "scored": 8,
+        "completed": "2/8",
+        "status": {
+          "submitted": 7,
+          "unsubmitted": 1
+        },
+        "requests": 60,
+        "replies": 60,
+        "tokens": 63474,
+        "known_tokens": 60
+      }
+    }
+  ],
+  "robot_summary": {
+    "attempts": 48,
+    "scored": 48,
+    "completed": "17/48",
+    "status": {
+      "unsubmitted": 6,
+      "submitted": 42
+    },
+    "requests": 475,
+    "replies": 475,
+    "tokens": 449927,
+    "known_tokens": 475
+  },
+  "instrument_summary": {
+    "attempts": 44,
+    "scored": 36,
+    "completed": "0/36",
+    "status": {
+      "unsubmitted": 27,
+      "infrastructure_error": 8,
+      "submitted": 9,
+      "preflight": 4
+    },
+    "requests": 1410,
+    "replies": 1405,
+    "tokens": 2859577,
+    "known_tokens": 1405
+  },
+  "robot_all": {
+    "tube": [
+      "6/12",
+      "11/12"
+    ],
+    "cap": [
+      "0/12",
+      "0/12"
+    ],
+    "total": [
+      "6/24",
+      "11/24"
+    ],
+    "valid": 468,
+    "replies": 475,
+    "match": 358,
+    "wrong": 67,
+    "miss": 43,
+    "agreement": "76.5",
+    "faults": 27,
+    "calls": "9.0"
+  },
+  "robot_pairs": {
+    "neither": 13,
+    "both": 6,
+    "second": 5
+  },
+  "instrument_pairs": {
+    "neither": 15
+  }
+}

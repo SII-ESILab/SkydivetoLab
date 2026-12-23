@@ -1,0 +1,80 @@
+{
+  "transport": {
+    "id": "transport",
+    "preview": "./media/beaker-transport-preview.mp4",
+    "poster": "./media/beaker-transport-preview.jpg",
+    "source_record": "./records/skydive-beaker-transport-seed17.json",
+    "source_record_sha256": "b519f031a0e8db67a5efc9dd815f0a7b1b1fd544eb9200a805608d23538ab4cb",
+    "render_fps": 60,
+    "duration_s": 10.95,
+    "motion_speed": 1,
+    "method": "Physics replay of recorded Skydive commands; agent waiting omitted; start/end holds",
+    "reproduced_success": true,
+    "sim_s": 8.4
+  },
+  "pipette": {
+    "id": "pipette",
+    "preview": "./media/dual-arm-pipetting-preview.mp4",
+    "poster": "./media/dual-arm-pipetting-preview.jpg",
+    "source_record": "./records/skydive-autobio-pipette-seed17.json",
+    "source_record_sha256": "12d2956a85490dbab6b33067232b1204722f8d892418adc61be747a4ce7c2923",
+    "render_fps": 60,
+    "duration_s": 16.73,
+    "motion_speed": 1,
+    "method": "Physics replay of recorded Skydive commands; agent waiting omitted; start/end holds",
+    "reproduced_success": true,
+    "sim_s": 14.23
+  },
+  "thermal": {
+    "id": "thermal",
+    "preview": "./media/thermal-cycler-preview.mp4",
+    "poster": "./media/thermal-cycler-preview.jpg",
+    "source_record": "./records/skydive-autobio-thermal-seed17.json",
+    "source_record_sha256": "adea5fe74ec314c1b5509e7c1f7397663d2546de54826b9ce27cba0d6e20534d",
+    "render_fps": 60,
+    "duration_s": 17.65,
+    "motion_speed": 1.4,
+    "method": "Physics replay of recorded Skydive commands; agent waiting omitted; start/end holds",
+    "reproduced_success": true,
+    "sim_s": 21.2
+  },
+  "pickup": {
+    "id": "pickup",
+    "preview": "./media/bottle-pickup-preview.mp4",
+    "poster": "./media/bottle-pickup-preview.jpg",
+    "source_record": "./records/skydive-direct-pick-seed17.json",
+    "source_record_sha256": "bf040088c8a49e946a6ff95da857ffebb5c2a7cbce6dca533a0fb76a20ea50c1",
+    "render_fps": 60,
+    "duration_s": 16.5,
+    "motion_speed": 2,
+    "method": "Physics replay of recorded Skydive commands; agent waiting omitted; start/end holds",
+    "reproduced_success": true,
+    "sim_s": 27.95
+  },
+  "transfer": {
+    "id": "transfer",
+    "preview": "./media/tube-transfer-preview.mp4",
+    "poster": "./media/tube-transfer-preview.jpg",
+    "source_record": "./records/prospective-tube-transfer-seed101.json",
+    "source_record_sha256": "7415eb93ef9517460e2e635b7f4f629bc89149ee7ec5d5b6e93e608e2b6c0f7b",
+    "render_fps": 60,
+    "duration_s": 12.98,
+    "motion_speed": 1,
+    "method": "Physics replay of recorded Skydive commands; agent waiting omitted; start/end holds",
+    "reproduced_success": true,
+    "sim_s": 10.482
+  },
+  "unscrew": {
+    "id": "unscrew",
+    "preview": "./media/cap-removal-motion-preview.mp4",
+    "poster": "./media/cap-removal-motion-preview.jpg",
+    "source_record": "./records/prospective-cap-removal-seed101.json",
+    "source_record_sha256": "826e342cf689fed0aef2ad4eff0c41de33e98c16703d8b9833e0498dfe8e55b1",
+    "render_fps": 60,
+    "duration_s": 13.67,
+    "motion_speed": 2,
+    "method": "Physics replay of recorded Skydive commands; agent waiting omitted",
+    "reproduced_success": true,
+    "sim_s": 27.262
+  }
+}

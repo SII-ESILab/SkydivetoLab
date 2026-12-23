@@ -1,0 +1,101 @@
+{
+  "schema": "skydive-lab.native.v1",
+  "upstream_commit": "08504213356cbfe9a82bcd33a43cd282945a45df",
+  "task_source_sha256": "cb29295dda8f3190008e4d595c4d7fe4cc7a115ca64ecf025f31e3183721a163",
+  "mujoco_version": "3.3.0",
+  "metadata": {
+    "operator": "AutoBio reference controller",
+    "trial_kind": "development",
+    "assistance": "Fixed upstream expert sequence; no autonomous agent",
+    "interface_level": "high-level controller skills"
+  },
+  "project": "AutoBio",
+  "task": "tube_transfer",
+  "seed": 0,
+  "run_id": "cb99a006-c67d-49f8-ac69-5aa3c0c19a81",
+  "interface": "screen UI / high-level controller skills",
+  "sim_s": 10.4,
+  "native_success": true,
+  "sealed": true,
+  "actions": 9,
+  "budget": 24,
+  "history": [
+    {
+      "action": "open_gripper",
+      "before_sim_s": 0.0,
+      "after_sim_s": 0.4,
+      "at_wall_s": 0.1243,
+      "wall_s": 0.4519,
+      "native_success": false
+    },
+    {
+      "action": "approach_tube",
+      "before_sim_s": 0.4,
+      "after_sim_s": 3.452,
+      "at_wall_s": 0.5762,
+      "wall_s": 5.0174,
+      "native_success": false
+    },
+    {
+      "action": "grip_tube",
+      "before_sim_s": 3.452,
+      "after_sim_s": 3.852,
+      "at_wall_s": 5.5937,
+      "wall_s": 0.3555,
+      "native_success": false
+    },
+    {
+      "action": "lift_tube",
+      "before_sim_s": 3.852,
+      "after_sim_s": 5.26,
+      "at_wall_s": 5.9492,
+      "wall_s": 1.0685,
+      "native_success": false
+    },
+    {
+      "action": "transfer_tube",
+      "before_sim_s": 5.26,
+      "after_sim_s": 7.19,
+      "at_wall_s": 7.0177,
+      "wall_s": 1.4746,
+      "native_success": false
+    },
+    {
+      "action": "lower_tube",
+      "before_sim_s": 7.19,
+      "after_sim_s": 8.592,
+      "at_wall_s": 8.4924,
+      "wall_s": 1.0767,
+      "native_success": true
+    },
+    {
+      "action": "release_tube",
+      "before_sim_s": 8.592,
+      "after_sim_s": 8.992,
+      "at_wall_s": 9.5691,
+      "wall_s": 0.2333,
+      "native_success": true
+    },
+    {
+      "action": "withdraw",
+      "before_sim_s": 8.992,
+      "after_sim_s": 10.4,
+      "at_wall_s": 9.8025,
+      "wall_s": 0.942,
+      "native_success": true
+    },
+    {
+      "action": "submit",
+      "before_sim_s": 10.4,
+      "after_sim_s": 10.4,
+      "at_wall_s": 10.7446,
+      "wall_s": 0.0,
+      "native_success": true
+    }
+  ],
+  "instruction": "pick up the centrifuge tube and move it to the other rack, row 0, col 4",
+  "wall_s": 10.745,
+  "implementation_sha256": "6ce351bbe6449f294a251a4a6560f0afc703da13e042e072509c2a80ee5f493e",
+  "grader_scope": "Unchanged AutoBio tube position predicate: xy distance <15 mm, height 829\u2013831 mm; no cap or release predicate.",
+  "negative_control_initial_success": false
+}

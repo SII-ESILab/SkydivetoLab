@@ -1,0 +1,446 @@
+{
+  "schema": "skydivetolab.curated-results.v1",
+  "new_agent_trials": 0,
+  "primary": [
+    {
+      "system": "skydive",
+      "tasks": [
+        {
+          "task_id": "eds-point",
+          "system": "skydive",
+          "cohort": "comparison-20261219-screen-v1",
+          "scored_attempts": 3,
+          "successes": 3,
+          "success_rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 7.49,
+          "submitted_time_n": 3,
+          "median_policy_calls": null
+        },
+        {
+          "task_id": "eds-area-maps",
+          "system": "skydive",
+          "cohort": "comparison-20261219-screen-v1",
+          "scored_attempts": 3,
+          "successes": 3,
+          "success_rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 15.25,
+          "submitted_time_n": 3,
+          "median_policy_calls": null
+        },
+        {
+          "task_id": "sem-scan",
+          "system": "skydive",
+          "cohort": "comparison-20261219-screen-v1",
+          "scored_attempts": 3,
+          "successes": 0,
+          "success_rate": 0.0,
+          "wilson95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 20.16,
+          "submitted_time_n": 3,
+          "median_policy_calls": null
+        },
+        {
+          "task_id": "xrd-scan",
+          "system": "skydive",
+          "cohort": "comparison-20261219-screen-v1",
+          "scored_attempts": 3,
+          "successes": 0,
+          "success_rate": 0.0,
+          "wilson95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 26.16,
+          "submitted_time_n": 3,
+          "median_policy_calls": null
+        }
+      ],
+      "infrastructure_unknown": 0
+    },
+    {
+      "system": "gpt-5.6-sol",
+      "tasks": [
+        {
+          "task_id": "eds-point",
+          "system": "gpt-5.6-sol",
+          "cohort": "codex-session-sol-supplement-20261219-v1",
+          "scored_attempts": 3,
+          "successes": 3,
+          "success_rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 50.3,
+          "submitted_time_n": 3,
+          "median_policy_calls": 13
+        },
+        {
+          "task_id": "eds-area-maps",
+          "system": "gpt-5.6-sol",
+          "cohort": "codex-session-sol-supplement-20261219-v1",
+          "scored_attempts": 3,
+          "successes": 3,
+          "success_rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 57.84,
+          "submitted_time_n": 3,
+          "median_policy_calls": 15
+        },
+        {
+          "task_id": "sem-scan",
+          "system": "gpt-5.6-sol",
+          "cohort": "codex-session-sol-supplement-20261219-v1",
+          "scored_attempts": 3,
+          "successes": 3,
+          "success_rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 111.51,
+          "submitted_time_n": 3,
+          "median_policy_calls": 25
+        },
+        {
+          "task_id": "xrd-scan",
+          "system": "gpt-5.6-sol",
+          "cohort": "codex-session-sol-supplement-20261219-v1",
+          "scored_attempts": 3,
+          "successes": 0,
+          "success_rate": 0.0,
+          "wilson95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 89.11,
+          "submitted_time_n": 3,
+          "median_policy_calls": 21
+        }
+      ],
+      "infrastructure_unknown": 0
+    },
+    {
+      "system": "gpt-5.6-terra",
+      "tasks": [
+        {
+          "task_id": "eds-point",
+          "system": "gpt-5.6-terra",
+          "cohort": "codex-session-comparison-20261219-v2",
+          "scored_attempts": 3,
+          "successes": 3,
+          "success_rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 54.29,
+          "submitted_time_n": 3,
+          "median_policy_calls": 13
+        },
+        {
+          "task_id": "eds-area-maps",
+          "system": "gpt-5.6-terra",
+          "cohort": "codex-session-comparison-20261219-v2",
+          "scored_attempts": 3,
+          "successes": 3,
+          "success_rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1
+          ],
+          "infrastructure_errors": 0,
+          "median_submitted_wall_s": 62.9,
+          "submitted_time_n": 3,
+          "median_policy_calls": 15
+        },
+        {
+          "task_id": "sem-scan",
+          "system": "gpt-5.6-terra",
+          "cohort": "codex-session-comparison-20261219-v2",
+          "scored_attempts": 2,
+          "successes": 1,
+          "success_rate": 0.5,
+          "wilson95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ],
+          "infrastructure_errors": 1,
+          "median_submitted_wall_s": 135.085,
+          "submitted_time_n": 2,
+          "median_policy_calls": 23.5
+        },
+        {
+          "task_id": "xrd-scan",
+          "system": "gpt-5.6-terra",
+          "cohort": "codex-session-comparison-20261219-v2",
+          "scored_attempts": 1,
+          "successes": 0,
+          "success_rate": 0.0,
+          "wilson95": [
+            0,
+            0.7934506856227626
+          ],
+          "infrastructure_errors": 2,
+          "median_submitted_wall_s": 103.07,
+          "submitted_time_n": 1,
+          "median_policy_calls": 24
+        }
+      ],
+      "infrastructure_unknown": 3
+    }
+  ],
+  "studies": [
+    {
+      "title": "Calibration \u00b7 operational note",
+      "source": "calibration-memory-comparison.json",
+      "budget": "480 s / 100 requests",
+      "rows": [
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "direct",
+          "successes": 3,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 131.48,
+          "time_n": 3,
+          "calls": 34,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "augmented",
+          "successes": 3,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 179.244,
+          "time_n": 3,
+          "calls": 33,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "direct",
+          "successes": 3,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 179.699,
+          "time_n": 3,
+          "calls": 37,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "augmented",
+          "successes": 3,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 227.979,
+          "time_n": 3,
+          "calls": 35,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        }
+      ]
+    },
+    {
+      "title": "Fixed serial route \u00b7 separate planner",
+      "source": "serial-planning-comparison.json",
+      "budget": "480 s / 100 requests",
+      "rows": [
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "direct",
+          "successes": 3,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 184.016,
+          "time_n": 3,
+          "calls": 40,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "augmented",
+          "successes": 2,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 236.34750000000003,
+          "time_n": 2,
+          "calls": 47.5,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "direct",
+          "successes": 3,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 216.894,
+          "time_n": 3,
+          "calls": 41,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "augmented",
+          "successes": 3,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 263.967,
+          "time_n": 3,
+          "calls": 44,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        }
+      ]
+    },
+    {
+      "title": "Variable serial route \u00b7 separate planner",
+      "source": "serial-flex-planning-comparison.json",
+      "budget": "480 s / 100 requests",
+      "rows": [
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "direct",
+          "successes": 2,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 271.49,
+          "time_n": 2,
+          "calls": 55.5,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "augmented",
+          "successes": 2,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 353.93399999999997,
+          "time_n": 2,
+          "calls": 62.0,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "direct",
+          "successes": 2,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 304.5,
+          "time_n": 2,
+          "calls": 57.0,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "augmented",
+          "successes": 2,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 399.5715,
+          "time_n": 2,
+          "calls": 64.5,
+          "calls_denominator": "scored attempts",
+          "reads": null
+        }
+      ]
+    },
+    {
+      "title": "XRD \u00b7 source-skill query component",
+      "source": "xrd-resource-comparison.json",
+      "budget": "180 s / 40 requests",
+      "rows": [
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "direct",
+          "successes": 0,
+          "scored": 3,
+          "unknown": 0,
+          "time_s": 91.08,
+          "time_n": 3,
+          "calls": 22,
+          "calls_denominator": "all starts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-sol",
+          "condition": "augmented",
+          "successes": 0,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 119.455,
+          "time_n": 2,
+          "calls": 21,
+          "calls_denominator": "all starts",
+          "reads": 1
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "direct",
+          "successes": 0,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 113.63,
+          "time_n": 2,
+          "calls": 22,
+          "calls_denominator": "all starts",
+          "reads": null
+        },
+        {
+          "model": "gpt-5.6-terra",
+          "condition": "augmented",
+          "successes": 0,
+          "scored": 2,
+          "unknown": 1,
+          "time_s": 124.03,
+          "time_n": 2,
+          "calls": 21,
+          "calls_denominator": "all starts",
+          "reads": 0
+        }
+      ]
+    }
+  ],
+  "input_sha256": {
+    "model-comparison.json": "ff6b59186fd2c17331e7048e8fb6743a9f38eea637c035737c1318264d583e67",
+    "calibration-memory-comparison.json": "26c68082a80748a51f01d9962d3518259891ed70465da8f3119561ef2df511ca",
+    "serial-planning-comparison.json": "d7edc4825edb41eeb9b976d09003153c94d612d992fda3bbe2e6b845ffb149bc",
+    "serial-flex-planning-comparison.json": "48023e0d258b435957124c6edebd41f3d8fd1d31bf5d599be0e2d6ec1072776a",
+    "xrd-resource-comparison.json": "2fa044629fc375ffda97bcf14c6e011fbcf056e6f591cb1df3b88ba7d6b9fa57"
+  },
+  "scope": "Presentation-only selection of unchanged public results. No cross-study pooling, causal ranking or model-identity verification."
+}

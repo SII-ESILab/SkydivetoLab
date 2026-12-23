@@ -1,0 +1,44 @@
+{
+  "schema": "skydivetolab.serial-outcome-audit.v1",
+  "cohort": "browser-serial-cli-20261219-v2",
+  "analysis_timing": "Post-hoc evidence review; original outcomes unchanged",
+  "whole_trial_retries": 0,
+  "cases": [
+    {
+      "attempt_id": "20261219T000959-serial-r3-2915e4",
+      "classification": "unsubmitted_failure",
+      "task_outcome": false,
+      "requests": 1,
+      "completed_policy_calls": 1,
+      "laboratory_actions": 0,
+      "stop_reason": "model_done",
+      "first_policy_action": {
+        "action": "done"
+      },
+      "submitted_wall_s": null,
+      "scientific_check_fraction": null,
+      "record_url": "./records/browser-20261219T000959-serial-r3-2915e4.json",
+      "observation": "Task visible and ready in actual first policy screenshot; a Chrome Translate popup is also present. Its causal effect is unknown."
+    },
+    {
+      "attempt_id": "20261219T001013-serial-r3-bafeba",
+      "classification": "infrastructure_unknown",
+      "task_outcome": null,
+      "requests": 28,
+      "completed_policy_calls": 27,
+      "laboratory_actions": 7,
+      "error_kind": "request_timeout",
+      "observed_agent_wall_s": 175.943,
+      "submitted_wall_s": null,
+      "scientific_check_fraction": null,
+      "record_url": null,
+      "observation": "Request timeout occurred before the whole-trial wall limit, after an A2\u2192A3 transfer. No submitted result or inferred scientific outcome."
+    }
+  ],
+  "recording_availability": "Original screen recordings retained privately; no private recording is included in this public audit.",
+  "limitations": [
+    "No causal claim about the Translate popup",
+    "Infrastructure timeout is not a scored scientific-task failure",
+    "No completion time or partial scientific score assigned to unsubmitted runs"
+  ]
+}

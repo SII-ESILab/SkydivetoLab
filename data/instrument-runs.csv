@@ -1,0 +1,121 @@
+agent,task,repeat,success,status,source,identifier,main
+Qwen3-VL-Plus,eds-point,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T194436-eds-point-r1-0c4f3c,1
+Qwen3-VL-Plus,eds-point,2,0,unsubmitted,additional-runs.json,a1a49be46111f9f45d1e18bdc1770757a3551bda3a9f0da89a17e17e19a1d1f9,1
+Qwen3-VL-Plus,eds-point,3,0,unsubmitted,additional-runs.json,d65a3c6d6eccc331f8c84532363f22283db43d248710be1be29b1cc374dddc3d,1
+Qwen3-VL-Plus,eds-area-maps,1,0,unsubmitted,additional-runs.json,222ae599724ea2bbd9d3cf764664786ebfd882b1231ed4229703bd084ac4ec99,1
+Qwen3-VL-Plus,eds-area-maps,2,0,unsubmitted,additional-runs.json,8448dc6e0fd0d06a5d3abddfa1ac6f1301ab143deed6c6cb3d39878791b3a73c,1
+Qwen3-VL-Plus,eds-area-maps,3,0,unsubmitted,additional-runs.json,60f2128c52a05c68b99cab2deb8520743463b965ab100bbeb1f55a593898db90,1
+Qwen3-VL-Plus,sem-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T195011-sem-scan-r1-c7ceb2,1
+Qwen3-VL-Plus,sem-scan,2,0,unsubmitted,additional-runs.json,50d682152d78a08745365d9d1a27adc7df0153d35116f8c9c0b74958c68e3f20,1
+Qwen3-VL-Plus,sem-scan,3,0,unsubmitted,additional-runs.json,805923aca6484cb0616499ba91690b2b4e9101abd8cc55b99d97d5783b52fae4,1
+Qwen3-VL-Plus,xrd-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T195435-xrd-scan-r1-473a29,1
+Qwen3-VL-Plus,xrd-scan,2,0,unsubmitted,additional-runs.json,b2ceb1b2094a8ee046eed023f8d74e963b7f0c883284d24aff6ef9e084a796a4,1
+Qwen3-VL-Plus,xrd-scan,3,0,unsubmitted,additional-runs.json,922cf83fbce3145b0e82fe81f22113b7b64db1d44a59c0caf0e889b3eccdd1f6,1
+DeepSeek-V4.1-Flash,eds-point,1,0,submitted,screen-20261220/api-paired.json,20261219T195011-eds-point-r1-3fb5dd,1
+DeepSeek-V4.1-Flash,eds-point,2,0,submitted,additional-runs.json,bd699773e7cf4fde12aab088df59ca2620603b44938db1ff0fc7cac47483cf72,1
+DeepSeek-V4.1-Flash,eds-point,3,0,submitted,additional-runs.json,fc1e71390b3170e2b1ba455381fc8aa1e67f2d88b712b5d65cb7eee119099048,1
+DeepSeek-V4.1-Flash,eds-area-maps,1,0,submitted,screen-20261220/api-paired.json,20261219T194519-eds-area-maps-r1-2bec4a,1
+DeepSeek-V4.1-Flash,eds-area-maps,2,0,submitted,additional-runs.json,f5904dc5945315d4d649b77386d682591550996ac1ed5bed733a934247788683,1
+DeepSeek-V4.1-Flash,eds-area-maps,3,0,submitted,additional-runs.json,034fe8ea328d6e9281950a179f280c08fdbafbeb79b40e3c8afa20ecea05a250,1
+DeepSeek-V4.1-Flash,sem-scan,1,0,submitted,screen-20261220/api-paired.json,20261219T194603-sem-scan-r1-c2a3d8,1
+DeepSeek-V4.1-Flash,sem-scan,2,0,submitted,additional-runs.json,3487d550bd454c98a4f766ca95846d42820529f8ad16bb5bd4b0f024499c4eeb,1
+DeepSeek-V4.1-Flash,sem-scan,3,0,unsubmitted,additional-runs.json,5fba48d96d5a94774198fa84a9012a798caf29b965e8d6865b44374929252de5,1
+DeepSeek-V4.1-Flash,xrd-scan,1,0,submitted,additional-runs.json,097168eb1ac4740bfd6dbc2363a11e4dec059bb33c9a2e160959c96ccc1a6d11,1
+DeepSeek-V4.1-Flash,xrd-scan,2,0,unsubmitted,additional-runs.json,c1139f4fff6b3b1c3cb77007cbb7bd1e978213c364ef1a0ffb7d21c507c284f5,1
+DeepSeek-V4.1-Flash,xrd-scan,3,0,unsubmitted,additional-runs.json,90cc74c03e8ea998f9df2cf39b59978591da9c453457fda5023e952d5faac21c,1
+Gemini 3.1 Flash-Lite,eds-point,1,0,unsubmitted,additional-runs.json,7ecde6e7cb0cca6a2ffde1aa39502ca93b898de4f23050371b6349c8d5cc16ac,1
+Gemini 3.1 Flash-Lite,eds-point,2,0,unsubmitted,additional-runs.json,15a7cf8ad7cc186ac8f354e618d421387f6052d91ae4d9605f7c35d68207e4c5,1
+Gemini 3.1 Flash-Lite,eds-point,3,0,unsubmitted,additional-runs.json,3b14ce6e70e22549e19481b5c06fba225442aac13d3f64b81bade7d89c17cbc1,1
+Gemini 3.1 Flash-Lite,eds-area-maps,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T195933-eds-area-maps-r1-ee9e93,1
+Gemini 3.1 Flash-Lite,eds-area-maps,2,0,unsubmitted,additional-runs.json,0d788abe8bcbe4fd68caade1159c285f85e356b2c6b83db7436ebea14c78b1e4,1
+Gemini 3.1 Flash-Lite,eds-area-maps,3,0,unsubmitted,additional-runs.json,d9a93d8cdcbde12fceae694d9ae7fac8c3bc9f3c9ac1c97edede51013f74ffae,1
+Gemini 3.1 Flash-Lite,sem-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T194436-sem-scan-r1-5a9ac0,1
+Gemini 3.1 Flash-Lite,sem-scan,2,0,unsubmitted,additional-runs.json,b705fe82b94314e663c804beed0e96d4bd9b290e33ef68ee8f277aed12db420a,1
+Gemini 3.1 Flash-Lite,sem-scan,3,0,unsubmitted,additional-runs.json,85748010f43b181332062146fc641828f4480d2518abdfa158fb2d28897a7736,1
+Gemini 3.1 Flash-Lite,xrd-scan,1,0,unsubmitted,additional-runs.json,cc8f486011a68d4ae7862ffbeeecd7f025c7c2142c4b074ca542e9038d1ea909,1
+Gemini 3.1 Flash-Lite,xrd-scan,2,0,unsubmitted,gemini.json,6cc82a1953920ebdbf5249f559bef329389a03cc7150cad48809fad69a19d18f,1
+Gemini 3.1 Flash-Lite,xrd-scan,3,0,unsubmitted,additional-runs.json,475090be039ee15d710299b7e96f7307238679ad53f8ded33ea8b424919032cd,1
+Qwen4-Max,eds-point,1,0,submitted,screen-20261220/api-paired.json,20261219T195637-eds-point-r1-ebb6ac,1
+Qwen4-Max,eds-point,2,1,submitted,additional-runs.json,d54f6002cf9a1c1afd12ac271d2844841226b4e20c55a4752a3be45c21f57cc8,1
+Qwen4-Max,eds-point,3,1,submitted,additional-runs.json,3b8df4c0267c82715e9ad4b41d4a9fa636a327079aa2c92b539bf668162c838e,1
+Qwen4-Max,eds-area-maps,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T200206-eds-area-maps-r1-3d5e9a,1
+Qwen4-Max,eds-area-maps,2,0,unsubmitted,additional-runs.json,25afac1f059f68e9c3184b82b9816b4a98bc3d1f13cde5d1641541f8c3b71ed0,1
+Qwen4-Max,eds-area-maps,3,0,unsubmitted,additional-runs.json,6e104af89919302c02f2debb4b427338441bc1777484ab2b7a02bdaad215224d,1
+Qwen4-Max,sem-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T200401-sem-scan-r1-0196e0,1
+Qwen4-Max,sem-scan,2,0,unsubmitted,additional-runs.json,24fecbe73ec0f1135961fc2221a5c3f2fd60b68126ea74a075e0f82c58ac67dc,1
+Qwen4-Max,sem-scan,3,0,unsubmitted,additional-runs.json,a9313839d149872eefee04081b66d89a1495e086b28c5202d48f9568572e3387,1
+Qwen4-Max,xrd-scan,1,0,submitted,additional-runs.json,f5dc869d19f7d87bdf261d2dc48dc1928a5fe948796e65fd31a506ce3ec603e0,1
+Qwen4-Max,xrd-scan,2,0,submitted,additional-runs.json,7cbcb00435b8c02030a10a181a83e015293f2fa56959d40b10d3f2132dda0c62,1
+Qwen4-Max,xrd-scan,3,0,submitted,additional-runs.json,3a85aaa9c76e3790a59d31d794d407ae4a66c31a4791c713b1808cf6e66e3e7a,1
+GLM-5.4,eds-point,1,0,submitted,screen-20261220/api-paired.json,20261219T195218-eds-point-r1-0d5fa4,1
+GLM-5.4,eds-point,2,1,submitted,additional-runs.json,f344bfd99ba7919d7f25c612f033323ffff790a78c06353e490d83a2f3cf10ac,1
+GLM-5.4,eds-point,3,0,unsubmitted,additional-runs.json,2f80b29475357a743679f514c01cf0f9316dd2d19593172c8d86f4a8e75a2fcb,1
+GLM-5.4,eds-area-maps,1,0,submitted,screen-20261220/api-paired.json,20261219T195637-eds-area-maps-r1-f2a02c,1
+GLM-5.4,eds-area-maps,2,0,unsubmitted,additional-runs.json,4045f9e55eb38c060132321a4bfc13b9d56dd6894713ceb49df7f121a37d7bdf,1
+GLM-5.4,eds-area-maps,3,0,unsubmitted,additional-runs.json,2b28365ef8dbf3adfdd01b0a54badc3a890126dac8943d2663e6bb08fc1a96cc,1
+GLM-5.4,sem-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T195845-sem-scan-r1-dab4bd,1
+GLM-5.4,sem-scan,2,0,submitted,additional-runs.json,96ed8caaeb9fe1a97067d7dc92e4225beff5de04f490da0d0c4c61a5197b1fa1,1
+GLM-5.4,sem-scan,3,0,submitted,additional-runs.json,86ff6bc378fe865fc0f4c8c32809c5044d990f41b54a04a5da1025151c7b8a2d,1
+GLM-5.4,xrd-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T200454-xrd-scan-r1-200186,1
+GLM-5.4,xrd-scan,2,0,unsubmitted,additional-runs.json,4a3628670c7604da61c5c00edde1f301018f38882b9a0144dcf74836ad2f3af3,1
+GLM-5.4,xrd-scan,3,0,unsubmitted,additional-runs.json,59359f6168d0023910e81f4ce645cbf32c4f0f996978652eadcb9546e1a4e720,1
+Kimi K3.1 Pro,eds-point,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T201214-eds-point-r1-a01938,1
+Kimi K3.1 Pro,eds-point,2,1,submitted,additional-runs.json,2543e89caae3582045bb329a0f4fa213f90089bec8232d36e7a4f6c37ed57fc7,1
+Kimi K3.1 Pro,eds-point,3,1,submitted,additional-runs.json,0ec0329c328bea831bc23955c089d660952ffedd89942feae99f54873af4120e,1
+Kimi K3.1 Pro,eds-area-maps,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T200230-eds-area-maps-r1-5ff7c1,1
+Kimi K3.1 Pro,eds-area-maps,2,0,unsubmitted,additional-runs.json,b583ec52b59efbbb877a3cf6889835bfa04e2b3d2ac1d0e350676b40889dfae5,1
+Kimi K3.1 Pro,eds-area-maps,3,0,unsubmitted,additional-runs.json,35f7ba84a7004a3de9eef823fd87dfda0ace385b9c7b208eda52dbcc7f13fccb,1
+Kimi K3.1 Pro,sem-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T200429-sem-scan-r1-b84e3a,1
+Kimi K3.1 Pro,sem-scan,2,0,unsubmitted,additional-runs.json,a588e341ab383bc8ebbb7dda6d2b51abfae2f799e14b5733d0f3a459f681edd3,1
+Kimi K3.1 Pro,sem-scan,3,0,unsubmitted,additional-runs.json,f49d872bbfaeebcab7b1b337079d82b86275ec74ba2fa9d1f08c4907decd1cf4,1
+Kimi K3.1 Pro,xrd-scan,1,0,unsubmitted,screen-20261220/api-paired.json,20261219T201029-xrd-scan-r1-266691,1
+Kimi K3.1 Pro,xrd-scan,2,0,unsubmitted,additional-runs.json,f4b9c9a2503a3273d20fb3fbfdbb80c31b40d7f7e29b114598fcff060c065c5e,1
+Kimi K3.1 Pro,xrd-scan,3,0,unsubmitted,additional-runs.json,4fa95cc716c7aa90ead057405db498e7d93c8fe5b88ac0503ddbe2eef80c1838,1
+GPT-5.6 Sol,eds-point,1,0,unsubmitted,gpt-api.json,0182d211a5e8d725ca806793c8af0b7d654f114005285714e2ff8e8d86f9643f,1
+GPT-5.6 Sol,eds-point,2,0,unsubmitted,gpt-api.json,6e4446e5a7de9f05a9463cf5d9b57d6f90876666f9d8142fe491b3f5486a8da3,1
+GPT-5.6 Sol,eds-point,3,0,unsubmitted,gpt-api.json,1a62407345d0b22c62d0d95fc91d6f64f2beea744b5968c974a493287aca70a3,1
+GPT-5.6 Sol,eds-area-maps,1,0,unsubmitted,gpt-api.json,0ea8e7d58cbd057b40c8be6fa46d8b2bff8b5da8c9faefba2c4d9cbb0f7c112a,1
+GPT-5.6 Sol,eds-area-maps,2,1,submitted,gpt-api.json,13f2b6fc8f6f99a6ca4f0bc3daed474dea05664b08a1b36bf2a158588af826c2,1
+GPT-5.6 Sol,eds-area-maps,3,0,unsubmitted,gpt-api.json,85fd6abe65273c7dac4178814215b86a9806f7e52382e8f7ddea76433998d24d,1
+GPT-5.6 Sol,sem-scan,1,0,unsubmitted,gpt-api.json,81e5d91a9b9e27fea55d785cff2e6b8b8de104ef11173e806e45a3e5a68ea26e,1
+GPT-5.6 Sol,sem-scan,2,0,unsubmitted,gpt-api.json,2243c4d8ef08f0ef80268f3354eee7b4b614b81189ae4eac71cd7f1f8ab64243,1
+GPT-5.6 Sol,sem-scan,3,0,unsubmitted,gpt-api.json,5343cf70b2d786f7780250dc5972cb8a84befd08cfb579e83795aebdacc08cad,1
+GPT-5.6 Sol,xrd-scan,1,0,unsubmitted,gpt-api.json,e0011f963c52cf75d5c737c359438a19171ff299eecd7ddb6e1c6fa37291e0b7,1
+GPT-5.6 Sol,xrd-scan,2,0,unsubmitted,gpt-api.json,a70d1f3f9b93c66a1248dc8a18b220824758683bb8018e4c6256069b159d5d11,1
+GPT-5.6 Sol,xrd-scan,3,0,unsubmitted,gpt-api.json,6c20b58223202242cd9776715b71ad73c1c641de510aa72ac600e1d535c90579,1
+GPT-5.6 Terra,eds-point,1,1,submitted,gpt-api.json,11f5d7aa67280f61f2fd77438e1f79f19e12974f2a0c1a23f724d70cf828aa03,1
+GPT-5.6 Terra,eds-point,2,0,unsubmitted,gpt-api.json,20528af0711a2d2925762ffe8ef16166aa8181a9f66542d84a8c1da6a596503b,1
+GPT-5.6 Terra,eds-point,3,0,unsubmitted,gpt-api.json,8fe6c1aa42782e521b4c9ec5f28c1956085f1e6ebcfdfa315601a270b4d5da27,1
+GPT-5.6 Terra,eds-area-maps,1,1,submitted,gpt-api.json,f09e9cb0bf7ec331974c37600065f42dd04497c9c0a50deefd6982a87976e484,1
+GPT-5.6 Terra,eds-area-maps,2,0,unsubmitted,gpt-api.json,9194b696d0fe06fe74afab6f741ebf3998db41db5ed6bb17627047ec1c1e34fe,1
+GPT-5.6 Terra,eds-area-maps,3,0,unsubmitted,gpt-api.json,99c21c2993a58bc19bbe9a02caaeda2692ba1ca5f357b5c71ce1f6b948d60897,1
+GPT-5.6 Terra,sem-scan,1,0,unsubmitted,gpt-api.json,173adb0903a20061e401d790e49377554c7392bfb9051e935fa1674a896d4310,1
+GPT-5.6 Terra,sem-scan,2,0,unsubmitted,gpt-api.json,d644c4cc2fbe158ad35bb272421f56c757b7648346ca618ce3af2d78975d7b2b,1
+GPT-5.6 Terra,sem-scan,3,0,unsubmitted,gpt-api.json,41404d92d67ccefd244c53db3cb0523d58feaa0872963c90895c137ae777e8a3,1
+GPT-5.6 Terra,xrd-scan,1,0,unsubmitted,gpt-api.json,26959f04b43bf2b5ba24a883f6c4df9108f4c88455b2c9a580ac0a8e0a4027fb,1
+GPT-5.6 Terra,xrd-scan,2,0,unsubmitted,gpt-api.json,1123d4e773d06e54981e9f4cd5985c28a42cdaa65e7dae451655a45ab87ccdb3,1
+GPT-5.6 Terra,xrd-scan,3,0,unsubmitted,gpt-api.json,8a6d2394d3a18bba8654cd71cd7675bd2ae8ef6acd1a38f341a78c87b06a0aae,1
+GPT-6.3 Astra,eds-point,1,1,submitted,gpt-api.json,1af3c7246344827549616b872953a1ba90bb3198b915a503faed67899fcd057c,1
+GPT-6.3 Astra,eds-point,2,1,submitted,gpt-api.json,e709a11d5c7e65b2a8882c4b27e2e5354fe8f9b7da1de110b7df8d4292c0450e,1
+GPT-6.3 Astra,eds-point,3,1,submitted,gpt-api.json,6680ae7c193c5db9a342542a2dd9f5ce8a6dabdcdc46578a2882e1d709e5e53c,1
+GPT-6.3 Astra,eds-area-maps,1,1,submitted,gpt-api.json,befeb810e6bf494886e8507c391eaa26c1898e73a7a9ed2fbbb5348267ffa669,1
+GPT-6.3 Astra,eds-area-maps,2,1,submitted,gpt-api.json,af7ca498440eeb9a2db1ebd1dd3ff42686e342d2188cd4e1215a2feb74dbb042,1
+GPT-6.3 Astra,eds-area-maps,3,1,submitted,gpt-api.json,65c6d8e8969648c03e1b171faf9d091bac69a0f29e9f1298d9cd40430f5de77d,1
+GPT-6.3 Astra,sem-scan,1,1,submitted,gpt-api.json,3e767c3a06b1cda4a19962792c7d5fe929499ab226f6eb9eda562d30d16b015c,1
+GPT-6.3 Astra,sem-scan,2,0,unsubmitted,gpt-api.json,d5285e40649b6c9252b49a468ee313a7d1f291e44c0b664197091c16767c9dd6,1
+GPT-6.3 Astra,sem-scan,3,0,unsubmitted,gpt-api.json,3475b2133b142f897f29f0842ef9ab704e5aede2dfe88156e7b3a09cee46e60b,1
+GPT-6.3 Astra,xrd-scan,1,0,submitted,gpt-api.json,e212e623050a5753fd9bbf54f7319e66700391412947d8d578e965497a90bbe6,1
+GPT-6.3 Astra,xrd-scan,2,0,submitted,gpt-api.json,e0c5e55229fd9957b9e45f3c67c9bf2a037178ea87436ef03374e71fba52a8c1,1
+GPT-6.3 Astra,xrd-scan,3,0,submitted,gpt-api.json,19db07bf85974215de19420e019c158fddfe1ceddb66cfa520e2434d41eccff7,1
+Skydive,eds-point,1,1,submitted,results.json,20261218T175510-eds-point-r1-21ad23,1
+Skydive,eds-point,2,1,submitted,results.json,20261218T175522-eds-point-r2-776514,1
+Skydive,eds-point,3,1,submitted,results.json,20261218T175536-eds-point-r3-7ebd98,1
+Skydive,eds-area-maps,1,1,submitted,results.json,20261218T175549-eds-area-maps-r1-274592,1
+Skydive,eds-area-maps,2,1,submitted,results.json,20261218T175611-eds-area-maps-r2-e12ec3,1
+Skydive,eds-area-maps,3,1,submitted,results.json,20261218T175632-eds-area-maps-r3-1746b7,1
+Skydive,sem-scan,1,0,submitted,results.json,20261218T175653-sem-scan-r1-57e693,1
+Skydive,sem-scan,2,0,submitted,results.json,20261218T175729-sem-scan-r2-0e855b,1
+Skydive,sem-scan,3,0,submitted,results.json,20261218T175751-sem-scan-r3-c06a3e,1
+Skydive,xrd-scan,1,0,submitted,results.json,20261218T175817-xrd-scan-r1-199681,1
+Skydive,xrd-scan,2,0,submitted,results.json,20261218T175848-xrd-scan-r2-f19555,1
+Skydive,xrd-scan,3,0,submitted,results.json,20261218T175923-xrd-scan-r3-6438ca,1

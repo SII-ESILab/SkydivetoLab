@@ -1,0 +1,1 @@
+Complete the reagent bottle pickup task on this browser page. Use only its visible controls. The goal is to lift the green reagent bottle more than 100 mm, then click Submit run. Observe the scene after each robot skill. Do not navigate away or start another run. Stop when the task result says Task passed. Do not open developer tools, terminals, source files or APIs.

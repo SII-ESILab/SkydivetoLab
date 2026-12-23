@@ -1,0 +1,69 @@
+{
+  "schema": "skydivetolab.evaluator-continuation.v1",
+  "created_at": "2026-12-19T05:26:19.111902+00:00",
+  "master_plan_sha256": "7ae39397d47989501118fd345a4144e28164b45d96c69abaf1a89a52720dfdac",
+  "allow_remaining_unattempted_only": true,
+  "no_whole_trial_retries": true,
+  "continuation_script_sha256": "67add34ec1c0423591ab40ce70db615229f1034eb144dad0e1abf9401e748eef",
+  "prior_attempts": [
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-direct-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 701
+      },
+      "attempt_id": "20261219T051254-serial-flex-r1-00b536",
+      "manifest_sha256": "ee01cb1a05dfd0ab46e38a3a90118e6043f85190b3d08da7b01d4d6c96916040",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-sol",
+        "seed": 701
+      },
+      "attempt_id": "20261219T051744-serial-flex-r1-04aecb",
+      "manifest_sha256": "a3a42dbbafbea1b295f97af955c28989e85ef37ba5a73a2411dfe44db2e3a7ac",
+      "status": "submitted",
+      "outcome_remains_unknown": null
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-flex-plan-act-cli-20261219-v1",
+        "task": "serial-flex",
+        "model": "gpt-5.6-terra",
+        "seed": 701
+      },
+      "attempt_id": "20261219T052322-serial-flex-r1-c87e3d",
+      "manifest_sha256": "2cd9f8d02c3b067225ec04f27d83b8e47e27823a0be7de15bde6dca7610c15cc",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    }
+  ],
+  "decision": "Preserve Terra/planner/701 as an unknown infrastructure outcome without retry. Continue only the nine untouched master cells in their original order and unchanged settings; stop again on infrastructure.",
+  "diagnosis": {
+    "error_kind": "request_timeout",
+    "per_request_limit_s": 40,
+    "observed_agent_wall_s": 40.178,
+    "reserved_planner_requests": 1,
+    "completed_policy_responses": 0,
+    "worker_requests": 0,
+    "dispatched_ui_actions": 0,
+    "scientific_outcome": null,
+    "protocol_observation": "CLI initialization and turn start returned; last retained item was reasoning started, without a completed assistant message. No HTTP status returned.",
+    "video_observation": "Original video ending inspected: initial task with zero lab actions and simulation time, translation popup visible. Popup is not established as timeout cause.",
+    "root_cause": "Unknown; no credentials, access, browser translation, timeout, model or budget settings changed.",
+    "usage": "Unknown for incomplete call; not zero."
+  },
+  "evaluated_implementation_commit": "8ab1d749c88a0592522d329786263f2c28d5645d",
+  "implementation_and_controls_unchanged": true,
+  "coverage_before_continuation": {
+    "attempted": 3,
+    "submitted": 2,
+    "infrastructure_unknown": 1,
+    "remaining_untouched": 9
+  }
+}

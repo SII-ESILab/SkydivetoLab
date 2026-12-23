@@ -1,0 +1,1 @@
+Use the start-angle control before scanning. If the start angle is already at the minimum of 5 degrees, click its Decrease arrow once.

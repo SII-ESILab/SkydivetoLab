@@ -1,0 +1,67 @@
+{
+  "schema": "skydivetolab.frozen-resource-library.v1",
+  "library_kind": "upstream_constructed",
+  "upstream_commit": "5abfe956dcc7030556896d21f0c3a26442fb0e4b",
+  "upstream_run_id": "run_e152b4b3fc354d6c91ce",
+  "software_name": "LabOSBench-XRD",
+  "target_version": "1ce7e1b",
+  "source_sha256": "6de9839656d129b77a7da49b4a8e8cb645ddf5bb65a3adde27a54839b3768072",
+  "construction_model_requested": "gpt-5.6-sol",
+  "construction_transport": "official-cli-structured-text-function-adaptation",
+  "construction_budget": {
+    "schema": "skydivetolab.cli-construction-transport.v1",
+    "transport": "official-cli-structured-text-function-adaptation",
+    "max_requests": 60,
+    "forwarded_attempts": 13,
+    "max_input_bytes": 131072,
+    "max_return_chars_after_generation": 16384,
+    "max_wall_s": 1800,
+    "request_timeout_s": 60,
+    "max_output_tokens": null,
+    "dollar_cap": null,
+    "exact_input_token_cap": null,
+    "generation_output_cap": null,
+    "request_count_scope": "Forwarded construction HTTP requests / CLI turns; hidden internal CLI transport retries are not enumerated"
+  },
+  "construction_smoke_with_reduced_candidates": true,
+  "execution_guided_evolution": false,
+  "full_method_reproduction": false,
+  "review_sha256": "9218d34a1ccc7e0e6aa9f88ba40c6e25239e499d7376272e565325c39d4e1c51",
+  "artifact_bindings": {
+    "construction_manifest_sha256": "afdaefa0b3379e22f3f4377e1d0d9f0b0fa6b64b07ddb0ebd4fe5161142fbeac",
+    "upstream_result_sha256": "4d20d8c48c34bd3103e49f50d58ab6f0b8c8c39fe6a308b77d271a4b41c2a51d",
+    "upstream_manifest_sha256": "0292f74a1136e4cb730ecb602a1ac48785f8fd8cabcc19a8ab355eb2eb407fba",
+    "upstream_audit_sha256": "75a66e9e4a080e957f3706212444d4358661cd161a0a79118a237bfeb125a043"
+  },
+  "review_assertion_scope": "Evaluator source/separation review; hashes and flags do not prove semantic correctness or adversarial security.",
+  "lookup_settings": {
+    "algorithm": "local lexical overlap with inverse-document-frequency weighting",
+    "search_results": 5,
+    "read_chars": 6000,
+    "max_lookups": 12,
+    "catalog_chars": 8000
+  },
+  "entries": [
+    {
+      "id": "labosbench-xrd-skill-run-and-compare-xrd-scans",
+      "kind": "skill",
+      "source_id": "SK1",
+      "title": "Run and compare XRD scans",
+      "description": "Use when scanning specimens and capturing diffractograms under different settings.",
+      "entry": "---\nname: \"labosbench-xrd-skill-run-and-compare-xrd-scans\"\ndescription: \"Use when scanning specimens and capturing diffractograms under different settings.\"\n---\n\n# Run and compare XRD scans\n\n## Description\n\nUse when scanning specimens and capturing diffractograms under different settings.\n\n## Applicability\n\nLabOSBench-XRD in a browser, target version 1ce7e1b.\n\n## Preconditions\n\nA specimen is available to insert.\n\n## Procedure\n\n1. Open the doors, insert the specimen, and close the doors.\n2. Turn the X-ray tube on from stand-by mode, watching the kV and mA increase as the power turns on.\n3. Choose the start angle and end angle, then choose the step size when ready.\n4. Choose the scan rate.\n5. Start the scan.\n6. Vary the settings and capture the diffractograms to record their effects; when ready, explore other specimens.\n",
+      "entry_sha256": "8db9cbc06ba3d3b0acec6e653960be41a604560bd95d324ea183b617500a5a12",
+      "evidence_ids": [
+        "E2"
+      ]
+    }
+  ],
+  "construction_implementation_sha256": {
+    "scripts/run_sciencecua_cli_construction.py": "9e935668da1eb127ba668097cdff10273d90d393ad627848c5571a6569a0e7fd",
+    "scripts/sciencecua_cli_transport.py": "80ec6f45d3104e5bee5d8bda834f1550871b88195f12de457a35bdd154635a0a",
+    "scripts/eval_codex_session.py": "c318100e06cee3d0ecdf7361fc2937686d09f4037e5864cd9676731e3d11dd43",
+    "scripts/run_instrument_trial.py": "1cdbcf360f6f05e436d87e8f8775a5c7b5bdcd8c2909127e7bdace65aabdc85f"
+  },
+  "construction_cli_binary_sha256": "a96f944d1a596dbfb7fdd84f482be5c50e34b04bb371126840d873e4ebf26902",
+  "construction_inference_semantics": "Full upstream message/tool history serialized as task data into one fresh ephemeral text-only CLI conversation per HTTP request; structured function proposals are returned, never executed by relay.",
+  "library_sha256": "5f29d101f0b1768e59ef9e6bb5cc038f4e1ee4d8f3094708ec10d65cf20da9ad"
+}

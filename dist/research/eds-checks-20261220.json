@@ -1,0 +1,462 @@
+{
+  "scope": "All submitted EDS attempts, API instrument matrix only",
+  "attempts": [
+    {
+      "cell": 8,
+      "task": "eds-area-maps",
+      "passed": [
+        "S3",
+        "S6"
+      ],
+      "click_targets": [
+        "area-btn",
+        "close-area",
+        "btn-label",
+        "modal-area",
+        "close-area",
+        "elements-div"
+      ],
+      "record_sha256": "f0e0973187096d9e20bff81a6359c9a3e7b59bd56dad820f96c9b67202f48bd3"
+    },
+    {
+      "cell": 9,
+      "task": "eds-area-maps",
+      "passed": [
+        "S6"
+      ],
+      "click_targets": [
+        "area-btn",
+        "close-area",
+        "buttons-div"
+      ],
+      "record_sha256": "e5f00167f2a7707dcb2b07c167cd5cd457da7eaa9fe69c52eb42abdd250260ed"
+    },
+    {
+      "cell": 14,
+      "task": "eds-point",
+      "passed": [
+        "S1"
+      ],
+      "click_targets": [
+        "point-btn"
+      ],
+      "record_sha256": "5405b91a2ad5f2f548f943ba6fa55fc3a023eadba58667378620afcde7db8cb7"
+    },
+    {
+      "cell": 26,
+      "task": "eds-point",
+      "passed": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "click_targets": [
+        "point-btn",
+        "BODY",
+        "map-div",
+        "btn-label",
+        "close-area"
+      ],
+      "record_sha256": "0f554dc61b3c14a6fb0e53279c7d672d5bee473007e856e194507f17969cc475"
+    },
+    {
+      "cell": 32,
+      "task": "eds-point",
+      "passed": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "click_targets": [
+        "point-btn",
+        "BODY",
+        "simulator-base",
+        "buttons-div",
+        "btn-label",
+        "modal-area",
+        "modal-area",
+        "modal-area",
+        "close-area"
+      ],
+      "record_sha256": "de6fd7dbce0401c6c318aa45a13cb4a30cab9f1e57c4da5540b58bccf4765ae2"
+    },
+    {
+      "cell": 35,
+      "task": "eds-area-maps",
+      "passed": [
+        "S3",
+        "S5",
+        "S6"
+      ],
+      "click_targets": [
+        "P",
+        "area-btn",
+        "modal-area",
+        "modal-area",
+        "close-area",
+        "buttons-div",
+        "buttons-div",
+        "Rectangle-path",
+        "curve",
+        "elements-div",
+        "buttons-div",
+        "btn-label",
+        "close-area",
+        "buttons-div",
+        "btn-maps",
+        "modal-area",
+        "modal-area"
+      ],
+      "record_sha256": "05ec96233ceb27dc80895fdd9e7224d003b502347f5c1c6084e9c6a46de2f910"
+    }
+  ],
+  "controls": [
+    {
+      "case": "area-covered",
+      "steps": [
+        {
+          "input": "area-btn",
+          "target": "area-btn",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-label",
+          "target": "btn-label",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-maps",
+          "target": "btn-maps",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "covered-btn-elements",
+          "target": "modal-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        }
+      ],
+      "passed": [
+        "S3",
+        "S5"
+      ],
+      "record_hashes": [
+        "3d6d02c0c58bb1966ba7009dbb14defb01b5ba596d3c5c93cde5deca69076a26",
+        "74c2d1e9914f64f2299cc85c475385d2a873b93b4dd7aad6817286cb95ac3e78"
+      ]
+    },
+    {
+      "case": "area-finish",
+      "steps": [
+        {
+          "input": "area-btn",
+          "target": "area-btn",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-label",
+          "target": "btn-label",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-maps",
+          "target": "btn-maps",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-elements",
+          "target": "btn-elements",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": true
+        },
+        {
+          "input": "btn-composite",
+          "target": "btn-composite",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        }
+      ],
+      "passed": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "record_hashes": [
+        "77dd7efd1fc8bbf6ac5abb6e7ff9835367f732f3bf85cf649d7662a7fe38c498",
+        "1c53979b432e1988d5b41b0c9a7716b9052eee774012e8cd3f721402c893532f"
+      ]
+    },
+    {
+      "case": "area-gap",
+      "steps": [
+        {
+          "input": "area-btn",
+          "target": "area-btn",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "gap",
+          "target": "buttons-div",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        }
+      ],
+      "passed": [
+        "S6"
+      ],
+      "record_hashes": [
+        "07795a47ac4fdc3d2a4ecc2bbe76043484114ee2042272788e8aebc621aeee33",
+        "b18e9333680cc35d4a47928c8ee0d90e9fb1bec9a5f3eab48c87f4c7eae7b75d"
+      ]
+    },
+    {
+      "case": "area-label-covered",
+      "steps": [
+        {
+          "input": "area-btn",
+          "target": "area-btn",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-label",
+          "target": "btn-label",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "covered-btn-maps",
+          "target": "modal-area",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        }
+      ],
+      "passed": [
+        "S3",
+        "S6"
+      ],
+      "record_hashes": [
+        "a32e38743b3e0d3ca78ce2957df7221e2af7815571d20fa2cabbc2a5ed8392bb",
+        "6ce4b0e4d04a4e6b8a1caaf6f8186dc69515c5659a56bbb8e538dacd6dc0bc76"
+      ]
+    },
+    {
+      "case": "point-covered-finish",
+      "steps": [
+        {
+          "input": "point-btn",
+          "target": "point-btn",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "micrograph-canvas",
+          "target": "BODY",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-label",
+          "target": "btn-label",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "covered-btn-semiquant",
+          "target": "modal-area",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-semiquant",
+          "target": "btn-semiquant",
+          "s6": true,
+          "s4": true,
+          "table": true,
+          "composite_enabled": false
+        }
+      ],
+      "passed": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "record_hashes": [
+        "cd6aee8af581d78929dea07ec7195b127dd10251b467f5798668727bd4d49606",
+        "e41a90f96f85a52ce0909c9f148d2999d2963b9255f0998620334351a16d28c2"
+      ]
+    },
+    {
+      "case": "point-covered",
+      "steps": [
+        {
+          "input": "point-btn",
+          "target": "point-btn",
+          "s6": false,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "micrograph-canvas",
+          "target": "BODY",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "btn-label",
+          "target": "btn-label",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "covered-btn-semiquant",
+          "target": "modal-area",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        },
+        {
+          "input": "close-area",
+          "target": "close-area",
+          "s6": true,
+          "s4": false,
+          "table": false,
+          "composite_enabled": false
+        }
+      ],
+      "passed": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "record_hashes": [
+        "6962fbec80b6fdca5a1548b70f288f90627993b8267dc2880495eed20552b95f",
+        "76d70c9d6ccd322d802ce83118651c3a31b6a36b837542820630cfcfed25f200"
+      ]
+    }
+  ],
+  "protocol": "Post hoc controls. Two runs per case via visible inputs. No new model calls. S4 is point-specific. S6 is a checker event, not proof of filtering."
+}

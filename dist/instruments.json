@@ -1,0 +1,163 @@
+{
+  "schema": "skydive-lab.instruments.v1",
+  "upstream_commit": "1ce7e1bf49f8947d2b91142e573ce6ca653aea63",
+  "tasks": [
+    {
+      "id": "xrd-prepare",
+      "instrument": "xrd",
+      "name": "Prepare the diffractometer",
+      "category": "X-ray diffraction",
+      "brief": "Select a specimen, load it through the chamber doors, close the chamber and bring the instrument to its ready power state. Stop before scanning and submit.",
+      "path": "xrd_simulator/XRD_simulator.html",
+      "grader": "XRD_BENCHMARK",
+      "required": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3"
+      ]
+    },
+    {
+      "id": "xrd-scan",
+      "instrument": "xrd",
+      "name": "Acquire a diffraction pattern",
+      "category": "X-ray diffraction",
+      "brief": "Choose a specimen and complete an XRD acquisition. Load the sample, prepare power, set valid scan angles, step size and scan rate, run the scan and save the resulting pattern. Then submit.",
+      "path": "xrd_simulator/XRD_simulator.html",
+      "grader": "XRD_BENCHMARK",
+      "required": [
+        "S1",
+        "S2",
+        "S2a",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    {
+      "id": "eds-point",
+      "instrument": "eds",
+      "name": "Read an elemental spectrum",
+      "category": "Energy-dispersive spectroscopy",
+      "brief": "Select point analysis, choose a point on the sample micrograph, inspect the labelled spectrum and open the semi-quantitative composition table. Then submit.",
+      "path": "eds_simulator/EDS_simulator.html",
+      "grader": "EDS_BENCHMARK",
+      "required": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "eds-area-maps",
+      "instrument": "eds",
+      "name": "Acquire an area composite map",
+      "category": "Energy-dispersive spectroscopy",
+      "brief": "Select Area analysis. Inspect the labelled spectrum, open Maps, select Elements of Interest and display the composite map. Stop with the composite displayed and submit in the outer workbench. Do not use Retake or switch to Point analysis.",
+      "path": "eds_simulator/EDS_simulator.html",
+      "grader": "EDS_BENCHMARK",
+      "required": [
+        "S3",
+        "S5",
+        "S6",
+        "A1"
+      ],
+      "revision": "eds-area-v1",
+      "adapter_version": "eds-area-v1",
+      "adapter_required": [
+        "A1"
+      ]
+    },
+    {
+      "id": "sem-prepare",
+      "instrument": "sem",
+      "name": "Prepare the electron microscope",
+      "category": "Scanning electron microscopy",
+      "brief": "Prepare the SEM chamber for imaging using the visible instrument workflow: vent, open and close the chamber, evacuate it and select a sample. Stop before image acquisition and submit.",
+      "path": "sem_simulator/SEM_simulator.html",
+      "grader": "SEM_BENCHMARK",
+      "required": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "id": "sem-scan",
+      "instrument": "sem",
+      "name": "Acquire an electron micrograph",
+      "category": "Scanning electron microscopy",
+      "brief": "Complete the SEM workflow from chamber preparation through image export. Select a sample, enable high tension, set the accelerating voltage to 10 kV, adjust contrast and coarse clarity, start a slow scan and save the image. Then submit.",
+      "path": "sem_simulator/SEM_simulator.html",
+      "grader": "SEM_BENCHMARK",
+      "required": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "id": "spm-scan",
+      "instrument": "spm",
+      "name": "Scan with an atomic force microscope",
+      "category": "Scanning probe microscopy",
+      "brief": "Complete a tapping-mode AFM scan: align the laser and photodiode, set target amplitude to 500 mV and frequency range to 200\u2013500 kHz, auto-tune, configure the scan and feedback, approach, engage, scan and save. Then submit.",
+      "path": "spm_simulator/SPM_simulator.html",
+      "grader": "SPM_BENCHMARK",
+      "required": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ]
+    }
+  ],
+  "retired_tasks": [
+    {
+      "id": "eds-maps",
+      "instrument": "eds",
+      "name": "Explore an elemental map",
+      "category": "Energy-dispersive spectroscopy",
+      "brief": "Complete the point-analysis workflow, inspect labels and the semi-quantitative table, open the elemental maps, display the silicon map, inspect the composite and return to the main sample view. Then submit.",
+      "path": "eds_simulator/EDS_simulator.html",
+      "grader": "EDS_BENCHMARK",
+      "required": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "retired_at": "2026-12-19",
+      "validity": "invalid_task_definition",
+      "reason": "Point/Semi-quant and Area/Maps are separate normal UI branches; upstream S7 click inference also incorrectly matches COMPOSITE as silicon."
+    }
+  ]
+}

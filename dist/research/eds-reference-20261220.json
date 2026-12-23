@@ -1,0 +1,2450 @@
+[
+ {
+  "block": 1,
+  "site": 1,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "6018bde0b1485dfd73d2d44a8859d1fbedefe0ebdae1f892655927c290471f52",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 5,
+  "pause": 0,
+  "elapsed": 6675.3,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     758,
+     332
+    ],
+    "color": "fe010f",
+    "pixel": [
+     903,
+     631
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ]
+  ],
+  "pixels": [
+   0,
+   3424,
+   3424,
+   0
+  ],
+  "reference": "6dd491b8b05e0e17caea6628f13c8ba8a61973d8fc0d3f03e7dc6943096c2f80"
+ },
+ {
+  "block": 1,
+  "site": 10,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "83a051b1093f04381fcc2d18535286155c6ef893bc170a06db38864d9ed3c64f",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 18,
+  "pause": 0,
+  "elapsed": 6701.9,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     861,
+     310
+    ],
+    "color": "fe010f",
+    "pixel": [
+     910,
+     633
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ]
+  ],
+  "pixels": [
+   0,
+   4460,
+   4460,
+   0
+  ],
+  "reference": "4e1428a0200423a6c5c05dfd09d0bbee93b87a083dcd3d452178318d37f5d0f5"
+ },
+ {
+  "block": 1,
+  "site": 11,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "0197858f757a88c6b3ba4662d39174814953f1e6bba8df6b856c0e2ac66291a2",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 16,
+  "pause": 0,
+  "elapsed": 6673.3,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     853,
+     302
+    ],
+    "color": "fe0040",
+    "pixel": [
+     892,
+     616
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2"
+   ]
+  ],
+  "pixels": [
+   0,
+   0,
+   4460,
+   4460
+  ],
+  "reference": "58685f25cdf4dec5cc21f69483ba70f5343e7adab4b332ae655efc6da1fee59f"
+ },
+ {
+  "block": 1,
+  "site": 12,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "a13801bfdb40ddba7ba1e244344d194a970b0430a9a53b877088bbbb608e3239",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 13,
+  "pause": 0,
+  "elapsed": 6738,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2"
+   ]
+  ],
+  "pixels": [
+   4460,
+   0,
+   4460,
+   0
+  ],
+  "reference": "e1a5f4b45859475d3c26950a8f7c57c5efb20149b0e944abbd301adad2e36118"
+ },
+ {
+  "block": 1,
+  "site": 2,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "d32722d8a40b7d51c211b8c65228be34bf2d0d5a4e2df0ef67d4b48c7033f543",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 6,
+  "pause": 0,
+  "elapsed": 6681.2,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     757,
+     332
+    ],
+    "color": "fe010f",
+    "pixel": [
+     900,
+     631
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ]
+  ],
+  "pixels": [
+   0,
+   3424,
+   3424,
+   0
+  ],
+  "reference": "d48b8befc5484de09c4b564e69ca29d6b72ca77824f4d2cbe64b4ab5c604eaaf"
+ },
+ {
+  "block": 1,
+  "site": 3,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "8151067625b7179b162f0b06ec83246daa3b5fdd4912e79737118bb4e8a4f958",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 4,
+  "pause": 0,
+  "elapsed": 6655.2,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     763,
+     312
+    ],
+    "color": "c72fc7",
+    "pixel": [
+     915,
+     582
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b"
+   ]
+  ],
+  "pixels": [
+   0,
+   0,
+   3424,
+   3424
+  ],
+  "reference": "2d5c135675b167cb314edcb42f5cd581be8eff010d1606a5b0ba3c8348a56230"
+ },
+ {
+  "block": 1,
+  "site": 4,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "89ff1ab9b45257dead56d0c4fde269e9fbc66f196e76951f9af443c920b0ffbb",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 1,
+  "pause": 0,
+  "elapsed": 6674.4,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b"
+   ]
+  ],
+  "pixels": [
+   3424,
+   0,
+   3424,
+   0
+  ],
+  "reference": "a3c7b86e30c76c419711afe4fd4a3f003b234ab9a00975a1b4821c3cefb46ffe"
+ },
+ {
+  "block": 1,
+  "site": 5,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "dc7170d559cc608d00ab707e8baea6e6c77517fd7975a570b3344389c3cf8c04",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 11,
+  "pause": 0,
+  "elapsed": 6647.1,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     709,
+     359
+    ],
+    "color": "fe010f",
+    "pixel": [
+     964,
+     632
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ]
+  ],
+  "pixels": [
+   0,
+   3820,
+   3820,
+   0
+  ],
+  "reference": "d689e4c22f8fd28c61b3ae35d2c30efd4087a0e3cf024d2d44d0602920040f1a"
+ },
+ {
+  "block": 1,
+  "site": 6,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "f27859fae62338a5b494362edc4c21e410a84aceafe6e182eb7f1928179af23c",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 12,
+  "pause": 0,
+  "elapsed": 6658.9,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     710,
+     359
+    ],
+    "color": "fe010f",
+    "pixel": [
+     967,
+     632
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ]
+  ],
+  "pixels": [
+   0,
+   3820,
+   3820,
+   0
+  ],
+  "reference": "aa667cb7a1d92c20a899ca8c3ed258170f3bfd6c79758ab446fe9f708a87b97f"
+ },
+ {
+  "block": 1,
+  "site": 7,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "f2ec33402c0a7e7f450f89f4e0376f96227770bdae537e24401627a52e444f09",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 10,
+  "pause": 0,
+  "elapsed": 6668.2,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     710,
+     358
+    ],
+    "color": "fe0027",
+    "pixel": [
+     967,
+     629
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf"
+   ]
+  ],
+  "pixels": [
+   0,
+   0,
+   3820,
+   3820
+  ],
+  "reference": "807978a17aa40ce3a23b74acc2699154b5978f3f1722c785f394cd7ca8ab227b"
+ },
+ {
+  "block": 1,
+  "site": 8,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "0b23c25bfcd4a7983e30b5d29d7fbf2cd463986748bd04504a1236998b2f9271",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 7,
+  "pause": 0,
+  "elapsed": 6651.8,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf"
+   ]
+  ],
+  "pixels": [
+   3820,
+   0,
+   3820,
+   0
+  ],
+  "reference": "32b987f4b8057864d362437d9700c71f5fbbafe6a379d470427d75aa62356da6"
+ },
+ {
+  "block": 1,
+  "site": 9,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "954a34a73ec01fe400090c29f8025c8d0006c2dd766e0dd5308826b792a6f01d",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 17,
+  "pause": 0,
+  "elapsed": 6663.7,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     860,
+     310
+    ],
+    "color": "fe010f",
+    "pixel": [
+     908,
+     633
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ]
+  ],
+  "pixels": [
+   0,
+   4460,
+   4460,
+   0
+  ],
+  "reference": "440bc6dbcaf33ffde0e87fc264c8680222bfc3f9663675600298634f3768c0f5"
+ },
+ {
+  "block": 2,
+  "site": 1,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "998a5aafb584a15bd1b89705f7e36612a59dc4ae19241d50ac6a189f19483e8e",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 5,
+  "pause": 0,
+  "elapsed": 6662.5,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     758,
+     332
+    ],
+    "color": "fe010f",
+    "pixel": [
+     903,
+     631
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ]
+  ],
+  "pixels": [
+   0,
+   3424,
+   3424,
+   0
+  ],
+  "reference": "bee34d12a76d79a726d76f2348865b2d6f0021c816e85ae117363a7e296252d1"
+ },
+ {
+  "block": 2,
+  "site": 10,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "5fe1c8372d547bf395ec0d49f72193dbedb4b76bae8477a6832fc171c3253cb9",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 18,
+  "pause": 0,
+  "elapsed": 6692.8,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     861,
+     310
+    ],
+    "color": "fe010f",
+    "pixel": [
+     910,
+     633
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ]
+  ],
+  "pixels": [
+   0,
+   4460,
+   4460,
+   0
+  ],
+  "reference": "9b73d912be08a8ba6e0d4841e050064e7a0bce287956c84ebdef12d7d7a06fab"
+ },
+ {
+  "block": 2,
+  "site": 11,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "e3d8c89250c254b526f5fc96c3b0e463eac75b537e5b032d89a3fa2863efef52",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 16,
+  "pause": 0,
+  "elapsed": 6674.0,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     853,
+     302
+    ],
+    "color": "fe0040",
+    "pixel": [
+     892,
+     616
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2"
+   ]
+  ],
+  "pixels": [
+   0,
+   0,
+   4460,
+   4460
+  ],
+  "reference": "1fe44441e88baa37e171a44f92efd9f57a1588f29d3899fa23ff084bb4d1a322"
+ },
+ {
+  "block": 2,
+  "site": 12,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "986154daef051b86ee621175c1eda4b1b59b3bd7d4b25ff4056fe7df42a41aba",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 13,
+  "pause": 0,
+  "elapsed": 6689.4,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2"
+   ]
+  ],
+  "pixels": [
+   4460,
+   0,
+   4460,
+   0
+  ],
+  "reference": "20c28cba1f7bd8144a586e5d27f207f596669119b66df802d5319159ce7bf829"
+ },
+ {
+  "block": 2,
+  "site": 2,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "072f18b03b12cd7f6c28619025c7fdd1a4dd429aaab0dc1df73a37f5778e4e2d",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 6,
+  "pause": 0,
+  "elapsed": 6654.8,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     757,
+     332
+    ],
+    "color": "fe010f",
+    "pixel": [
+     900,
+     631
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ]
+  ],
+  "pixels": [
+   0,
+   3424,
+   3424,
+   0
+  ],
+  "reference": "5363d7e07e096b827241436a9da54acdee833865f3e25b6d5112a0c6ee0e23ba"
+ },
+ {
+  "block": 2,
+  "site": 3,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "7b42d1fe00e5866d1221b30db8007a3a3afd2b1ba6992074866dec6e8c1313e1",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 4,
+  "pause": 0,
+  "elapsed": 6690.8,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     763,
+     312
+    ],
+    "color": "c72fc7",
+    "pixel": [
+     915,
+     582
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b"
+   ]
+  ],
+  "pixels": [
+   0,
+   0,
+   3424,
+   3424
+  ],
+  "reference": "1ecef6d498923c741e00903dc8db6ab7bc1a43e7d2f00adac33601c19e72393e"
+ },
+ {
+  "block": 2,
+  "site": 4,
+  "screen": "2e65fe600032cb98aebb4f0ab686c10f5a45b92b08f99dfeb98e341c743c5756",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "b9051410d0d60c455de06390c56950cc53ca682edf1f6637a119e60cd5028162",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 1,
+  "second": 1,
+  "pause": 0,
+  "elapsed": 6656.9,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     767,
+     327
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     925,
+     619
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   }
+  ],
+  "width": 1280,
+  "crop": [
+   118,
+   502,
+   410,
+   746
+  ],
+  "hashes": [
+   [
+    "397e574580fa78cadea81f27e2b70bc5e7433fc406b739cda55c4d79a8fb36d2",
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b"
+   ],
+   [
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b",
+    "5e8424237bf118437f640820cb838bd28f90c023e2a8200ac91ed0b593a5413b"
+   ]
+  ],
+  "pixels": [
+   3424,
+   0,
+   3424,
+   0
+  ],
+  "reference": "8b4c4a988db4c81307a634060ce4edcd6974cb98fbfadbd13164581bcae28cfc"
+ },
+ {
+  "block": 2,
+  "site": 5,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "9e85f8c88d6a240a500b1aef29ca684272f35ac0dec268a91fdc2411770aa1dd",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 11,
+  "pause": 0,
+  "elapsed": 6642.0,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     709,
+     359
+    ],
+    "color": "fe010f",
+    "pixel": [
+     964,
+     632
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ]
+  ],
+  "pixels": [
+   0,
+   3820,
+   3820,
+   0
+  ],
+  "reference": "77da9fe24f0ddc454119aa2609667db8d0fb9f418891ce17d82e1ed0d0c01e54"
+ },
+ {
+  "block": 2,
+  "site": 6,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "0e38c324ee471aecb318bd4f9b1de3496f2603405ba12f4f101ae9ba6beba860",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 12,
+  "pause": 0,
+  "elapsed": 6680.5,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     710,
+     359
+    ],
+    "color": "fe010f",
+    "pixel": [
+     967,
+     632
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ]
+  ],
+  "pixels": [
+   0,
+   3820,
+   3820,
+   0
+  ],
+  "reference": "ed894e5dbe36f1876824d494e64e11e4b6ed76bd60fe866ff7b9ab559add2c08"
+ },
+ {
+  "block": 2,
+  "site": 7,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "97b0594b2cb2e084b6a42be2145c1aa82c4ba1a025434fe6268122a985e890d0",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 10,
+  "pause": 0,
+  "elapsed": 6652.8,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     710,
+     358
+    ],
+    "color": "fe0027",
+    "pixel": [
+     967,
+     629
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf"
+   ]
+  ],
+  "pixels": [
+   0,
+   0,
+   3820,
+   3820
+  ],
+  "reference": "6828f09a86b0d2c62d66809352bdc738c20e9c821d10217e9c6fd335ecd0972e"
+ },
+ {
+  "block": 2,
+  "site": 8,
+  "screen": "fc2ddfd3552174f0a63120975ede5dbac97622fd221f1fa26311d66a07b4e8e6",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "893d0c1cdfbbb50d78cbadf23640361765699e6894b384045da1ec06272517ba",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 7,
+  "second": 7,
+  "pause": 0,
+  "elapsed": 6625.5,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     754,
+     355
+    ],
+    "color": "00ddfe",
+    "pixel": [
+     1085,
+     621
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   },
+   {
+    "name": "7",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "bf06862adac22adccc36575b00eb250ad611bd55dcc8b23815cba9136203a254",
+    "labels_sha256": "8e365ce93e0d729a90e552064d21e3a6bac411f4aa2df788b7a12f7a391d002f"
+   }
+  ],
+  "width": 1024,
+  "crop": [
+   40,
+   482,
+   310,
+   706
+  ],
+  "hashes": [
+   [
+    "f0b60abcd03d7634fd62f877c3ddf2ae3bde1adaaf0b839075027e6c6e2dd8ad",
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf"
+   ],
+   [
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf",
+    "eaa8bb9853c1ad7a6e8785001f9e6509165ef0f59e0ca7bcaf781248618b8bcf"
+   ]
+  ],
+  "pixels": [
+   3820,
+   0,
+   3820,
+   0
+  ],
+  "reference": "c0af1c1dc9d1d97d869415f8611555cae5beba3ff7622db7874bc1cae5f80686"
+ },
+ {
+  "block": 2,
+  "site": 9,
+  "screen": "d33a6d221804be1007581e0387422334c7c54c3c2edb13b1384ae776c817c776",
+  "passed": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "sha256": "4f5b9dba89c01ea9c353f4c8a3bf141370da76865d3cf7dc90b757064690c5ee",
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "first": 13,
+  "second": 17,
+  "pause": 0,
+  "elapsed": 6694.3,
+  "presses": [
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     867,
+     303
+    ],
+    "color": "fe01b8",
+    "pixel": [
+     923,
+     618
+    ]
+   },
+   {
+    "target": "micrograph-canvas",
+    "press": [
+     860,
+     310
+    ],
+    "color": "fe010f",
+    "pixel": [
+     908,
+     633
+    ]
+   }
+  ],
+  "clicks": [
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant",
+   "close-area",
+   "map-div",
+   "BODY",
+   "btn-label",
+   "close-area",
+   "btn-semiquant"
+  ],
+  "results": [
+   {
+    "name": "13",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "40cd7b3f16fbda8bde2ddd2c2b2471d4f5ab8ff2087c6d4d22a1064ad480ecdf",
+    "labels_sha256": "cd1a446c195083fe01a1bd28db0ed490fdb5257aa8a852cd70214fe47c03c1e0"
+   },
+   {
+    "name": "6",
+    "size": [
+     1652,
+     678
+    ],
+    "curve_hash": "6b4fd38966f2d301c734835cf638558954eb2e5f609ec631c9325e19992ffaec",
+    "labels_sha256": "65b9b0c7a268287f588ad1216d5da37f7497d6215c609966db109fc165e8ece4"
+   }
+  ],
+  "width": 1440,
+  "crop": [
+   130,
+   546,
+   454,
+   821
+  ],
+  "hashes": [
+   [
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ],
+   [
+    "6db960e3709bda7a41f7e48abeff70ed01e4034f365d43b497c534b5cbcf4fc2",
+    "47a0618d8a2ab8db674535c92e3cf98f445228fcfd839c0128070bdafc17998c"
+   ]
+  ],
+  "pixels": [
+   0,
+   4460,
+   4460,
+   0
+  ],
+  "reference": "454dba0d6b181be5ae128b214058086b5b14dc4d7667bc6775084e819bb7800d"
+ }
+]

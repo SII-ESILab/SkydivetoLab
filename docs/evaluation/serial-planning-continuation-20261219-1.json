@@ -1,0 +1,51 @@
+{
+  "schema": "skydivetolab.continuation-audit.v1",
+  "study": "serial-planning-cli-20261219-v1",
+  "reviewed_at": "2026-12-19T03:40:47.551698+00:00",
+  "master_plan_sha256": "324d9ba5ae8aed1d31d222a4b1a56e904237d47550c7088040dfddf7e1b4b754",
+  "continuation_script_sha256": "ce1a3138e49c6dc93400195dd91f506052fbdde76dd54ef3f9f834120b3e93eb",
+  "allow_remaining_unattempted_only": true,
+  "no_whole_trial_retries": true,
+  "prior_attempts": [
+    {
+      "cell": {
+        "cohort": "browser-serial-direct-cli-20261219-v3",
+        "task": "serial",
+        "model": "gpt-5.6-sol",
+        "seed": 601
+      },
+      "attempt_id": "20261219T033159-serial-r1-14698c",
+      "manifest_sha256": "5ae6028e5ab49f1dd08886db4ed749fc6d7d9497b8ac9e6cd3360bb9d155cb40",
+      "status": "submitted",
+      "outcome_remains_unknown": false
+    },
+    {
+      "cell": {
+        "cohort": "browser-serial-plan-act-cli-20261219-v1",
+        "task": "serial",
+        "model": "gpt-5.6-sol",
+        "seed": 601
+      },
+      "attempt_id": "20261219T033459-serial-r1-7a2501",
+      "manifest_sha256": "1b07f66aacb818d3b95f12e1114e4f8048bc7897ab18255f187843e8f975bba5",
+      "status": "infrastructure_error",
+      "outcome_remains_unknown": true
+    }
+  ],
+  "finding": {
+    "attempt_id": "20261219T033459-serial-r1-7a2501",
+    "error_kind": "request_timeout",
+    "request_timeout_s": 40,
+    "agent_wall_s": 40.159,
+    "reserved_planner_requests": 1,
+    "completed_planner_responses": 0,
+    "worker_requests": 0,
+    "dispatched_ui_actions": 0,
+    "last_app_server_events": "userMessage started/completed after turn/start; no completed agent response or explicit error/tool event",
+    "original_final_frame_review": "Initial serial-v2 seed601, zero lab actions and zero simulated time; a browser translation popup was visible.",
+    "cause": "Unknown; the visible popup does not establish a cause of inference timeout. No quota or model-quality inference is made.",
+    "usage": "No completed response/usage; never assumed zero billed or consumed usage."
+  },
+  "decision": "Continue only the remaining ten unattempted cells, in their original order and unchanged settings/hashes; preserve Sol planner seed601 as unknown. Stop again on any new infrastructure error, with no automatic retry or timeout increase.",
+  "protocol_change": "Administrative continuation after the prespecified infrastructure stop; no task, policy, model, budget, order or frozen implementation change. The two original attempts are never replaced."
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "skydivetolab.resource-construction-review.v1",
+  "stage": "ScienceCUA released Resource-to-Skill component through declared CLI text/function adaptation",
+  "upstream_commit": "5abfe956dcc7030556896d21f0c3a26442fb0e4b",
+  "model_requested": "gpt-5.6-sol",
+  "internal_model_identity_verified": false,
+  "source_resource": "docs/evaluation/resources/xrd-visible-1ce7e1b/xrd-visible-instructions.html",
+  "source_sha256": "1e211d1e418f7a551459bdb6e32f04abda207d1d994d8c9f01adcbde5791cdf9",
+  "source_scope": "Seven public XRD tutorial instructions plus attribution; not a complete manual, held-out task or evaluator feedback.",
+  "source_only": true,
+  "inference_transport": "official-cli-structured-text-function-adaptation",
+  "construction_wrapper_status": "completed",
+  "upstream_outcome": "succeeded",
+  "upstream_run_id": "run_790fd1fe44a5464c8857",
+  "budget": {
+    "schema": "skydivetolab.cli-construction-transport.v1",
+    "transport": "official-cli-structured-text-function-adaptation",
+    "max_requests": 24,
+    "forwarded_attempts": 14,
+    "max_input_bytes": 131072,
+    "max_return_chars_after_generation": 16384,
+    "max_wall_s": 1200,
+    "request_timeout_s": 60,
+    "max_output_tokens": null,
+    "dollar_cap": null,
+    "exact_input_token_cap": null,
+    "generation_output_cap": null,
+    "request_count_scope": "Forwarded construction HTTP requests / CLI turns; hidden internal CLI transport retries are not enumerated"
+  },
+  "candidate_limit": 1,
+  "actual_forwarded_requests": 14,
+  "completed_requests": 14,
+  "wall_s": 100.082,
+  "reported_token_usage": {
+    "prompt_tokens": {
+      "reported_total": 128601,
+      "reported_calls": 14,
+      "total_calls": 14
+    },
+    "completion_tokens": {
+      "reported_total": 2137,
+      "reported_calls": 14,
+      "total_calls": 14
+    }
+  },
+  "artifact_bindings": {
+    "construction_manifest_sha256": "09613f5a692ceab97e4173b02ab20d25bf82560c615588278d2c1c48e1fe0191",
+    "upstream_result_sha256": "75dc6522c0ab7d3a41f01cbdbebd4b81f8209935212575606ad3277d0b5da8cd",
+    "upstream_manifest_sha256": "bbf93cd43e637378a5f3319925c8e5ebac9feb0b51fc5a872323a8898978fe39",
+    "upstream_audit_sha256": "49eb3777000b0a386a64792db33256dce20443a8852aa56d53fff51718c5e46e"
+  },
+  "review_sha256": "0d13500b4dd92954c660de548e3207121340786cd34b3c5fead2c176d1d264d1",
+  "exported_skills": 1,
+  "exported_references": 0,
+  "entry_review": [
+    {
+      "kind": "skill",
+      "source_id": "SK2",
+      "title": "Trace tutorial attribution and licensing",
+      "name": "labosbench-xrd-skill-trace-tutorial-attribution-and-licensing",
+      "description": "Use when validating the provenance and license of distributed tutorial material.",
+      "entry_path": "entries/labosbench-xrd-skill-trace-tutorial-attribution-and-licensing/SKILL.md",
+      "entry_sha256": "ca7610cbddc98d4d4a0f54e84e13704577627cc9ec527d8605797a49c0c060ae"
+    }
+  ],
+  "approved_for_evaluation": false,
+  "decision": "Reject for XRD operation evaluation; do not freeze as an operational evaluation library.",
+  "reason": "The sole exported Skill traces tutorial provenance/licensing using only attribution evidence E2, not XRD specimen loading, power, scan settings, acquisition or capture. Upstream success and structurally resolved citations do not establish task relevance.",
+  "execution_guided_evolution": false,
+  "full_method_reproduction": false,
+  "agent_evaluation_trials": 0,
+  "numerical_ScienceCUA_score": null,
+  "privacy": "Raw model conversations/native protocol traces and private output directories are not published."
+}
