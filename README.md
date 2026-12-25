@@ -2,7 +2,7 @@
 
 **From Screen Actions to Robot Motion and Scientific Measurements**
 
-[Website](https://haochengwang23.github.io/SkydivetoLab/) · [Tasks](https://haochengwang23.github.io/SkydivetoLab/tasks.html) · [Demos](https://haochengwang23.github.io/SkydivetoLab/demos.html) · [Results](data/) · [简体中文](README.zh-CN.md)
+[Paper · arXiv:2612.40507](https://arxiv.org/abs/2612.40507) · [Website](https://haochengwang23.github.io/SkydivetoLab/) · [Tasks](https://haochengwang23.github.io/SkydivetoLab/tasks.html) · [Demos](https://haochengwang23.github.io/SkydivetoLab/demos.html) · [Results](data/) · [简体中文](README.zh-CN.md)
 
 SkydivetoLab lets a screen agent operate simulated laboratory robots and scientific software. Each trial connects the agent’s clicks to the operations they triggered and to the motion or measurement that followed.
 
@@ -46,16 +46,17 @@ Use the main and top cameras, choose 10/20/50 mm steps, operate the gripper, the
 
 ## Citation
 
-Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei and Runnan Chen. [Download BibTeX](citation.bib).
+Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei and Runnan Chen. [Download BibTeX](citation.bib) · [arXiv:2612.40507](https://arxiv.org/abs/2612.40507).
 
 ```bibtex
-@techreport{wang2026skydivetolab,
-  title       = {{SkydivetoLab}: From Screen Actions to Robot Motion and Scientific Measurements},
-  author      = {Wang, Haocheng and Zhang, Sha and Liu, Youquan and Fei, Ben and Chen, Runnan},
-  institution = {Shanghai Innovation Institute and The Chinese University of Hong Kong and Fudan University},
-  year        = {2026},
-  type        = {Technical Report},
-  url         = {https://github.com/SII-ESILab/SkydivetoLab}
+@misc{wang2026skydivetolab,
+  title         = {{SkydivetoLab}: From Screen Actions to Robot Motion and Scientific Measurements},
+  author        = {Wang, Haocheng and Zhang, Sha and Liu, Youquan and Fei, Ben and Chen, Runnan},
+  year          = {2026},
+  eprint        = {2612.40507},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.40507}
 }
 ```
 
